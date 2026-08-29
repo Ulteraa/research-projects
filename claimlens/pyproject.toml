@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claimlens"
+version = "0.4.3"
+description = "Evidence-grounded VLM agent for scientific figure claim verification"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+  "accelerate>=1.0,<2",
+  "huggingface-hub>=0.34,<2",
+  "hf-xet>=1.1,<2",
+  "numpy>=1.24,<3",
+  "Pillow>=10.0,<13",
+  "pytesseract>=0.3.13,<1",
+  "safetensors>=0.4,<1",
+  "tqdm>=4.66,<5",
+  "transformers>=4.57,<5",
+]
+
+[project.scripts]
+claimlens-download = "claimlens.dataset:download_main"
+claimlens-run = "claimlens.runner:main"
+claimlens-evaluate = "claimlens.metrics:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

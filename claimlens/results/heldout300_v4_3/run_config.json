@@ -1,0 +1,48 @@
+{
+  "protocol": {
+    "name": "ClaimLens MuSciClaims pair-blinded counterfactual protocol v4.3",
+    "phase": "heldout",
+    "dataset": "StonyBrookNLP/MuSciClaims",
+    "data_root": "/workspace/claimlens_data/MuSciClaims",
+    "model": "Qwen/Qwen3-VL-8B-Instruct",
+    "examples": 300,
+    "seed": 20260829,
+    "systems": [
+      "baseline",
+      "agent"
+    ],
+    "confidence_threshold": 0.0,
+    "certainty_mapping": {
+      "HIGH": 0.85,
+      "MEDIUM": 0.65,
+      "LOW": 0.4
+    },
+    "confidence_note": "ordinal certainty proxy; not a calibrated probability",
+    "agent_decision_policy": "masked visual probes plus deterministic host mapping",
+    "schema_retry_policy": "at most one label-free JSON repair retry per inference transaction",
+    "semantic_normalization_policy": "when an observation directly asserts only the opposite choice, align the answer and observed_option to that explicit predicate and log the normalization",
+    "agent_probe_planning": "label-free paired text differencing within base claim and full figure",
+    "uses_pair_metadata": true,
+    "uses_gold_labels_for_probe_planning": false,
+    "probe_plan_sha256": "852af8672dc59700aa8ae7d22ec82bf6e267475b1f2e4db9d01abd0a0d6bbdbf",
+    "uses_gold_panel_annotations": false,
+    "input_conflict_policy": "exclude every base claim touching an identical-input cross-label signature",
+    "excluded_input_conflict_base_claims": 110,
+    "excluded_input_conflict_base_ids_sha256": "718419f01e2af082ffa08783a20f036cc700dafa3df767c5b944aff29da786e4",
+    "max_image_tokens": 640,
+    "selection_sha256": "f9dabde62805683dfd2e00c270606df1c9104f602e239916623a3cb64c22c908",
+    "excluded_development_base_claims": 7,
+    "excluded_base_ids_sha256": "ee7b879a62ff39fd1eb8a22b4663917f33244df72983998c466ed5abad3bce4b",
+    "exclude_selection_path": "/workspace/claimlens_outputs/dev21_v4_3/selection.jsonl",
+    "prompt_development": "prompts revised after a separate 21-example development audit; no weights were trained"
+  },
+  "environment": {
+    "created_at": "2026-08-29T17:53:23.274806+00:00",
+    "python": "3.11.10 (main, Sep  7 2024, 18:35:41) [GCC 11.4.0]",
+    "platform": "Linux-6.8.0-65-generic-x86_64-with-glibc2.35",
+    "torch": "2.4.1+cu124",
+    "transformers": "4.57.6",
+    "cuda_available": true,
+    "gpu": "NVIDIA A40"
+  }
+}
