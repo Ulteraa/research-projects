@@ -12,7 +12,7 @@ for accuracy, latency, memory, hardware, or PyTorch-versus-TensorRT parity, so
 no speedup or accuracy-preservation claim is made here. See
 [RESULTS.md](RESULTS.md).
 
-**Paper/report:** [DOI 10.5281/zenodo.14629778](https://doi.org/10.5281/zenodo.14629778)
+**Revised technical report:** [Deploying Mask R-CNN with TensorRT for Joint Pose Estimation and Instance Segmentation in Detectron2](https://doi.org/10.5281/zenodo.25766290)
 
 ## Research contribution
 

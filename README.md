@@ -89,7 +89,7 @@ A modified Ultralytics YOLOv8 framework that introduces a unified `pose_segment`
 
 **Topics:** Human analysis · Multi-task learning · Pose estimation · Instance segmentation · YOLOv8 · ONNX · TensorRT
 
-**Status:** Working research prototype with qualitative COCO and converted-model outputs. A controlled numeric comparison against separate pose and segmentation baselines is not available, so no accuracy or speedup claim is made.
+**Status:** The [revised technical report](https://doi.org/10.5281/zenodo.25766422) documents qualitative COCO examples and CPU tests of the joint head and label converter. A controlled comparison with separate pose and segmentation models remains open.
 
 ### [Detectron2 TensorRT: Joint Pose Estimation and Instance Segmentation](detectron2-tensorrt-pose-segmentation)
 
@@ -97,7 +97,7 @@ A TensorRT 8.x conversion prototype for joint Detectron2 Mask R-CNN/Swin-T infer
 
 **Topics:** Human analysis · Detectron2 · Mask R-CNN · Swin Transformer · Pose estimation · Instance segmentation · ONNX · TensorRT
 
-**Status:** Working research prototype with qualitative before/after conversion evidence. The supplied report contains no reproducible accuracy or latency table, so no speedup or accuracy-preservation claim is made.
+**Status:** The [revised technical report](https://doi.org/10.5281/zenodo.25766290) presents qualitative comparisons before and after conversion and tests the keypoint decoder on synthetic heatmaps. Measuring model accuracy and latency requires a trained checkpoint and a compatible GPU.
 
 ### [Interactive SAM Annotation Tool for COCO Segmentation](interactive-sam-annotation-tool)
 
@@ -105,7 +105,7 @@ A curated desktop annotation tool that combines Segment Anything box and positiv
 
 **Topics:** Data annotation · Interactive segmentation · Segment Anything · COCO · Human-in-the-loop vision · Computer vision tooling
 
-**Status:** Working research prototype with qualitative examples and automated COCO writer/renderer tests. The supplied report contains no timing, user-study, or mask-accuracy comparison, so no productivity or quality-improvement claim is made.
+**Status:** The [revised technical report](https://doi.org/10.5281/zenodo.25766020) documents the annotation workflow and tests how COCO polygon export changes mask geometry. A synthetic mask with an interior hole retained 87.5% intersection over union after export and reconstruction.
 
 ## About
 

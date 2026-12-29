@@ -2,8 +2,9 @@
 
 ## Evidence supplied with the project
 
-The seven-page report, *Interactive Annotation and Segmentation Tool Using
-Segment Anything Model*, demonstrates the intended workflow with screenshots:
+The [revised report](https://doi.org/10.5281/zenodo.25766020) describes the
+workflow and includes examples from the original study. The screenshots
+illustrate the following steps:
 
 - a rectangular SAM prompt producing a human mask;
 - one or more positive point prompts producing a human mask;
@@ -12,11 +13,13 @@ Segment Anything Model*, demonstrates the intended workflow with screenshots:
 - COCO polygon JSON output; and
 - visual inspection of saved annotations.
 
-These examples establish a qualitative proof of concept. They do **not** provide
-timings, annotation throughput, mask IoU, inter-annotator agreement, a user
-study, or a controlled comparison with another annotation tool. Consequently,
-neither the report nor this curated implementation supports a quantitative
-speedup or accuracy claim.
+Section 5 tests polygon export and reconstruction on synthetic masks. For a
+rectangle with an interior hole, the external contour omitted the hole. Filling
+the saved polygon produced a solid rectangle with an intersection over union
+(IoU) of 0.875 against the input mask. Erasing the interior of a saved object
+and reopening the dataset produced the same result. This test measures how
+well the saved geometry preserves the input mask. Measuring annotation speed
+and accuracy would require a study with annotators and reference masks.
 
 ## Validation performed for this curated version
 

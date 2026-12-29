@@ -6,16 +6,14 @@ Annotators can prompt SAM with boxes or positive/negative points, draw polygons
 manually, revise saved masks, and inspect the resulting dataset without a
 Detectron2 installation.
 
-This folder is a curated, runnable reconstruction of the prototype described in
-Fariborz Taherkhani's *Interactive Annotation and Segmentation Tool Using
-Segment Anything Model*. The accompanying report and archived implementation
-are available through [Zenodo (DOI 10.5281/zenodo.14630607)](https://doi.org/10.5281/zenodo.14630607).
+Fariborz Taherkhani's revised technical report,
+[Interactive Instance Annotation with Segment Anything and COCO Polygon Export](https://doi.org/10.5281/zenodo.25766020),
+describes the prototype and its COCO export pipeline.
 
 > **Validation status:** working research prototype. The data writer, validator,
-> and renderer have automated tests. The supplied report shows qualitative
-> examples but contains no annotation-time benchmark, inter-annotator study, or
-> quantitative accuracy comparison; this project therefore makes no speed or
-> quality-improvement claim.
+> and renderer have automated tests. The report measures changes in synthetic
+> masks after polygon export and reconstruction. A study of annotation time
+> and agreement between annotators remains future work. See [RESULTS.md](RESULTS.md).
 
 ## What is included
 

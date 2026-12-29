@@ -2,11 +2,12 @@
 
 ## Available evidence
 
-The accompanying report shows qualitative examples of joint object detection,
-instance masks, and keypoint output before and after TensorRT conversion. It
-also includes training curves for the underlying model. These figures support
-the feasibility of carrying an additional keypoint branch through the
-conversion pipeline.
+The [revised report](https://doi.org/10.5281/zenodo.25766290) shows paired
+examples of detections, masks, and keypoints before and after TensorRT
+conversion. It also tests the deployment decoder at all 784 cells of a
+28 × 28 heatmap. In three synthetic examples, the deployment decoder and
+Detectron2's native decoder differed by up to 3.5 pixels on identical
+heatmaps because they used different decoding grids.
 
 ## Evidence not provided
 

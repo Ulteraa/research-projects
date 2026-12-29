@@ -10,7 +10,7 @@ deployment outputs. The available report does not contain a controlled numeric
 comparison against separate pose and segmentation baselines, so no accuracy or
 speedup claim is made here. See [RESULTS.md](RESULTS.md).
 
-**Paper/report:** [DOI 10.5281/zenodo.14630612](https://doi.org/10.5281/zenodo.14630612)
+**Revised technical report:** [YOLOv8+: A Unified Framework for Joint Pose Estimation and Instance Segmentation](https://doi.org/10.5281/zenodo.25766422)
 
 ## Why this project matters
 
