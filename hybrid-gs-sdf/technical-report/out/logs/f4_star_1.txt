@@ -1,0 +1,1 @@
+star both 1 245 s {'heldout': 32.1001, 'mean_depth': 0.0194, 'median_depth': 0.0057, 'depth_far': 0.013, 'distance': 0.0079, 'far': 0.03, 'wrong_distance': 0.0145, 'wrong_far': 0.027, 'coupling': 0.0062} {'iou': 0.959, 'slope': 0.968, 'chamfer': 0.004}

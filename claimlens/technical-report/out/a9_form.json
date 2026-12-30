@@ -1,0 +1,538 @@
+{
+ "word": {
+  "accuracy": [
+   38.0,
+   32.7,
+   43.2
+  ],
+  "accuracy_abstain_as_neutral": [
+   61.3,
+   56.0,
+   67.5
+  ],
+  "recall": {
+   "SUPPORT": 62.0,
+   "CONTRADICT": 34.0,
+   "NEUTRAL": 18.0
+  },
+  "answers": {
+   "SUPPORT": 107,
+   "ABSTAIN": 88,
+   "NEUTRAL": 68,
+   "CONTRADICT": 37
+  },
+  "pairs_right": 27.0,
+  "triplets_right": 3.0,
+  "triplets": 100,
+  "minus recorded": [
+   -19.0,
+   -24.0,
+   -14.1
+  ],
+  "minus recorded, abstain as neutral": [
+   0.0,
+   -4.2,
+   4.8
+  ],
+  "minus replay": [
+   -19.0,
+   -24.0,
+   -14.2
+  ],
+  "minus replay, abstain as neutral": [
+   -0.3,
+   -4.4,
+   4.3
+  ],
+  "minus ClaimLens, recorded": [
+   -21.0,
+   -28.6,
+   -14.7
+  ],
+  "minus ClaimLens, recorded, abstain as neutral": [
+   2.3,
+   -4.8,
+   8.8
+  ],
+  "refused (NEUTRAL or ABSTAIN), %": {
+   "own": 34.0,
+   "foreign": 88.0
+  },
+  "direction of the answered, %": 72.7
+ },
+ "recorded": {
+  "accuracy": [
+   57.0,
+   51.0,
+   63.1
+  ],
+  "accuracy_abstain_as_neutral": [
+   61.3,
+   55.8,
+   67.0
+  ],
+  "recall": {
+   "SUPPORT": 69.0,
+   "CONTRADICT": 56.0,
+   "NEUTRAL": 46.0
+  },
+  "answers": {
+   "CONTRADICT": 101,
+   "SUPPORT": 118,
+   "NEUTRAL": 64,
+   "ABSTAIN": 17
+  },
+  "pairs_right": 37.0,
+  "triplets_right": 17.0,
+  "triplets": 100,
+  "minus replay": [
+   0.0,
+   -1.0,
+   1.0
+  ],
+  "minus replay, abstain as neutral": [
+   -0.3,
+   -1.2,
+   0.0
+  ],
+  "minus ClaimLens, recorded": [
+   -2.0,
+   -10.0,
+   4.9
+  ],
+  "minus ClaimLens, recorded, abstain as neutral": [
+   2.3,
+   -5.6,
+   8.8
+  ],
+  "refused (NEUTRAL or ABSTAIN), %": {
+   "own": 11.0,
+   "foreign": 59.0
+  },
+  "direction of the answered, %": 70.2
+ },
+ "first": {
+  "accuracy": [
+   44.7,
+   38.0,
+   50.9
+  ],
+  "accuracy_abstain_as_neutral": [
+   61.0,
+   55.5,
+   67.4
+  ],
+  "recall": {
+   "SUPPORT": 50.0,
+   "CONTRADICT": 43.0,
+   "NEUTRAL": 41.0
+  },
+  "answers": {
+   "CONTRADICT": 51,
+   "NEUTRAL": 112,
+   "ABSTAIN": 56,
+   "SUPPORT": 81
+  },
+  "pairs_right": 28.0,
+  "triplets_right": 10.0,
+  "triplets": 100,
+  "minus recorded": [
+   -12.3,
+   -19.1,
+   -6.0
+  ],
+  "minus recorded, abstain as neutral": [
+   -0.3,
+   -5.0,
+   5.1
+  ],
+  "minus replay": [
+   -12.3,
+   -18.9,
+   -6.1
+  ],
+  "minus replay, abstain as neutral": [
+   -0.7,
+   -5.2,
+   4.6
+  ],
+  "minus ClaimLens, recorded": [
+   -14.3,
+   -22.9,
+   -7.0
+  ],
+  "minus ClaimLens, recorded, abstain as neutral": [
+   2.0,
+   -5.1,
+   8.6
+  ],
+  "refused (NEUTRAL or ABSTAIN), %": {
+   "own": 39.0,
+   "foreign": 90.0
+  },
+  "direction of the answered, %": 76.2
+ },
+ "replay": {
+  "accuracy": [
+   57.0,
+   50.9,
+   63.2
+  ],
+  "accuracy_abstain_as_neutral": [
+   61.7,
+   56.1,
+   67.3
+  ],
+  "recall": {
+   "SUPPORT": 69.0,
+   "CONTRADICT": 57.0,
+   "NEUTRAL": 45.0
+  },
+  "answers": {
+   "CONTRADICT": 103,
+   "SUPPORT": 118,
+   "NEUTRAL": 63,
+   "ABSTAIN": 16
+  },
+  "pairs_right": 38.0,
+  "triplets_right": 17.0,
+  "triplets": 100,
+  "minus recorded": [
+   0.0,
+   -1.0,
+   1.0
+  ],
+  "minus recorded, abstain as neutral": [
+   0.3,
+   0.0,
+   1.2
+  ],
+  "minus ClaimLens, recorded": [
+   -2.0,
+   -10.1,
+   5.1
+  ],
+  "minus ClaimLens, recorded, abstain as neutral": [
+   2.7,
+   -5.2,
+   9.1
+  ],
+  "refused (NEUTRAL or ABSTAIN), %": {
+   "own": 10.0,
+   "foreign": 59.0
+  },
+  "direction of the answered, %": 70.0
+ },
+ "ClaimLens, recorded": {
+  "accuracy": [
+   59.0,
+   53.3,
+   66.1
+  ],
+  "accuracy_abstain_as_neutral": [
+   59.0,
+   53.3,
+   66.1
+  ],
+  "recall": {
+   "SUPPORT": 48.0,
+   "CONTRADICT": 58.0,
+   "NEUTRAL": 71.0
+  },
+  "answers": {
+   "NEUTRAL": 121,
+   "SUPPORT": 84,
+   "CONTRADICT": 95
+  },
+  "pairs_right": 48.0,
+  "triplets_right": 29.0,
+  "triplets": 100,
+  "minus recorded": [
+   2.0,
+   -4.9,
+   10.0
+  ],
+  "minus recorded, abstain as neutral": [
+   -2.3,
+   -8.8,
+   5.6
+  ],
+  "minus replay": [
+   2.0,
+   -5.1,
+   10.1
+  ],
+  "minus replay, abstain as neutral": [
+   -2.7,
+   -9.1,
+   5.2
+  ],
+  "refused (NEUTRAL or ABSTAIN), %": {
+   "own": 25.0,
+   "foreign": 71.0
+  },
+  "direction of the answered, %": 70.7
+ },
+ "re-test, direct": {
+  "accuracy": [
+   71.3,
+   66.4,
+   77.5
+  ],
+  "accuracy_abstain_as_neutral": [
+   71.3,
+   66.4,
+   77.5
+  ],
+  "recall": {
+   "SUPPORT": 72.0,
+   "CONTRADICT": 57.0,
+   "NEUTRAL": 85.0
+  },
+  "answers": {
+   "CONTRADICT": 62,
+   "SUPPORT": 116,
+   "NEUTRAL": 122
+  },
+  "pairs_right": 44.0,
+  "triplets_right": 38.0,
+  "triplets": 100,
+  "minus recorded": [
+   14.3,
+   7.7,
+   21.8
+  ],
+  "minus recorded, abstain as neutral": [
+   10.0,
+   4.3,
+   16.9
+  ],
+  "minus replay": [
+   14.3,
+   7.7,
+   21.8
+  ],
+  "minus replay, abstain as neutral": [
+   9.7,
+   4.0,
+   16.5
+  ],
+  "minus ClaimLens, recorded": [
+   12.3,
+   7.2,
+   17.4
+  ],
+  "minus ClaimLens, recorded, abstain as neutral": [
+   12.3,
+   7.2,
+   17.4
+  ],
+  "refused (NEUTRAL or ABSTAIN), %": {
+   "own": 18.5,
+   "foreign": 85.0
+  },
+  "direction of the answered, %": 79.1
+ },
+ "re-test, pair known": {
+  "accuracy": [
+   72.3,
+   65.8,
+   79.5
+  ],
+  "accuracy_abstain_as_neutral": [
+   72.3,
+   65.8,
+   79.5
+  ],
+  "recall": {
+   "SUPPORT": 66.0,
+   "CONTRADICT": 66.0,
+   "NEUTRAL": 85.0
+  },
+  "answers": {
+   "CONTRADICT": 78,
+   "SUPPORT": 87,
+   "NEUTRAL": 135
+  },
+  "pairs_right": 66.0,
+  "triplets_right": 54.0,
+  "triplets": 100,
+  "minus recorded": [
+   15.3,
+   9.0,
+   22.6
+  ],
+  "minus recorded, abstain as neutral": [
+   11.0,
+   5.3,
+   17.7
+  ],
+  "minus replay": [
+   15.3,
+   8.9,
+   22.6
+  ],
+  "minus replay, abstain as neutral": [
+   10.7,
+   5.0,
+   17.2
+  ],
+  "minus ClaimLens, recorded": [
+   13.3,
+   7.1,
+   19.2
+  ],
+  "minus ClaimLens, recorded, abstain as neutral": [
+   13.3,
+   7.1,
+   19.2
+  ],
+  "refused (NEUTRAL or ABSTAIN), %": {
+   "own": 25.0,
+   "foreign": 85.0
+  },
+  "direction of the answered, %": 88.0
+ },
+ "re-test, blind": {
+  "accuracy": [
+   69.0,
+   62.2,
+   76.5
+  ],
+  "accuracy_abstain_as_neutral": [
+   69.0,
+   62.2,
+   76.5
+  ],
+  "recall": {
+   "SUPPORT": 75.0,
+   "CONTRADICT": 75.0,
+   "NEUTRAL": 57.0
+  },
+  "answers": {
+   "NEUTRAL": 69,
+   "CONTRADICT": 105,
+   "SUPPORT": 126
+  },
+  "pairs_right": 75.0,
+  "triplets_right": 41.0,
+  "triplets": 100,
+  "minus recorded": [
+   12.0,
+   3.6,
+   20.7
+  ],
+  "minus recorded, abstain as neutral": [
+   7.7,
+   0.3,
+   16.0
+  ],
+  "minus replay": [
+   12.0,
+   3.6,
+   20.8
+  ],
+  "minus replay, abstain as neutral": [
+   7.3,
+   0.0,
+   15.6
+  ],
+  "minus ClaimLens, recorded": [
+   10.0,
+   2.8,
+   16.7
+  ],
+  "minus ClaimLens, recorded, abstain as neutral": [
+   10.0,
+   2.8,
+   16.7
+  ],
+  "refused (NEUTRAL or ABSTAIN), %": {
+   "own": 6.0,
+   "foreign": 57.0
+  },
+  "direction of the answered, %": 79.8
+ },
+ "re-test, both shown": {
+  "accuracy": [
+   71.7,
+   65.4,
+   79.5
+  ],
+  "accuracy_abstain_as_neutral": [
+   71.7,
+   65.4,
+   79.5
+  ],
+  "recall": {
+   "SUPPORT": 64.0,
+   "CONTRADICT": 64.0,
+   "NEUTRAL": 87.0
+  },
+  "answers": {
+   "NEUTRAL": 137,
+   "CONTRADICT": 78,
+   "SUPPORT": 85
+  },
+  "pairs_right": 64.0,
+  "triplets_right": 56.0,
+  "triplets": 100,
+  "minus recorded": [
+   14.7,
+   7.6,
+   22.9
+  ],
+  "minus recorded, abstain as neutral": [
+   10.3,
+   4.3,
+   18.1
+  ],
+  "minus replay": [
+   14.7,
+   7.7,
+   22.7
+  ],
+  "minus replay, abstain as neutral": [
+   10.0,
+   4.0,
+   17.5
+  ],
+  "minus ClaimLens, recorded": [
+   12.7,
+   6.6,
+   19.0
+  ],
+  "minus ClaimLens, recorded, abstain as neutral": [
+   12.7,
+   6.6,
+   19.0
+  ],
+  "refused (NEUTRAL or ABSTAIN), %": {
+   "own": 25.0,
+   "foreign": 87.0
+  },
+  "direction of the answered, %": 85.3
+ },
+ "replay gives the recorded verdict": {
+  "all": 99.0,
+  "number": 297,
+  "of": 300,
+  "other": {
+   "ABSTAIN -> CONTRADICT": 2,
+   "NEUTRAL -> ABSTAIN": 1
+  }
+ },
+ "replay gives the verdict of the stored text": 299,
+ "best of the three other answers, accuracy": {
+  "word": 61.0,
+  "first": 59.7,
+  "replay": 61.7
+ },
+ "re-test, direct minus blind": [
+  2.3,
+  -4.7,
+  9.8
+ ],
+ "examples": 300,
+ "papers": 45
+}

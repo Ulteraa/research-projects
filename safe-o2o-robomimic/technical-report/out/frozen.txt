@@ -1,0 +1,13 @@
+2026-12-29T20:43:36-05:00
+c8a82527d281f3ca0d561a96a3719aaa7663423de6a4357df00660b5f87bebda  arm.py
+7eeeb0c58ef7e6670ebb1e42936d812af49f861d8fec5af8fad11e8323418630  a0_render.py
+dc6546ca2cb72613bac6b6c59617ce05436f5e9b1da73bc6206ceb5fae09df7c  a2_seed.py
+472b0d0a1fb59740d5e69478f1bfd2bda746bd63a74001aab63d52f7d1302ecd  a4_can.py
+c973e3e95bea47a7e97cf0ebbf63ff963905d878d3cce73ef39bd5ca610a4cbe  out/plan.txt
+second freeze: a2_seed.py got a switch for very short trial runs (ARM_QUICK); nothing else changed; no real run had started
+2026-12-29T20:50:52-05:00
+c8a82527d281f3ca0d561a96a3719aaa7663423de6a4357df00660b5f87bebda  arm.py
+7eeeb0c58ef7e6670ebb1e42936d812af49f861d8fec5af8fad11e8323418630  a0_render.py
+bb345c5a7ddea4e6c064fc69b31f57f1df9a3e0d0dbc172b437d3f332b593521  a2_seed.py
+472b0d0a1fb59740d5e69478f1bfd2bda746bd63a74001aab63d52f7d1302ecd  a4_can.py
+c973e3e95bea47a7e97cf0ebbf63ff963905d878d3cce73ef39bd5ca610a4cbe  out/plan.txt

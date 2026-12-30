@@ -1,0 +1,128 @@
+{
+ "scale from centres | whole scan | no filter": {
+  "points": 139240,
+  "median": 11.618339047340752,
+  "P": 44.95762711864407,
+  "R": 48.442659762766496,
+  "F1": 46.63512515791339
+ },
+ "scale from centres | whole scan | filter, weight = confidence": {
+  "points": 90107,
+  "median": 8.47169222277154,
+  "P": 56.05113920117194,
+  "R": 41.30363951778371,
+  "F1": 47.56039875165474
+ },
+ "scale from centres | whole scan | filter, weights of the project": {
+  "points": 90107,
+  "median": 8.476417003677627,
+  "P": 56.03449232579045,
+  "R": 41.28954992558934,
+  "F1": 47.54506522581221
+ },
+ "scale from centres | a million points per scan | no filter": {
+  "points": 139240,
+  "median": 11.97947530009786,
+  "P": 43.86239586325769,
+  "R": 47.35407789119017,
+  "F1": 45.54140770217269
+ },
+ "scale from centres | a million points per scan | filter, weight = confidence": {
+  "points": 90107,
+  "median": 8.707118449204772,
+  "P": 54.99794688536962,
+  "R": 40.47071648003171,
+  "F1": 46.629045320609116
+ },
+ "scale from centres | a million points per scan | filter, weights of the project": {
+  "points": 90107,
+  "median": 8.707613638087697,
+  "P": 55.00460563552221,
+  "R": 40.45783371320979,
+  "F1": 46.62288547086448
+ },
+ "one scale from points | whole scan | no filter": {
+  "points": 133258,
+  "median": 5.849335172328268,
+  "P": 68.20903810653019,
+  "R": 65.39331977210084,
+  "F1": 66.77150779479109
+ },
+ "one scale from points | whole scan | filter, weight = confidence": {
+  "points": 85341,
+  "median": 4.290037770344297,
+  "P": 86.55980126785484,
+  "R": 55.92335261846265,
+  "F1": 67.94788235454894
+ },
+ "one scale from points | whole scan | filter, weights of the project": {
+  "points": 85341,
+  "median": 4.288061006768937,
+  "P": 86.57737781371205,
+  "R": 55.9207108199262,
+  "F1": 67.95134664178511
+ },
+ "one scale from points | a million points per scan | no filter": {
+  "points": 133258,
+  "median": 6.001257418195527,
+  "P": 67.17045130498732,
+  "R": 65.17788128034883,
+  "F1": 66.15916672589783
+ },
+ "one scale from points | a million points per scan | filter, weight = confidence": {
+  "points": 85341,
+  "median": 4.421927482705139,
+  "P": 85.71495529698504,
+  "R": 55.88346050936478,
+  "F1": 67.65680664043455
+ },
+ "one scale from points | a million points per scan | filter, weights of the project": {
+  "points": 85341,
+  "median": 4.421046702468921,
+  "P": 85.73721892173751,
+  "R": 55.88246952730156,
+  "F1": 67.66301460229049
+ },
+ "scale per photo | whole scan | no filter": {
+  "points": 130032,
+  "median": 5.691079151360033,
+  "P": 65.23471145564169,
+  "R": 62.00125045130726,
+  "F1": 63.576894809628605
+ },
+ "scale per photo | whole scan | filter, weight = confidence": {
+  "points": 80493,
+  "median": 3.830225317355996,
+  "P": 84.4222478973327,
+  "R": 52.440581547917816,
+  "F1": 64.69472819264796
+ },
+ "scale per photo | whole scan | filter, weights of the project": {
+  "points": 80493,
+  "median": 3.8266784250175845,
+  "P": 84.43964071409937,
+  "R": 52.43529795084494,
+  "F1": 64.69581302307573
+ },
+ "scale per photo | a million points per scan | no filter": {
+  "points": 130032,
+  "median": 5.939185663593106,
+  "P": 64.15728436077273,
+  "R": 61.57467049846398,
+  "F1": 62.83945316866474
+ },
+ "scale per photo | a million points per scan | filter, weight = confidence": {
+  "points": 80493,
+  "median": 3.999955514195948,
+  "P": 83.56130346738226,
+  "R": 52.258448122088986,
+  "F1": 64.30263626844747
+ },
+ "scale per photo | a million points per scan | filter, weights of the project": {
+  "points": 80493,
+  "median": 3.9944382375717984,
+  "P": 83.58366566036798,
+  "R": 52.258448122088986,
+  "F1": 64.30925629972728
+ }
+}

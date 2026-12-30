@@ -1,0 +1,2 @@
+circle_project_1 1069 s {'total': 0.192, 'box': 1.0, 'iou': 0.552, 'slope': 0.0, 'error': 0.14, 'error_unsigned': 0.14, 'surface': 0.0, 'inside_negative': 1.0, 'outside_positive': 0.0, 'accuracy': 0.187, 'completeness': 0.681, 'chamfer': 0.434} {}
+circle_rays+start+eik+sharp+strong_1 369 s {'total': 0.006, 'box': 1.0, 'iou': 0.997, 'slope': 0.994, 'error': 0.001, 'error_unsigned': 0.185, 'surface': 0.001, 'inside_negative': 1.0, 'outside_positive': 1.0, 'accuracy': 0.001, 'completeness': 0.002, 'chamfer': 0.002} {'radius': 0.5, 'A': 0.004, 'error': 0.001}

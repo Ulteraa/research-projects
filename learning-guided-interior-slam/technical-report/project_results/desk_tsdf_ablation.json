@@ -1,0 +1,158 @@
+{
+  "dataset": "rgbd_dataset_freiburg1_desk",
+  "association_count": 13,
+  "trajectory_alignment": {
+    "se3": {
+      "scale": 1.0,
+      "rmse_m": 0.08947618259045427,
+      "mean_m": 0.08506896281149229,
+      "median_m": 0.08885688043562671,
+      "maximum_m": 0.13704677114507516
+    },
+    "sim3": {
+      "scale": 1.113228945276162,
+      "rmse_m": 0.014959560698894755,
+      "mean_m": 0.013688526933882726,
+      "median_m": 0.013687653095479166,
+      "maximum_m": 0.023652657783938724
+    }
+  },
+  "rgbd_metric_scale_evaluation": {
+    "estimated_scale": 1.0990540747163275,
+    "groundtruth_derived_reference_scale": 1.113228945276162,
+    "absolute_scale_difference": 0.014174870559834352,
+    "se3_rmse_after_fixed_rgbd_scale_m": 0.018594374276902748,
+    "note": "Ground truth is used only for rigid evaluation alignment after fixing the independently estimated RGB-D scale."
+  },
+  "variants": {
+    "estimated_se3": {
+      "name": "estimated_se3",
+      "integrated_frames": 13,
+      "vertices": 71918,
+      "triangles": 123555,
+      "pointcloud_points": 69253,
+      "minimum_xyz": [
+        -2.360991746496491,
+        -0.51,
+        -2.260155695004268
+      ],
+      "maximum_xyz": [
+        2.05,
+        2.63,
+        1.47
+      ],
+      "extent_xyz": [
+        4.4109917464964905,
+        3.1399999999999997,
+        3.7301556950042682
+      ],
+      "mesh_path": "/workspace/interior-slam/results/tum_fr1_desk_baseline/tsdf_ablation/estimated_se3_mesh.ply",
+      "pointcloud_path": "/workspace/interior-slam/results/tum_fr1_desk_baseline/tsdf_ablation/estimated_se3_points.ply"
+    },
+    "estimated_sim3": {
+      "name": "estimated_sim3",
+      "integrated_frames": 13,
+      "vertices": 66775,
+      "triangles": 113859,
+      "pointcloud_points": 63691,
+      "minimum_xyz": [
+        -2.2700000000000005,
+        -0.47,
+        -2.2500000000000004
+      ],
+      "maximum_xyz": [
+        1.99,
+        2.59,
+        1.49
+      ],
+      "extent_xyz": [
+        4.260000000000001,
+        3.0599999999999996,
+        3.74
+      ],
+      "mesh_path": "/workspace/interior-slam/results/tum_fr1_desk_baseline/tsdf_ablation/estimated_sim3_mesh.ply",
+      "pointcloud_path": "/workspace/interior-slam/results/tum_fr1_desk_baseline/tsdf_ablation/estimated_sim3_points.ply"
+    },
+    "estimated_rgbd_scale": {
+      "name": "estimated_rgbd_scale",
+      "integrated_frames": 13,
+      "vertices": 67604,
+      "triangles": 115330,
+      "pointcloud_points": 64605,
+      "minimum_xyz": [
+        -2.2815032232056023,
+        -0.49,
+        -2.2900000000000005
+      ],
+      "maximum_xyz": [
+        1.9930317609948611,
+        2.59,
+        1.49
+      ],
+      "extent_xyz": [
+        4.274534984200463,
+        3.08,
+        3.7800000000000002
+      ],
+      "mesh_path": "/workspace/interior-slam/results/tum_fr1_desk_baseline/tsdf_ablation/estimated_rgbd_scale_mesh.ply",
+      "pointcloud_path": "/workspace/interior-slam/results/tum_fr1_desk_baseline/tsdf_ablation/estimated_rgbd_scale_points.ply"
+    },
+    "groundtruth": {
+      "name": "groundtruth",
+      "integrated_frames": 13,
+      "vertices": 68959,
+      "triangles": 117791,
+      "pointcloud_points": 65661,
+      "minimum_xyz": [
+        -2.271991937281481,
+        -0.51,
+        -2.2700000000000005
+      ],
+      "maximum_xyz": [
+        2.03,
+        2.61,
+        1.5553485508022067
+      ],
+      "extent_xyz": [
+        4.301991937281481,
+        3.12,
+        3.8253485508022074
+      ],
+      "mesh_path": "/workspace/interior-slam/results/tum_fr1_desk_baseline/tsdf_ablation/groundtruth_mesh.ply",
+      "pointcloud_path": "/workspace/interior-slam/results/tum_fr1_desk_baseline/tsdf_ablation/groundtruth_points.ply"
+    }
+  },
+  "surface_comparisons": {
+    "estimated_se3_vs_groundtruth": {
+      "mean_m": 0.03597591611235743,
+      "median_m": 0.030004870646441566,
+      "rmse_m": 0.0438025015304735,
+      "p90_m": 0.07321130864366508,
+      "p95_m": 0.08376373165573252,
+      "coverage_below_2cm": 0.34023333333333333,
+      "coverage_below_5cm": 0.7291625,
+      "coverage_below_10cm": 0.988725
+    },
+    "estimated_sim3_vs_groundtruth": {
+      "mean_m": 0.01703770929324369,
+      "median_m": 0.01317659807924001,
+      "rmse_m": 0.022791894294533665,
+      "p90_m": 0.034589430885318476,
+      "p95_m": 0.042498047796540074,
+      "coverage_below_2cm": 0.7055,
+      "coverage_below_5cm": 0.9752416666666667,
+      "coverage_below_10cm": 0.9993166666666666
+    },
+    "estimated_rgbd_scale_vs_groundtruth": {
+      "mean_m": 0.01654914942523765,
+      "median_m": 0.012870209803247004,
+      "rmse_m": 0.020664308565087514,
+      "p90_m": 0.03334525490588474,
+      "p95_m": 0.041302275721114265,
+      "coverage_below_2cm": 0.7198083333333334,
+      "coverage_below_5cm": 0.9779916666666667,
+      "coverage_below_10cm": 0.9992958333333334
+    }
+  },
+  "interpretation": "Both comparisons use the same RGB-D observations. They measure the influence of camera-pose alignment and scale, not absolute surface error against an independent scanned model."
+}

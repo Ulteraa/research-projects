@@ -1,0 +1,45 @@
+{
+ "sha256": "e4bfebba7422c95a39c1dfd75ca56d86e17c73d5a114b9708c87addfb44ad37e",
+ "rows": 1515,
+ "triplets": 505,
+ "labels": {
+  "SUPPORT": 505,
+  "CONTRADICT": 505,
+  "NEUTRAL": 505
+ },
+ "papers": 95,
+ "figures": 294,
+ "support_equals_contradict": 48,
+ "support_equals_neutral": 59,
+ "contradict_equals_neutral": 0,
+ "within_triplet": 107,
+ "conflicting_signatures": 106,
+ "rows_in_conflicts": 217,
+ "triplets_touched": 110,
+ "clean": 395,
+ "unavoidable_errors": 107,
+ "best_possible_accuracy": 0.9293729372937294,
+ "by_domain": {
+  "biology": [
+   306,
+   59,
+   0,
+   59
+  ],
+  "physics": [
+   96,
+   44,
+   44,
+   0
+  ],
+  "chemistry": [
+   103,
+   7,
+   4,
+   0
+  ]
+ },
+ "neutral_figure_from_same_paper_among_clean": 395,
+ "ids_sha256": "718419f01e2af082ffa08783a20f036cc700dafa3df767c5b944aff29da786e4",
+ "only_between_triplets": 3
+}

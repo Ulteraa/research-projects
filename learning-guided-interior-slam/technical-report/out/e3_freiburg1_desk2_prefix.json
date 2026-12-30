@@ -1,0 +1,359 @@
+[
+ {
+  "seq": "freiburg1_desk2",
+  "k": 5,
+  "of": 35,
+  "t": 2.1680989265441895,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": 0.7705672421701961,
+   "support_points": 4456,
+   "support_area_m2": 2.9200000000000004
+  },
+  "manhattan": {
+   "angle_rad": -0.09086874442438488,
+   "angle_deg": -5.206395545170184,
+   "concentration": 0.3700471106358316
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.1708717062034544,
+    2.442996096822799
+   ],
+   [
+    0.6175762657626532,
+    2.188913614864584
+   ],
+   [
+    0.6765596990743818,
+    2.836231894071004
+   ],
+   [
+    -2.1118882728917256,
+    3.090314376029219
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ },
+ {
+  "seq": "freiburg1_desk2",
+  "k": 10,
+  "of": 35,
+  "t": 4.436038970947266,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": 0.016258796122274197,
+   "support_points": 1692,
+   "support_area_m2": 1.1
+  },
+  "manhattan": {
+   "angle_rad": -0.07367680498012447,
+   "angle_deg": -4.221369973369577,
+   "concentration": 0.33035030109354063
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.3396591127880195,
+    0.27782106543734264
+   ],
+   [
+    0.8516595807714851,
+    0.04226853172653033
+   ],
+   [
+    1.0577680477684468,
+    2.8346723885911094
+   ],
+   [
+    -2.1335506457910576,
+    3.0702249223019216
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ },
+ {
+  "seq": "freiburg1_desk2",
+  "k": 15,
+  "of": 35,
+  "t": 6.7360100746154785,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": -0.01,
+   "support_points": 6726,
+   "support_area_m2": 3.4600000000000004
+  },
+  "manhattan": {
+   "angle_rad": -0.0688384620192106,
+   "angle_deg": -3.944153341872382,
+   "concentration": 0.327438581296728
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.287978753914162,
+    0.9285626381145988
+   ],
+   [
+    0.9044422655276603,
+    0.7084534955830709
+   ],
+   [
+    1.0488888903139761,
+    2.803479789591776
+   ],
+   [
+    -2.143532129127846,
+    3.023588932123304
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ },
+ {
+  "seq": "freiburg1_desk2",
+  "k": 20,
+  "of": 35,
+  "t": 10.97196888923645,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": -0.01,
+   "support_points": 7992,
+   "support_area_m2": 3.7600000000000002
+  },
+  "manhattan": {
+   "angle_rad": -0.06655533110647176,
+   "angle_deg": -3.813339576496595,
+   "concentration": 0.2916704116593785
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.236619327920195,
+    1.656208154268474
+   ],
+   [
+    0.9562959085307383,
+    1.4433882942003722
+   ],
+   [
+    1.046079286996969,
+    2.7903994095781157
+   ],
+   [
+    -2.1468359494539646,
+    3.0032192696462174
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ },
+ {
+  "seq": "freiburg1_desk2",
+  "k": 25,
+  "of": 35,
+  "t": 13.035953044891357,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": -0.00721534130967739,
+   "support_points": 11120,
+   "support_area_m2": 5.010000000000001
+  },
+  "manhattan": {
+   "angle_rad": -0.042396919789521204,
+   "angle_deg": -2.4291645682942433,
+   "concentration": 0.3061145877772774
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.2562542156453604,
+    0.07204754200084909
+   ],
+   [
+    0.8909151477761966,
+    -0.06146274951512844
+   ],
+   [
+    1.01171017343351,
+    2.78597619834248
+   ],
+   [
+    -2.135459189988047,
+    2.919486489858458
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ },
+ {
+  "seq": "freiburg1_desk2",
+  "k": 30,
+  "of": 35,
+  "t": 15.535894870758057,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": -0.0015408737160978025,
+   "support_points": 12080,
+   "support_area_m2": 5.5600000000000005
+  },
+  "manhattan": {
+   "angle_rad": -0.04060001687030968,
+   "angle_deg": -2.326209614828686,
+   "concentration": 0.29583932473356395
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.2522621296768177,
+    0.09007817632776854
+   ],
+   [
+    0.8951420577647784,
+    -0.037776744872140104
+   ],
+   [
+    1.0108203198027914,
+    2.8098746628131237
+   ],
+   [
+    -2.1365838676388047,
+    2.937729584013032
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ },
+ {
+  "seq": "freiburg1_desk2",
+  "k": 35,
+  "of": 35,
+  "t": 19.4039409160614,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": -0.0035134739545355552,
+   "support_points": 11977,
+   "support_area_m2": 5.550000000000001
+  },
+  "manhattan": {
+   "angle_rad": -0.03245315802270288,
+   "angle_deg": -1.8594289865720028,
+   "concentration": 0.2917912287627524
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.1905996319581242,
+    0.0857745490425024
+   ],
+   [
+    0.9077680397426865,
+    -0.01481258213851977
+   ],
+   [
+    0.9986209324223198,
+    2.7837130568170605
+   ],
+   [
+    -2.099746739278491,
+    2.884300187998083
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ }
+]

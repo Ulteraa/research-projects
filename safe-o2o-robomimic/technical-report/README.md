@@ -1,0 +1,39 @@
+# Supplement: Conservative Policy Adaptation from Demonstrations
+
+Scripts and result files of the report. The networks and the trainer are imported from the project (`safe_o2o_robomimic.py`), so the tests run the project's code and not a copy.
+
+## What is needed
+
+- Python 3 with numpy, PyTorch (CPU), h5py, robosuite 1.5.2, MuJoCo 3.6.0 and a graphics driver for pictures without a screen (EGL)
+- the folder `safe-o2o-robomimic` of the public project code
+- the official low-dimensional demonstrations of robomimic 1.5, `lift/ph` and `can/ph`, saved as `lift_low_dim.hdf5` and `can_low_dim.hdf5`
+
+Environment variables: `ARM_PROJECT` (folder of `safe_o2o_robomimic.py`), `ARM_DATA` (folder with the demonstrations), `ARM_WORK` (working folder for pictures and weights), `MUJOCO_GL=egl`.
+
+## Scripts
+
+| Script | Section | What it does |
+|---|---|---|
+| `arm.py` | all | data, training with the project's classes, fixed start states, rollouts |
+| `a0_render.py <lift\|can>` | 5.5 | renders the camera pictures from the stored simulator states and compares the simulator with the stored numbers |
+| `a1_check.py` | 5 | tests of the test bench: same batches as the project's loader, same start number gives the same scene |
+| `a2_seed.py <setting> <seed>` | 5.1, 5.2, 5.4, 5.5 | one training seed on Lift with all variants of the report; settings: `state` (numbers only), `image` (with the camera), `imgnoobj` (camera, without the position of the cube), `noobj` (neither) |
+| `a2c_camera.py <image\|imgnoobj> <seed> [starts]` | 5.5 | the tests of the policies with a camera: pictures as in the project's evaluator, upright pictures and black pictures (100 starts; `a2_seed.py` trained and stored these policies, but the computer ran out of memory during their tests, so they were tested again from the first start on) |
+| `a4_can.py <seed>` | 5.6 | cloning on Can for different training lengths |
+| `a5_summary.py` | 4.4, 5 | the analysis of the plan: paired differences and bootstrap intervals over seeds and starts; also longer cloning on Can against 40 epochs on the same starts |
+| `a6_after.py direction <seed>` | 5.2 | added later: steps in a constant direction, and how constant the critic's gradient is |
+| `a6_after.py inputs <task> <seed>` | 5.4, 5.6 | added later: cloning without the joints and the finger speeds |
+| `a7_after_summary.py` | 5.2, 5.4, 5.6 | summary of these two tests |
+| `a8_thresholds.py [seed ...]` | 6 | thresholds with which the filter would act in one percent of the states |
+| `a9_critic.py <seed> [starts]` | 5.3 | added later: the critic of the recorded recipe, trained for 160 instead of 10 epochs |
+| `a10_checks.py <seeds>` | 4.2, 5.1, 5.2 | small facts of the text: length of the demonstrations, step against the bound, length of the steps after the cut to the range of the actions |
+| `a9b_split.py <seed> [starts]` | 5.3 | added later: the change of the adapted actor (160 epochs) split into the rotation of the hand and the rest; checks also that 25 starts give the same results again |
+| `a11_critic_summary.py` | 5.3 | summary of `a9_critic.py` and `a9b_split.py` |
+
+The trained policies of `a2_seed.py state <seed>` are stored in `ARM_WORK`; `a6_after.py direction`, `a8_thresholds.py`, `a9_critic.py`, `a9b_split.py` and `a10_checks.py` read them.
+
+`out/plan.txt` is the plan with our expectations, written before the runs. `out/frozen.txt` has the check sums of the scripts at that time. `out/plan_after.txt` is the plan of the added tests. Fewer seeds were run than planned; the report gives the number for every result.
+
+## Note
+
+An AI assistant (Claude, Anthropic) helped to write the scripts and to draft the text of the report; the author is responsible for the content.

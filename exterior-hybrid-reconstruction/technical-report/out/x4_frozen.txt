@@ -1,0 +1,5 @@
+2026-12-29T18:59:37-05:00
+Rules of X4 fixed after looking at two design scenes (courtyard, delivery_area); the other eleven scenes were not looked at before.
+4e57d0000b4c97d8f17ad36d0b8597ed6b08bde290fafca7f7f1bad7c1219152  x4_hybrid.py
+ee9d9b189729b77e2bf50c3eed6ee9ee44f503ba46c9336bb5716da517b75c90  x5_poses.py
+bec2bed3848b061a5a35b1059488979a6a12c7fe64f6e9511960b29b4153b3d1  exlib.py

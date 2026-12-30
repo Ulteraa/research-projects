@@ -1,0 +1,1 @@
+circle both 1 261 s {'heldout': 36.4186, 'mean_depth': 0.0436, 'median_depth': 0.0047, 'depth_far': 0.017, 'distance': 0.0137, 'far': 0.0618, 'wrong_distance': 0.0429, 'wrong_far': 0.3514, 'coupling': 0.0065} {'iou': 0.995, 'slope': 0.985, 'chamfer': 0.002}

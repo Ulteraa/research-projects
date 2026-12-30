@@ -1,0 +1,189 @@
+{
+ "spans_per_pair": {
+  "1": 74,
+  "2": 25,
+  "4": 1
+ },
+ "one_span": {
+  "pairs": 74,
+  "outcomes": {
+   "S/C": 37,
+   "N/N": 23,
+   "C/S": 14
+  },
+  "answered": 51,
+  "support_right": 37,
+  "contradict_right": 37
+ },
+ "more_spans": {
+  "pairs": 26,
+  "outcomes": {
+   "S/C": 11,
+   "C/C": 10,
+   "C/S": 3,
+   "N/N": 2
+  },
+  "answered": 24,
+  "support_right": 11,
+  "contradict_right": 21
+ },
+ "single_probes": {
+  "not_addressed": 27,
+  "none": 27,
+  "wrong": 32,
+  "second": 76,
+  "first": 25,
+  "right": 69
+ },
+ "single_probe_share_right": 0.6831683168316832,
+ "two_span_model": {
+  "support": 0.4667189491226351,
+  "contradict": 0.8996176845407313
+ },
+ "independent_pairs": {
+  "support": 0.69,
+  "contradict": 0.56,
+  "product": 0.3864,
+  "observed": 0.37
+ },
+ "pair_decoding": {
+  "outcomes": {
+   "right": 49,
+   "tie": 39,
+   "refused": 2,
+   "wrong": 10
+  },
+  "right_pairs": [
+   0.685,
+   0.62,
+   0.75
+  ],
+  "minus_agent": [
+   0.205,
+   0.09,
+   0.32
+  ],
+  "minus_direct": [
+   0.315,
+   0.25,
+   0.385
+  ],
+  "accuracy": [
+   0.61,
+   0.5533333333333332,
+   0.6666666666666665
+  ],
+  "accuracy_minus_agent": [
+   0.02,
+   -0.06000000000000002,
+   0.10333333333333332
+  ],
+  "accuracy_minus_direct": [
+   0.04,
+   0.02,
+   0.06333333333333332
+  ]
+ },
+ "signal_detection": {
+  "hit": 0.7666666666666667,
+  "false_alarm": 0.36363636363636365,
+  "d_prime": 1.0766689863986891,
+  "best_yes_no": 0.7048269289924861,
+  "two_alternative": 0.776767003699111,
+  "agent_one_span": {
+   "answered": 51,
+   "right": 37,
+   "share": 0.7254901960784313,
+   "wilson": [
+    0.5905334923922092,
+    0.8288572476535512
+   ]
+  }
+ },
+ "position": {
+  "table_true_by_chosen": {
+   "A": {
+    "A": 19,
+    "B": 28,
+    "none": 14
+   },
+   "B": {
+    "A": 5,
+    "B": 49,
+    "none": 13
+   }
+  },
+  "answered": 101,
+  "chose_second": 77,
+  "true_is_second": 54,
+  "right_if_true_first": 0.40425531914893614,
+  "right_if_true_second": 0.9074074074074074,
+  "binomial_p": 3.1158281909932527e-06,
+  "frequent_option_pairs": [
+   {
+    "options": [
+     "decreased",
+     "increased"
+    ],
+    "first": 2,
+    "second": 4
+   },
+   {
+    "options": [
+     "decreases",
+     "increases"
+    ],
+    "first": 1,
+    "second": 4
+   },
+   {
+    "options": [
+     "larger",
+     "smaller"
+    ],
+    "first": 1,
+    "second": 2
+   },
+   {
+    "options": [
+     "higher",
+     "lower"
+    ],
+    "first": 0,
+    "second": 3
+   },
+   {
+    "options": [
+     "contracts",
+     "expands"
+    ],
+    "first": 2,
+    "second": 1
+   },
+   {
+    "options": [
+     "increased",
+     "reduced"
+    ],
+    "first": 0,
+    "second": 3
+   },
+   {
+    "options": [
+     "less",
+     "more"
+    ],
+    "first": 0,
+    "second": 2
+   },
+   {
+    "options": [
+     "are featureless",
+     "show brightness"
+    ],
+    "first": 1,
+    "second": 1
+   }
+  ]
+ }
+}

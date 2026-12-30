@@ -1,0 +1,2 @@
+ring_project_1 815 s {'total': 0.192, 'box': 1.0, 'iou': 0.369, 'slope': 0.0, 'error': 0.089, 'error_unsigned': 0.089, 'surface': 0.0, 'inside_negative': 0.746, 'outside_positive': 0.285, 'accuracy': 0.081, 'completeness': 0.341, 'chamfer': 0.211} {}
+ring_rays+start+eik+sharp+strong_1 237 s {'total': 0.076, 'box': 1.0, 'iou': 0.755, 'slope': 0.938, 'error': 0.069, 'error_unsigned': 0.119, 'surface': 0.071, 'inside_negative': 1.0, 'outside_positive': 0.789, 'accuracy': 0.001, 'completeness': 0.086, 'chamfer': 0.044} {'radius': 0.426, 'A': 0.114, 'error': 0.001}

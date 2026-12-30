@@ -1,0 +1,9 @@
+corner check [ 2.18157078 -3.24249116] [2.181570780445464, -3.242491160932985]
+opening corners (world): [[2.33, 1.21, 0.62], [2.36, 2.0, 0.62], [2.36, 2.0, 1.37], [2.33, 1.21, 1.37]]
+135 frames contain the whole rectangle
+freiburg1_room frame 365 area 62559 px, wall depth expected 1.42 m, measured median 1.80 m, valid 82%, beyond wall by 0.18 m: 70%
+freiburg1_room frame 391 area 45928 px, wall depth expected 1.52 m, measured median 1.90 m, valid 77%, beyond wall by 0.18 m: 74%
+freiburg1_room frame 417 area 27856 px, wall depth expected 1.84 m, measured median 2.22 m, valid 74%, beyond wall by 0.18 m: 67%
+freiburg1_room frame 443 area 21125 px, wall depth expected 2.07 m, measured median 2.49 m, valid 74%, beyond wall by 0.18 m: 68%
+freiburg1_360 frame 515 area 19279 px, wall depth expected 2.62 m, measured median 1.65 m, valid 71%, beyond wall by 0.18 m: 7%
+freiburg1_room frame 1058 area 18835 px, wall depth expected 2.96 m, measured median 3.17 m, valid 77%, beyond wall by 0.18 m: 56%

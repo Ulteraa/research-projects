@@ -1,0 +1,5 @@
+ring alone 0 391 s {'heldout': 28.99, 'mean_depth': 0.0506, 'median_depth': 0.011, 'depth_far': 0.0845, 'distance': 0.0236, 'far': 0.2524, 'wrong_distance': 0.0917, 'wrong_far': 0.3636} {}
+ring project 0 1847 s {'heldout': 28.9491, 'mean_depth': 0.0511, 'median_depth': 0.0111, 'depth_far': 0.0863, 'distance': 0.0234, 'far': 0.2571, 'wrong_distance': 0.0917, 'wrong_far': 0.3864, 'coupling': 0.0} {'iou': 0.306, 'slope': 0.0, 'chamfer': 0.176}
+ring both 0 1774 s {'heldout': 29.9298, 'mean_depth': 0.049, 'median_depth': 0.0085, 'depth_far': 0.0713, 'distance': 0.0309, 'far': 0.2989, 'wrong_distance': 0.0301, 'wrong_far': 0.3409, 'coupling': 0.0232} {'iou': 0.744, 'slope': 0.893, 'chamfer': 0.045}
+ring centres 0 1717 s {'heldout': 29.8146, 'mean_depth': 0.0471, 'median_depth': 0.0089, 'depth_far': 0.0783, 'distance': 0.0302, 'far': 0.2908, 'wrong_distance': 0.0248, 'wrong_far': 0.2727, 'coupling': 0.0239} {'iou': 0.744, 'slope': 0.91, 'chamfer': 0.045}
+ring true 0 804 s {'heldout': 29.3528, 'mean_depth': 0.0492, 'median_depth': 0.0081, 'depth_far': 0.0508, 'distance': 0.0088, 'far': 0.0476, 'wrong_distance': 0.0089, 'wrong_far': 0.1364} {}

@@ -1,0 +1,53 @@
+[
+ {
+  "seq": "freiburg1_floor",
+  "k": 37,
+  "of": 37,
+  "t": 46.206866979599,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": 0.03,
+   "support_points": 37759,
+   "support_area_m2": 15.100000000000001
+  },
+  "manhattan": {
+   "angle_rad": -0.026632234558702197,
+   "angle_deg": -1.5259146392160923,
+   "concentration": 0.4285180993962079
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.188222988703856,
+    -2.1964003403725565
+   ],
+   [
+    2.4101457731055875,
+    -2.318894137827502
+   ],
+   [
+    2.53663393352102,
+    2.4294214314322495
+   ],
+   [
+    -2.061734828288423,
+    2.551915228887195
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ }
+]

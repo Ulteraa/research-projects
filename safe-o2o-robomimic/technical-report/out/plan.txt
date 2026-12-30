@@ -1,0 +1,12 @@
+Paper 8, tests on Lift and Can: questions and expectations, written on 2026-12-29 at 20:45, before any run with more than three starts.
+Seeds 0-7 (state), 0-4 (image, imgnoobj, noobj), 0-2 (can). Starts: 1000 and following; 200 for bc40, rec, rec-, rec0 and 100 for all other policies; 50 on Can.
+Q1  The recorded recipe: success of rec minus success of bc40 on the same starts. Expectation: between -3 and +3 points. The recorded difference is +8 points with 50 separate episodes per policy.
+Q2  Does the direction of the critic matter at this strength? rec against rec- and rec0. Expectation: no visible difference (all within 3 points of each other).
+Q3  Is the critic's advice useful at all? up against down and rnd, for steps of 0.1 and 0.3. No clear expectation. A useful critic would give up > rnd > down.
+Q4  Weaker ties to the cloned policy (mid, far). Expectation: far is worse than bc40, whatever the sign.
+Q5  How far does the actor move? Expectation: never farther than 7/(2 lambda) times the critic's gradient; for rec about one percent of the length of an action.
+Q6  The safety filter with the project's thresholds (0.5, 0.5). Expectation: it never fires for rec.
+Q7  Cloning longer. Expectation: 320 epochs are better than 40.
+Q8  Camera: for the project's inputs black or upright pictures change the success by less than 5 points; without the cube's numbers upright pictures are much better than the evaluator's upside-down pictures.
+Q9  Can: expectation open. If longer cloning works, the failure did not come from the missing memory.
+Main analysis: difference of the means over seeds and starts; 95% interval from a bootstrap that draws seeds and starts (both levels).

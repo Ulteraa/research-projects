@@ -1,0 +1,33 @@
+{
+ "task": "lift",
+ "demos": 200,
+ "frames": 9666,
+ "largest_difference": {
+  "robot0_eef_pos": 6.661338147750939e-16,
+  "robot0_eef_quat": 1.1102230246251565e-15,
+  "robot0_gripper_qpos": 0.0,
+  "robot0_joint_pos": 0.0,
+  "robot0_joint_vel": 0.0,
+  "robot0_gripper_qvel": 0.0,
+  "object": 6.661338147750939e-16
+ },
+ "median_difference": {
+  "robot0_eef_pos": 1.249000902703301e-16,
+  "robot0_eef_quat": 1.3568790188656088e-16,
+  "robot0_gripper_qpos": 0.0,
+  "robot0_joint_pos": 0.0,
+  "robot0_joint_vel": 0.0,
+  "robot0_gripper_qvel": 0.0,
+  "object": 1.249000902703301e-16
+ },
+ "share_over_001": {
+  "robot0_eef_pos": 0.0,
+  "robot0_eef_quat": 0.0,
+  "robot0_gripper_qpos": 0.0,
+  "robot0_joint_pos": 0.0,
+  "robot0_joint_vel": 0.0,
+  "robot0_gripper_qvel": 0.0,
+  "object": 0.0
+ },
+ "reward_equal": 1.0
+}

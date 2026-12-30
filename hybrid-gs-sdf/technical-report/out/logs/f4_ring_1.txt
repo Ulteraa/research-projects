@@ -1,0 +1,1 @@
+ring both 1 250 s {'heldout': 31.7512, 'mean_depth': 0.0465, 'median_depth': 0.0092, 'depth_far': 0.0786, 'distance': 0.026, 'far': 0.2841, 'wrong_distance': 0.0276, 'wrong_far': 0.2642, 'coupling': 0.022} {'iou': 0.742, 'slope': 0.89, 'chamfer': 0.046}

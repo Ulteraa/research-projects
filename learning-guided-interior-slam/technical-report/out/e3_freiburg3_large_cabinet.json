@@ -1,0 +1,53 @@
+[
+ {
+  "seq": "freiburg3_large_cabinet",
+  "k": 40,
+  "of": 40,
+  "t": 30.096065998077393,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": -0.07270377174957612,
+   "support_points": 72073,
+   "support_area_m2": 31.840000000000003
+  },
+  "manhattan": {
+   "angle_rad": -0.026613422601657843,
+   "angle_deg": -1.5248367934730696,
+   "concentration": 0.30039532602564745
+  },
+  "box": null,
+  "forced": [
+   [
+    -5.099370507654452,
+    0.14587479026077438
+   ],
+   [
+    1.0984339717220302,
+    -0.019108952636934226
+   ],
+   [
+    1.1090780841670438,
+    0.3807494008712277
+   ],
+   [
+    -5.088726395209439,
+    0.5457331437689363
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ }
+]

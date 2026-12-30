@@ -1,0 +1,27 @@
+{
+ "frame": "as stored",
+ "stored": {
+  "name": "stored alignment",
+  "median_cm": 2.358931489288807,
+  "rmse_cm": 5.209285765886307,
+  "p90_cm": 7.653673514723779,
+  "within_2cm": 0.4406,
+  "within_5cm": 0.77002,
+  "within_10cm": 0.94926,
+  "rmse_within_50cm": 5.209285765886307,
+  "beyond_50cm": 0.0
+ },
+ "icp": {
+  "name": "after rigid ICP to the reference",
+  "median_cm": 2.0929155871272087,
+  "rmse_cm": 5.016754195094109,
+  "p90_cm": 7.513875141739845,
+  "within_2cm": 0.48332,
+  "within_5cm": 0.79675,
+  "within_10cm": 0.95038,
+  "rmse_within_50cm": 5.016754195094109,
+  "beyond_50cm": 0.0
+ },
+ "icp_rotation_deg": 0.5907871609903287,
+ "icp_translation_cm": 2.6028618183808265
+}

@@ -1,0 +1,216 @@
+{
+  "data_quality": {
+    "unique_examples_checked": 21,
+    "conflicting_signature_count": 0,
+    "conflicting_example_count": 0,
+    "affected_base_claim_count": 0
+  },
+  "systems": {
+    "agent": {
+      "examples": 21,
+      "accuracy": 0.7142857142857143,
+      "accuracy_95ci": [
+        0.5238095238095237,
+        0.9047619047619048
+      ],
+      "accuracy_ci_method": "base-claim cluster bootstrap, 2000 resamples",
+      "macro_f1": 0.7167277167277167,
+      "coverage": 1.0,
+      "selective_accuracy": 0.7142857142857143,
+      "abstention_rate": 0.0,
+      "schema_validity": 1.0,
+      "citation_presence_on_decisions": 1.0,
+      "claim_span_presence_on_decisions": 1.0,
+      "mean_latency_seconds": 4.418227659094901,
+      "triplet_consistency": 0.42857142857142855,
+      "support_contradict_separation": 0.8571428571428571,
+      "predicted_distribution": {
+        "SUPPORT": 8,
+        "CONTRADICT": 6,
+        "NEUTRAL": 7,
+        "ABSTAIN": 0
+      },
+      "certainty_distribution": {
+        "HIGH": 21
+      },
+      "per_label": {
+        "SUPPORT": {
+          "precision": 0.625,
+          "recall": 0.7142857142857143,
+          "f1": 0.6666666666666666,
+          "support": 7
+        },
+        "CONTRADICT": {
+          "precision": 0.8333333333333334,
+          "recall": 0.7142857142857143,
+          "f1": 0.7692307692307692,
+          "support": 7
+        },
+        "NEUTRAL": {
+          "precision": 0.7142857142857143,
+          "recall": 0.7142857142857143,
+          "f1": 0.7142857142857143,
+          "support": 7
+        }
+      },
+      "per_domain": {
+        "biology": {
+          "examples": 9,
+          "accuracy": 0.6666666666666666
+        },
+        "chemistry": {
+          "examples": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "physics": {
+          "examples": 6,
+          "accuracy": 0.6666666666666666
+        }
+      },
+      "confusion": {
+        "SUPPORT": {
+          "SUPPORT": 5,
+          "CONTRADICT": 1,
+          "NEUTRAL": 1,
+          "ABSTAIN": 0
+        },
+        "CONTRADICT": {
+          "SUPPORT": 1,
+          "CONTRADICT": 5,
+          "NEUTRAL": 1,
+          "ABSTAIN": 0
+        },
+        "NEUTRAL": {
+          "SUPPORT": 2,
+          "CONTRADICT": 0,
+          "NEUTRAL": 5,
+          "ABSTAIN": 0
+        }
+      },
+      "tool_usage": {
+        "denominator": 21,
+        "trace_complete_count": 21,
+        "trace_complete_rate": 1.0,
+        "ocr_available_count": 21,
+        "ocr_available_rate": 1.0,
+        "crop_selected_count": 21,
+        "crop_selected_rate": 1.0,
+        "crop_observed_count": 2,
+        "crop_observed_rate": 0.09523809523809523,
+        "crop_cited_count": 2,
+        "crop_cited_rate": 0.09523809523809523,
+        "calculator_requested_count": 0,
+        "calculator_succeeded_count": 0,
+        "masked_plan_count": 21,
+        "host_decision_count": 21,
+        "probe_cache_hit_count": 7,
+        "schema_retry_count": 1,
+        "semantic_normalization_count": 2,
+        "counterfactual_pairs_compared": 7,
+        "counterfactual_prompt_invariant_count": 7,
+        "counterfactual_prompt_invariance_rate": 1.0
+      }
+    },
+    "baseline": {
+      "examples": 21,
+      "accuracy": 0.42857142857142855,
+      "accuracy_95ci": [
+        0.19047619047619047,
+        0.6190476190476191
+      ],
+      "accuracy_ci_method": "base-claim cluster bootstrap, 2000 resamples",
+      "macro_f1": 0.45098039215686275,
+      "coverage": 0.9523809523809523,
+      "selective_accuracy": 0.45,
+      "abstention_rate": 0.047619047619047616,
+      "schema_validity": 1.0,
+      "citation_presence_on_decisions": 1.0,
+      "claim_span_presence_on_decisions": 1.0,
+      "mean_latency_seconds": 13.075415445580369,
+      "triplet_consistency": 0.0,
+      "support_contradict_separation": 0.7142857142857143,
+      "predicted_distribution": {
+        "SUPPORT": 5,
+        "CONTRADICT": 10,
+        "NEUTRAL": 5,
+        "ABSTAIN": 1
+      },
+      "certainty_distribution": {
+        "HIGH": 19,
+        "MEDIUM": 2
+      },
+      "per_label": {
+        "SUPPORT": {
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "f1": 0.5,
+          "support": 7
+        },
+        "CONTRADICT": {
+          "precision": 0.3,
+          "recall": 0.42857142857142855,
+          "f1": 0.3529411764705882,
+          "support": 7
+        },
+        "NEUTRAL": {
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "f1": 0.5,
+          "support": 7
+        }
+      },
+      "per_domain": {
+        "biology": {
+          "examples": 9,
+          "accuracy": 0.2222222222222222
+        },
+        "chemistry": {
+          "examples": 6,
+          "accuracy": 0.6666666666666666
+        },
+        "physics": {
+          "examples": 6,
+          "accuracy": 0.5
+        }
+      },
+      "confusion": {
+        "SUPPORT": {
+          "SUPPORT": 3,
+          "CONTRADICT": 4,
+          "NEUTRAL": 0,
+          "ABSTAIN": 0
+        },
+        "CONTRADICT": {
+          "SUPPORT": 2,
+          "CONTRADICT": 3,
+          "NEUTRAL": 2,
+          "ABSTAIN": 0
+        },
+        "NEUTRAL": {
+          "SUPPORT": 0,
+          "CONTRADICT": 3,
+          "NEUTRAL": 3,
+          "ABSTAIN": 1
+        }
+      }
+    }
+  },
+  "paired_comparison": {
+    "shared_examples": 21,
+    "base_claim_clusters": 7,
+    "agent_minus_baseline_accuracy": 0.2857142857142857,
+    "delta_95ci": [
+      0.14285714285714285,
+      0.42857142857142855
+    ],
+    "ci_method": "paired base-claim cluster bootstrap, 2000 resamples"
+  },
+  "evaluation_context": {
+    "protocol_name": "ClaimLens MuSciClaims pair-blinded counterfactual protocol v4.3",
+    "phase": "development",
+    "selection_sha256": "c0d58ae88f6ba8b9f232a063aae83ed78bfc842156739cd9eb4165a10effc3b1",
+    "excluded_development_base_claims": 0,
+    "excluded_input_conflict_base_claims": 110,
+    "probe_plan_sha256": "2d3850551684a21b09983c529dbf9541a79d504e07194eaf003193d21f2a115c"
+  }
+}

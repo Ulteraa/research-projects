@@ -1,0 +1,1069 @@
+[
+ {
+  "seq": "freiburg1_room",
+  "k": 5,
+  "of": 63,
+  "t": 3.1678850650787354,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": 0.7469845484711692,
+   "support_points": 3362,
+   "support_area_m2": 1.7600000000000002
+  },
+  "manhattan": {
+   "angle_rad": -0.044488005140414684,
+   "angle_deg": -2.548974933502073,
+   "concentration": 0.5806187414804268
+  },
+  "box": null,
+  "forced": [
+   [
+    -1.2744880135759924,
+    2.091384458426023
+   ],
+   [
+    0.07417625849400176,
+    2.0313454607503467
+   ],
+   [
+    0.08751825797748547,
+    2.3310486323214574
+   ],
+   [
+    -1.2611460140925088,
+    2.391087629997134
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 10,
+  "of": 63,
+  "t": 5.699885845184326,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair.",
+   "No reliable ceiling plane."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": null,
+  "floor": {
+   "z_m": 0.01,
+   "support_points": 3010,
+   "support_area_m2": 1.5
+  },
+  "manhattan": {
+   "angle_rad": -0.04325071939727636,
+   "angle_deg": -2.478083682368539,
+   "concentration": 0.3424172865213821
+  },
+  "box": null,
+  "forced": null,
+  "envelope": null,
+  "persistent": [
+   0,
+   0
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 15,
+  "of": 63,
+  "t": 8.467854976654053,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": {
+   "z_m": 3.0452722724871797,
+   "support_points": 270,
+   "support_area_m2": 0.29000000000000004
+  },
+  "floor": {
+   "z_m": 0.01,
+   "support_points": 3881,
+   "support_area_m2": 2.06
+  },
+  "manhattan": {
+   "angle_rad": 0.005621264286233081,
+   "angle_deg": 0.32207471912877467,
+   "concentration": 0.25078771449741916
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.171684281296837,
+    -0.01311957438015257
+   ],
+   [
+    0.47827385065226874,
+    0.0017766975278226862
+   ],
+   [
+    0.46281545527606793,
+    2.75173324955049
+   ],
+   [
+    -2.1871426766730377,
+    2.7368369776425143
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   2,
+   1
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 20,
+  "of": 63,
+  "t": 11.368006944656372,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": {
+   "z_m": 3.0452722724871797,
+   "support_points": 270,
+   "support_area_m2": 0.29000000000000004
+  },
+  "floor": {
+   "z_m": 0.01,
+   "support_points": 6361,
+   "support_area_m2": 3.1100000000000003
+  },
+  "manhattan": {
+   "angle_rad": -0.01966358195363304,
+   "angle_deg": -1.1266402560527833,
+   "concentration": 0.27611981909731703
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.2183231654038775,
+    0.021666846375667518
+   ],
+   [
+    2.380787553403451,
+    -0.06877980171804757
+   ],
+   [
+    2.4348589191116505,
+    2.6806885627863437
+   ],
+   [
+    -2.164251799695678,
+    2.771135210880059
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   3,
+   1
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 25,
+  "of": 63,
+  "t": 15.60382604598999,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": {
+   "z_m": 3.0452722724871797,
+   "support_points": 270,
+   "support_area_m2": 0.29000000000000004
+  },
+  "floor": {
+   "z_m": 0.01,
+   "support_points": 8082,
+   "support_area_m2": 4.0200000000000005
+  },
+  "manhattan": {
+   "angle_rad": -0.014745779679131744,
+   "angle_deg": -0.8448709412440222,
+   "concentration": 0.3062522204622942
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.205661044463272,
+    0.05158437859817433
+   ],
+   [
+    2.393838857156316,
+    -0.01624374979450333
+   ],
+   [
+    2.4336510194737575,
+    2.683462714199613
+   ],
+   [
+    -2.16584888214583,
+    2.75129084259229
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   3,
+   1
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 30,
+  "of": 63,
+  "t": 18.367964029312134,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent X-wall pair.",
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": {
+   "z_m": 2.4610758483168995,
+   "support_points": 343,
+   "support_area_m2": 0.6300000000000001
+  },
+  "floor": {
+   "z_m": 0.01,
+   "support_points": 13019,
+   "support_area_m2": 6.210000000000001
+  },
+  "manhattan": {
+   "angle_rad": -0.033962036689035344,
+   "angle_deg": -1.9458813659501815,
+   "concentration": 0.3497762092522152
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.344310694344343,
+    -3.0116776112716592
+   ],
+   [
+    2.303007862055024,
+    -3.1695707249465457
+   ],
+   [
+    2.499949810294667,
+    2.627084678734385
+   ],
+   [
+    -2.1473687461047,
+    2.7849777924092716
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   2,
+   0
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 35,
+  "of": 63,
+  "t": 23.40393900871277,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "scores": {},
+  "ceiling": {
+   "z_m": 2.9896279063854494,
+   "support_points": 3606,
+   "support_area_m2": 1.9900000000000002
+  },
+  "floor": {
+   "z_m": 0.01,
+   "support_points": 16879,
+   "support_area_m2": 7.550000000000001
+  },
+  "manhattan": {
+   "angle_rad": -0.016087436791097323,
+   "angle_deg": -0.9217422313133609,
+   "concentration": 0.35855514165993013
+  },
+  "box": null,
+  "forced": [
+   [
+    -2.2955582422315084,
+    -5.723310881991182
+   ],
+   [
+    2.3038465176744976,
+    -5.79730989924023
+   ],
+   [
+    2.4405838321564346,
+    2.701590200586085
+   ],
+   [
+    -2.1588209277495714,
+    2.775589217835133
+   ]
+  ],
+  "envelope": null,
+  "persistent": [
+   4,
+   1
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 40,
+  "of": 63,
+  "t": 26.603495836257935,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "Fewer than three perimeter walls have strong structural coverage.",
+   "Unsupported perimeter walls: x_max, y_min."
+  ],
+  "strong": [
+   "y_max"
+  ],
+  "weak": [
+   "x_min"
+  ],
+  "unsupported": [
+   "x_max",
+   "y_min"
+  ],
+  "scores": {
+   "x_min": {
+    "support_points": 6181,
+    "tangent_span_m": 4.2397360810071,
+    "vertical_span_m": 2.0599999999999996,
+    "tangent_coverage": 0.2545454545454545,
+    "vertical_coverage": 0.85,
+    "passes": false
+   },
+   "x_max": {
+    "support_points": 5298,
+    "tangent_span_m": 1.5610501878037704,
+    "vertical_span_m": 2.06,
+    "tangent_coverage": 0.14545454545454545,
+    "vertical_coverage": 0.35,
+    "passes": false
+   },
+   "y_min": {
+    "support_points": 1383,
+    "tangent_span_m": 3.3016335910785637,
+    "vertical_span_m": 2.4779999999999998,
+    "tangent_coverage": 0.17857142857142858,
+    "vertical_coverage": 0.0,
+    "passes": false
+   },
+   "y_max": {
+    "support_points": 9367,
+    "tangent_span_m": 3.753799104754292,
+    "vertical_span_m": 2.06,
+    "tangent_coverage": 0.5,
+    "vertical_coverage": 0.95,
+    "passes": true
+   }
+  },
+  "ceiling": {
+   "z_m": 2.987515053616063,
+   "support_points": 3623,
+   "support_area_m2": 2.0900000000000003
+  },
+  "floor": {
+   "z_m": 0.01,
+   "support_points": 20068,
+   "support_area_m2": 9.740000000000002
+  },
+  "manhattan": {
+   "angle_rad": -0.01892564439407684,
+   "angle_deg": -1.084359548346029,
+   "concentration": 0.31473397614917115
+  },
+  "box": [
+   [
+    -2.25870447852726,
+    -5.669405891003036
+   ],
+   [
+    1.8405612743569228,
+    -5.746996400930176
+   ],
+   [
+    1.9947960684803847,
+    2.401544059071308
+   ],
+   [
+    -2.104469684403798,
+    2.4791345689984485
+   ]
+  ],
+  "forced": [
+   [
+    -3.508480622699267,
+    -5.6457502477325665
+   ],
+   [
+    2.2904806862588454,
+    -5.755512432507546
+   ],
+   [
+    2.4503928347672197,
+    2.69297430209522
+   ],
+   [
+    -3.3485684741908925,
+    2.802736486870199
+   ]
+  ],
+  "envelope": {
+   "x_min_m": -2.1510092245478285,
+   "x_max_m": 1.948990775452157,
+   "y_min_m": -5.711135473281052,
+   "y_max_m": 2.438864526718919,
+   "width_m": 4.099999999999985,
+   "length_m": 8.14999999999997,
+   "area_m2": 33.41499999999976,
+   "floor_support_fraction": 0.2914858596438747
+  },
+  "persistent": [
+   5,
+   6
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 45,
+  "of": 63,
+  "t": 29.50380301475525,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "Fewer than three perimeter walls have strong structural coverage.",
+   "Unsupported perimeter walls: x_max, y_min."
+  ],
+  "strong": [
+   "x_min",
+   "y_max"
+  ],
+  "weak": [],
+  "unsupported": [
+   "x_max",
+   "y_min"
+  ],
+  "scores": {
+   "x_min": {
+    "support_points": 8475,
+    "tangent_span_m": 4.2594894308086895,
+    "vertical_span_m": 2.0799999999999996,
+    "tangent_coverage": 0.5,
+    "vertical_coverage": 0.95,
+    "passes": true
+   },
+   "x_max": {
+    "support_points": 5294,
+    "tangent_span_m": 1.5609204095210298,
+    "vertical_span_m": 2.06,
+    "tangent_coverage": 0.16666666666666666,
+    "vertical_coverage": 0.35,
+    "passes": false
+   },
+   "y_min": {
+    "support_points": 1371,
+    "tangent_span_m": 3.2401908368077024,
+    "vertical_span_m": 2.42,
+    "tangent_coverage": 0.14814814814814814,
+    "vertical_coverage": 0.0,
+    "passes": false
+   },
+   "y_max": {
+    "support_points": 9472,
+    "tangent_span_m": 3.641150975204811,
+    "vertical_span_m": 2.1053316594382063,
+    "tangent_coverage": 0.6666666666666666,
+    "vertical_coverage": 1.0,
+    "passes": true
+   }
+  },
+  "ceiling": {
+   "z_m": 2.987515053616063,
+   "support_points": 3623,
+   "support_area_m2": 2.0900000000000003
+  },
+  "floor": {
+   "z_m": 0.01,
+   "support_points": 25062,
+   "support_area_m2": 11.370000000000001
+  },
+  "manhattan": {
+   "angle_rad": -0.01713469380705028,
+   "angle_deg": -0.9817456383929299,
+   "concentration": 0.33559966737782926
+  },
+  "box": [
+   [
+    -2.1975469602950315,
+    -5.668644139064192
+   ],
+   [
+    1.85185851884398,
+    -5.738036253305208
+   ],
+   [
+    1.9906427473260127,
+    2.360774704972814
+   ],
+   [
+    -2.0587627318129984,
+    2.4301668192138304
+   ]
+  ],
+  "forced": [
+   [
+    -3.4973561264384174,
+    -5.646370127085594
+   ],
+   [
+    2.3017924609705367,
+    -5.745746488220877
+   ],
+   [
+    2.446573538831423,
+    2.7030130917111332
+   ],
+   [
+    -3.352575048577531,
+    2.802389452846416
+   ]
+  ],
+  "envelope": {
+   "x_min_m": -2.1000986419739256,
+   "x_max_m": 1.94990135802606,
+   "y_min_m": -5.705464460675223,
+   "y_max_m": 2.394535539324748,
+   "width_m": 4.049999999999986,
+   "length_m": 8.099999999999971,
+   "area_m2": 32.804999999999765,
+   "floor_support_fraction": 0.34659350708733677
+  },
+  "persistent": [
+   5,
+   8
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 50,
+  "of": 63,
+  "t": 33.141979932785034,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "Fewer than three perimeter walls have strong structural coverage.",
+   "Unsupported perimeter walls: x_max, y_min."
+  ],
+  "strong": [
+   "x_min",
+   "y_max"
+  ],
+  "weak": [],
+  "unsupported": [
+   "x_max",
+   "y_min"
+  ],
+  "scores": {
+   "x_min": {
+    "support_points": 9011,
+    "tangent_span_m": 4.2398492988537,
+    "vertical_span_m": 2.1799999999999997,
+    "tangent_coverage": 0.5,
+    "vertical_coverage": 0.95,
+    "passes": true
+   },
+   "x_max": {
+    "support_points": 5237,
+    "tangent_span_m": 1.419428526379066,
+    "vertical_span_m": 2.04,
+    "tangent_coverage": 0.16666666666666666,
+    "vertical_coverage": 0.35,
+    "passes": false
+   },
+   "y_min": {
+    "support_points": 1380,
+    "tangent_span_m": 3.2007047210758306,
+    "vertical_span_m": 2.4,
+    "tangent_coverage": 0.14814814814814814,
+    "vertical_coverage": 0.0,
+    "passes": false
+   },
+   "y_max": {
+    "support_points": 10433,
+    "tangent_span_m": 3.640775744521033,
+    "vertical_span_m": 2.12,
+    "tangent_coverage": 0.6296296296296297,
+    "vertical_coverage": 1.0,
+    "passes": true
+   }
+  },
+  "ceiling": {
+   "z_m": 2.987515053616063,
+   "support_points": 3623,
+   "support_area_m2": 2.0900000000000003
+  },
+  "floor": {
+   "z_m": 0.014364085468419937,
+   "support_points": 27153,
+   "support_area_m2": 12.180000000000001
+  },
+  "manhattan": {
+   "angle_rad": -0.01877661316492943,
+   "angle_deg": -1.0758206879002354,
+   "concentration": 0.3379965317478479
+  },
+  "box": [
+   [
+    -2.201973063849438,
+    -5.6535869369973675
+   ],
+   [
+    1.847313020691886,
+    -5.729627751958018
+   ],
+   [
+    1.9993946506131894,
+    2.368944417124629
+   ],
+   [
+    -2.0498914339281344,
+    2.4449852320852807
+   ]
+  ],
+  "forced": [
+   [
+    -3.5017439058009736,
+    -5.629178774170491
+   ],
+   [
+    2.2972336967520333,
+    -5.738076731398091
+   ],
+   [
+    2.4558867551267265,
+    2.7104337412868924
+   ],
+   [
+    -3.3430908474262804,
+    2.819331698514492
+   ]
+  ],
+  "envelope": {
+   "x_min_m": -2.095435932800051,
+   "x_max_m": 1.9545640671999345,
+   "y_min_m": -5.693933515561639,
+   "y_max_m": 2.406066484438332,
+   "width_m": 4.049999999999986,
+   "length_m": 8.099999999999971,
+   "area_m2": 32.804999999999765,
+   "floor_support_fraction": 0.3712848651120283
+  },
+  "persistent": [
+   5,
+   6
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 55,
+  "of": 63,
+  "t": 37.4037139415741,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "Fewer than three perimeter walls have strong structural coverage.",
+   "Unsupported perimeter walls: x_max, y_min."
+  ],
+  "strong": [
+   "x_min",
+   "y_max"
+  ],
+  "weak": [],
+  "unsupported": [
+   "x_max",
+   "y_min"
+  ],
+  "scores": {
+   "x_min": {
+    "support_points": 8919,
+    "tangent_span_m": 4.2392106138793615,
+    "vertical_span_m": 2.1599999999999997,
+    "tangent_coverage": 0.4727272727272727,
+    "vertical_coverage": 0.95,
+    "passes": true
+   },
+   "x_max": {
+    "support_points": 5257,
+    "tangent_span_m": 1.5404413461377218,
+    "vertical_span_m": 2.04,
+    "tangent_coverage": 0.14545454545454545,
+    "vertical_coverage": 0.35,
+    "passes": false
+   },
+   "y_min": {
+    "support_points": 1257,
+    "tangent_span_m": 3.2805450509366265,
+    "vertical_span_m": 2.48,
+    "tangent_coverage": 0.14814814814814814,
+    "vertical_coverage": 0.0,
+    "passes": false
+   },
+   "y_max": {
+    "support_points": 10705,
+    "tangent_span_m": 3.620345406938691,
+    "vertical_span_m": 2.12,
+    "tangent_coverage": 0.5925925925925926,
+    "vertical_coverage": 1.0,
+    "passes": true
+   }
+  },
+  "ceiling": {
+   "z_m": 2.987515053616063,
+   "support_points": 3623,
+   "support_area_m2": 2.0900000000000003
+  },
+  "floor": {
+   "z_m": 0.01374367887939326,
+   "support_points": 27335,
+   "support_area_m2": 12.330000000000002
+  },
+  "manhattan": {
+   "angle_rad": -0.019391221938533095,
+   "angle_deg": -1.111035176679437,
+   "concentration": 0.33447952687976856
+  },
+  "box": [
+   [
+    -2.2044546257523927,
+    -5.698961403890856
+   ],
+   [
+    1.844783958643221,
+    -5.777490931087236
+   ],
+   [
+    2.0028125133717394,
+    2.3709768375113467
+   ],
+   [
+    -2.0464260710238746,
+    2.4495063647077266
+   ]
+  ],
+  "forced": [
+   [
+    -3.5042102207435777,
+    -5.673754395161153
+   ],
+   [
+    2.2946993569094007,
+    -5.786216434109056
+   ],
+   [
+    2.4595144139882232,
+    2.7121855331409983
+   ],
+   [
+    -3.339395163664755,
+    2.824647572088901
+   ]
+  ],
+  "envelope": {
+   "x_min_m": -2.0935372798982828,
+   "x_max_m": 1.9564627201017029,
+   "y_min_m": -5.740634367185812,
+   "y_max_m": 2.4093656328141595,
+   "width_m": 4.049999999999986,
+   "length_m": 8.149999999999972,
+   "area_m2": 33.007499999999766,
+   "floor_support_fraction": 0.37355146557600816
+  },
+  "persistent": [
+   6,
+   6
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 60,
+  "of": 63,
+  "t": 40.63962697982788,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "Fewer than three perimeter walls have strong structural coverage.",
+   "Unsupported perimeter walls: x_max, y_min."
+  ],
+  "strong": [
+   "x_min",
+   "y_max"
+  ],
+  "weak": [],
+  "unsupported": [
+   "x_max",
+   "y_min"
+  ],
+  "scores": {
+   "x_min": {
+    "support_points": 8948,
+    "tangent_span_m": 4.2408986797872466,
+    "vertical_span_m": 2.1599999999999997,
+    "tangent_coverage": 0.4727272727272727,
+    "vertical_coverage": 0.95,
+    "passes": true
+   },
+   "x_max": {
+    "support_points": 5256,
+    "tangent_span_m": 1.5405856993472717,
+    "vertical_span_m": 2.04,
+    "tangent_coverage": 0.14545454545454545,
+    "vertical_coverage": 0.35,
+    "passes": false
+   },
+   "y_min": {
+    "support_points": 1283,
+    "tangent_span_m": 3.2617580612627566,
+    "vertical_span_m": 2.477999999999997,
+    "tangent_coverage": 0.14814814814814814,
+    "vertical_coverage": 0.0,
+    "passes": false
+   },
+   "y_max": {
+    "support_points": 10968,
+    "tangent_span_m": 3.6203955183222014,
+    "vertical_span_m": 2.1136724630391126,
+    "tangent_coverage": 0.5185185185185185,
+    "vertical_coverage": 1.0,
+    "passes": true
+   }
+  },
+  "ceiling": {
+   "z_m": 2.987515053616063,
+   "support_points": 3623,
+   "support_area_m2": 2.0900000000000003
+  },
+  "floor": {
+   "z_m": 0.013862553015287975,
+   "support_points": 27647,
+   "support_area_m2": 12.47
+  },
+  "manhattan": {
+   "angle_rad": -0.019427015594490015,
+   "angle_deg": -1.1130860020991118,
+   "concentration": 0.3339803110387159
+  },
+  "box": [
+   [
+    -2.204190921381357,
+    -5.694120540394391
+   ],
+   [
+    1.845044849561465,
+    -5.772795004593212
+   ],
+   [
+    2.003365067640574,
+    2.3756671023658016
+   ],
+   [
+    -2.045870703302248,
+    2.4543415665646227
+   ]
+  ],
+  "forced": [
+   [
+    -3.5039456132889297,
+    -5.668867008676251
+   ],
+   [
+    2.2949599352217787,
+    -5.781536611726414
+   ],
+   [
+    2.460079181071156,
+    2.7168594507461754
+   ],
+   [
+    -3.338826367439552,
+    2.829529053796339
+   ]
+  ],
+  "envelope": {
+   "x_min_m": -2.0931621832705702,
+   "x_max_m": 1.9568378167294154,
+   "y_min_m": -5.7358642261621995,
+   "y_max_m": 2.4141357738377724,
+   "width_m": 4.049999999999986,
+   "length_m": 8.149999999999972,
+   "area_m2": 33.007499999999766,
+   "floor_support_fraction": 0.37779292585018825
+  },
+  "persistent": [
+   5,
+   7
+  ]
+ },
+ {
+  "seq": "freiburg1_room",
+  "k": 63,
+  "of": 63,
+  "t": 43.83964705467224,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "Fewer than three perimeter walls have strong structural coverage.",
+   "Unsupported perimeter walls: x_max, y_min."
+  ],
+  "strong": [
+   "x_min",
+   "y_max"
+  ],
+  "weak": [],
+  "unsupported": [
+   "x_max",
+   "y_min"
+  ],
+  "scores": {
+   "x_min": {
+    "support_points": 8935,
+    "tangent_span_m": 4.240632672515116,
+    "vertical_span_m": 2.1599999999999997,
+    "tangent_coverage": 0.4727272727272727,
+    "vertical_coverage": 0.95,
+    "passes": true
+   },
+   "x_max": {
+    "support_points": 5257,
+    "tangent_span_m": 1.540567550197542,
+    "vertical_span_m": 2.04,
+    "tangent_coverage": 0.14545454545454545,
+    "vertical_coverage": 0.35,
+    "passes": false
+   },
+   "y_min": {
+    "support_points": 1285,
+    "tangent_span_m": 3.261761409601122,
+    "vertical_span_m": 2.48,
+    "tangent_coverage": 0.14814814814814814,
+    "vertical_coverage": 0.0,
+    "passes": false
+   },
+   "y_max": {
+    "support_points": 11055,
+    "tangent_span_m": 3.6202502657309052,
+    "vertical_span_m": 2.12,
+    "tangent_coverage": 0.6296296296296297,
+    "vertical_coverage": 1.0,
+    "passes": true
+   }
+  },
+  "ceiling": {
+   "z_m": 2.9875406082114733,
+   "support_points": 3628,
+   "support_area_m2": 2.1
+  },
+  "floor": {
+   "z_m": 0.01687484852120252,
+   "support_points": 29681,
+   "support_area_m2": 13.170000000000002
+  },
+  "manhattan": {
+   "angle_rad": -0.019519911136542813,
+   "angle_deg": -1.1184085245943172,
+   "concentration": 0.33306862574242113
+  },
+  "box": [
+   [
+    -2.204440627667649,
+    -5.693785031637997
+   ],
+   [
+    1.844787817296581,
+    -5.772835651448655
+   ],
+   [
+    2.0038649904958055,
+    2.375611713108993
+   ],
+   [
+    -2.0453634544684243,
+    2.4546623329196504
+   ]
+  ],
+  "forced": [
+   [
+    -3.5041929680265373,
+    -5.668410758612354
+   ],
+   [
+    2.294702088959273,
+    -5.781619053649838
+   ],
+   [
+    2.460610797203863,
+    2.7167616333121236
+   ],
+   [
+    -3.3382842597819473,
+    2.8299699283496085
+   ]
+  ],
+  "envelope": {
+   "x_min_m": -2.092885545423962,
+   "x_max_m": 1.9571144545760237,
+   "y_min_m": -5.735728075943985,
+   "y_max_m": 2.414271924055986,
+   "width_m": 4.049999999999986,
+   "length_m": 8.14999999999997,
+   "area_m2": 33.00749999999976,
+   "floor_support_fraction": 0.3990002272210891
+  },
+  "persistent": [
+   5,
+   7
+  ]
+ }
+]

@@ -1,0 +1,28 @@
+{
+  "conservative": {
+    "input": "/workspace/interior-slam/results/tum_fr1_room_baseline/tsdf/final/structure_baseline/final_structured_model/room_envelope_conservative.glb",
+    "output_glb": "/workspace/interior-slam/results/tum_fr1_room_baseline/tsdf/final/structure_baseline/final_structured_model/room_envelope_conservative_final.glb",
+    "output_ply": "/workspace/interior-slam/results/tum_fr1_room_baseline/tsdf/final/structure_baseline/final_structured_model/room_envelope_conservative_final.ply",
+    "original_vertices": 24,
+    "original_faces": 12,
+    "final_vertices": 8,
+    "final_faces": 12,
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_area_m2": 106.32837318874914,
+    "volume_m3": 70.53604466024422
+  },
+  "probable_openings": {
+    "input": "/workspace/interior-slam/results/tum_fr1_room_baseline/tsdf/final/structure_baseline/final_structured_model/room_envelope_probable_openings.glb",
+    "output_glb": "/workspace/interior-slam/results/tum_fr1_room_baseline/tsdf/final/structure_baseline/final_structured_model/room_envelope_probable_openings_final.glb",
+    "output_ply": "/workspace/interior-slam/results/tum_fr1_room_baseline/tsdf/final/structure_baseline/final_structured_model/room_envelope_probable_openings_final.ply",
+    "original_vertices": 52,
+    "original_faces": 26,
+    "final_vertices": 20,
+    "final_faces": 26,
+    "watertight": false,
+    "winding_consistent": true,
+    "surface_area_m2": 105.7283730304182,
+    "volume_m3": null
+  }
+}

@@ -1,0 +1,1 @@
+star_project+strong_1 386 s {'total': 0.135, 'box': 1.0, 'iou': 0.775, 'slope': 0.998, 'error': 0.028, 'error_unsigned': 0.037, 'surface': 0.003, 'inside_negative': 0.773, 'outside_positive': 1.0, 'accuracy': 0.009, 'completeness': 0.005, 'chamfer': 0.007} {}

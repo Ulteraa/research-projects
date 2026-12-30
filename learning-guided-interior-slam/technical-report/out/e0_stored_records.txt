@@ -1,0 +1,18 @@
+== exact split, 13 keyframes
+e_SE3=8.9476 cm  e_Sim3=1.4960 cm  s*=1.113229  -> sigma_x=77.910 cm
+predicted e(g=1.09905) = 1.859437 cm, recorded 1.859437 cm, difference 0.0000 micrometre
+share of squared error due to scale before 97.20%, after 35.27%
+interval of g that keeps e(g) below 2 cm: s* +- 0.0170
+== pairs
+tested 23 accepted 22 inliers 21 median 1.0990540747163275
+mean of all 23 = 1.0602, median of all = 1.0879
+gap 1: n=11 median=1.1213 mean=1.1156 sd=0.0431
+gap 2: n=10 median=1.0741 mean=1.0749 sd=0.0327
+leave one pair out: 1.0935 .. 1.0999
+leave one keyframe out (13): 1.0879 .. 1.1053
+keyframe-block bootstrap 95%: 1.0615 .. 1.1276
+pair bootstrap in the project: 1.0800 .. 1.1213
+baselines of inlier pairs: 0.148 .. 1.290 m
+estimated_se3 rmse_m=4.405+-0.015 median_m=3.020+-0.014 p95_m=8.413+-0.022 coverage_below_2cm=33.365+-0.187 coverage_below_5cm=72.774+-0.131
+estimated_sim3 rmse_m=2.267+-0.074 median_m=1.360+-0.004 p95_m=4.289+-0.012 coverage_below_2cm=69.827+-0.170 coverage_below_5cm=97.447+-0.012
+estimated_rgbd_scale rmse_m=2.106+-0.008 median_m=1.330+-0.005 p95_m=4.182+-0.009 coverage_below_2cm=71.038+-0.205 coverage_below_5cm=97.710+-0.038

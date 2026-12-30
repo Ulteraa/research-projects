@@ -1,0 +1,6 @@
+47e47e58b8e03525a28001c0d68419efa3935d52ec24bfb2733cc9ad5abfa873  x6_dense.py
+646c887ebd7ca1319c3405c2e4ec7d623c52bd699b8b04755246755c8709c7ec  x7_blind.py
+bec2bed3848b061a5a35b1059488979a6a12c7fe64f6e9511960b29b4153b3d1  exlib.py
+4e57d0000b4c97d8f17ad36d0b8597ed6b08bde290fafca7f7f1bad7c1219152  x4_hybrid.py
+2026-12-29T19:32:15-05:00
+frozen before any scene other than courtyard (photos p12) was measured

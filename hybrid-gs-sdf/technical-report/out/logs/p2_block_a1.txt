@@ -1,0 +1,2 @@
+block_project_1 812 s {'total': 0.192, 'box': 1.0, 'iou': 0.669, 'slope': 0.0, 'error': 0.084, 'error_unsigned': 0.084, 'surface': 0.0, 'inside_negative': 0.9, 'outside_positive': 0.321, 'accuracy': 0.059, 'completeness': 0.233, 'chamfer': 0.146} {}
+block_rays+start+eik+sharp+strong_1 275 s {'total': 0.019, 'box': 1.0, 'iou': 0.967, 'slope': 0.997, 'error': 0.004, 'error_unsigned': 0.146, 'surface': 0.003, 'inside_negative': 1.0, 'outside_positive': 1.0, 'accuracy': 0.003, 'completeness': 0.004, 'chamfer': 0.004} {'radius': 0.421, 'A': 0.095, 'error': 0.001}

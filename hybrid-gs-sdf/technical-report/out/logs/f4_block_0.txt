@@ -1,0 +1,5 @@
+block alone 0 380 s {'heldout': 32.6919, 'mean_depth': 0.0241, 'median_depth': 0.006, 'depth_far': 0.0182, 'distance': 0.0224, 'far': 0.1925, 'wrong_distance': 0.0949, 'wrong_far': 0.625} {}
+block project 0 1881 s {'heldout': 32.6821, 'mean_depth': 0.0236, 'median_depth': 0.0061, 'depth_far': 0.0173, 'distance': 0.0221, 'far': 0.1969, 'wrong_distance': 0.0948, 'wrong_far': 0.625, 'coupling': 0.0004} {'iou': 0.0, 'slope': 0.0}
+block both 0 1772 s {'heldout': 32.6098, 'mean_depth': 0.0284, 'median_depth': 0.0041, 'depth_far': 0.0211, 'distance': 0.0081, 'far': 0.0524, 'wrong_distance': 0.0167, 'wrong_far': 0.25, 'coupling': 0.0041} {'iou': 0.985, 'slope': 0.982, 'chamfer': 0.002}
+block centres 0 1713 s {'heldout': 32.5249, 'mean_depth': 0.0291, 'median_depth': 0.0042, 'depth_far': 0.0208, 'distance': 0.0081, 'far': 0.056, 'wrong_distance': 0.0165, 'wrong_far': 0.25, 'coupling': 0.0054} {'iou': 0.987, 'slope': 0.987, 'chamfer': 0.003}
+block true 0 761 s {'heldout': 32.3142, 'mean_depth': 0.0292, 'median_depth': 0.0041, 'depth_far': 0.0179, 'distance': 0.0076, 'far': 0.0433, 'wrong_distance': 0.0155, 'wrong_far': 0.225} {}

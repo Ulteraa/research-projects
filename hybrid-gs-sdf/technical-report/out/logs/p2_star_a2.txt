@@ -1,0 +1,2 @@
+star_project_2 625 s {'total': 0.192, 'box': 1.0, 'iou': 0.296, 'slope': 0.0, 'error': 0.099, 'error_unsigned': 0.099, 'surface': 0.0, 'inside_negative': 0.818, 'outside_positive': 0.373, 'accuracy': 0.109, 'completeness': 0.27, 'chamfer': 0.189} {}
+star_rays+start+eik+sharp+strong_2 191 s {'total': 0.052, 'box': 1.0, 'iou': 0.902, 'slope': 0.886, 'error': 0.013, 'error_unsigned': 0.031, 'surface': 0.009, 'inside_negative': 1.0, 'outside_positive': 0.999, 'accuracy': 0.008, 'completeness': 0.009, 'chamfer': 0.009} {'radius': 0.335, 'A': 0.099, 'error': 0.001}

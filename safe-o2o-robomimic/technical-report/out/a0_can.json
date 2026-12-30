@@ -1,0 +1,33 @@
+{
+ "task": "can",
+ "demos": 200,
+ "frames": 23207,
+ "largest_difference": {
+  "robot0_eef_pos": 1.1102230246251565e-15,
+  "robot0_eef_quat": 1.1102230246251565e-15,
+  "robot0_gripper_qpos": 0.0,
+  "robot0_joint_pos": 0.0,
+  "robot0_joint_vel": 0.0,
+  "robot0_gripper_qvel": 0.0,
+  "object": 4.76837158203125e-07
+ },
+ "median_difference": {
+  "robot0_eef_pos": 1.6653345369377348e-16,
+  "robot0_eef_quat": 1.5959455978986625e-16,
+  "robot0_gripper_qpos": 0.0,
+  "robot0_joint_pos": 0.0,
+  "robot0_joint_vel": 0.0,
+  "robot0_gripper_qvel": 0.0,
+  "object": 1.643078828550415e-08
+ },
+ "share_over_001": {
+  "robot0_eef_pos": 0.0,
+  "robot0_eef_quat": 0.0,
+  "robot0_gripper_qpos": 0.0,
+  "robot0_joint_pos": 0.0,
+  "robot0_joint_vel": 0.0,
+  "robot0_gripper_qvel": 0.0,
+  "object": 0.0
+ },
+ "reward_equal": 1.0
+}

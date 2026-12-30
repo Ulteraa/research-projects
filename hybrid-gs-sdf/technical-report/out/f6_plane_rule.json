@@ -1,0 +1,154 @@
+{
+ "sphere": {
+  "space": "space",
+  "smallest": 0.2419713144912544,
+  "mean_distance": 0.2484557983335797,
+  "direction": [
+   0.9110651016235352,
+   0.3218148350715637,
+   0.25767356157302856
+  ],
+  "limit": 0.1,
+  "best_slope": 0.0,
+  "grows": false,
+  "slope_at_the_end": [
+   0.0,
+   0.0
+  ],
+  "steps": [
+   6000,
+   6000
+  ]
+ },
+ "torus": {
+  "space": "space",
+  "smallest": 0.0818892349955685,
+  "mean_distance": 0.08427089103661128,
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "limit": 0.1,
+  "best_slope": 0.18,
+  "grows": true,
+  "slope_at_the_end": [
+   0.179,
+   0.208
+  ],
+  "steps": [
+   6000,
+   6000
+  ]
+ },
+ "box": {
+  "space": "space",
+  "smallest": 0.14492170005312147,
+  "mean_distance": 0.14910898755935695,
+  "direction": [
+   0.01223963126540184,
+   -0.0741080790758133,
+   0.9971750974655151
+  ],
+  "limit": 0.1,
+  "best_slope": 0.0,
+  "grows": false,
+  "slope_at_the_end": [
+   0.0
+  ],
+  "steps": [
+   6000
+  ]
+ },
+ "rods": {
+  "space": "space",
+  "smallest": 0.0624252722468652,
+  "mean_distance": 0.06367357907241401,
+  "direction": [
+   -0.007136467378586531,
+   0.851344883441925,
+   -0.5245578289031982
+  ],
+  "limit": 0.1,
+  "best_slope": 0.366,
+  "grows": true,
+  "slope_at_the_end": [
+   0.949
+  ],
+  "steps": [
+   6000
+  ]
+ },
+ "circle": {
+  "space": "plane",
+  "smallest": 0.308858193043506,
+  "mean_distance": 0.3176866516494527,
+  "direction": [
+   -0.6018150231520484,
+   0.7986355100472927
+  ],
+  "limit": 0.1,
+  "best_slope": 0.0,
+  "grows": false,
+  "slope_at_the_end": [
+   0.0
+  ],
+  "steps": [
+   6000
+  ]
+ },
+ "ring": {
+  "space": "plane",
+  "smallest": 0.26416647714864083,
+  "mean_distance": 0.27022499389523846,
+  "direction": [
+   0.6494480483301839,
+   -0.7604059656000308
+  ],
+  "limit": 0.1,
+  "best_slope": 0.0,
+  "grows": false,
+  "slope_at_the_end": [
+   0.0
+  ],
+  "steps": [
+   6000
+  ]
+ },
+ "block": {
+  "space": "plane",
+  "smallest": 0.20376092367982546,
+  "mean_distance": 0.21185159002828632,
+  "direction": [
+   0.008726535498374096,
+   -0.9999619230641713
+  ],
+  "limit": 0.1,
+  "best_slope": 0.0,
+  "grows": false,
+  "slope_at_the_end": [
+   0.0
+  ],
+  "steps": [
+   6000
+  ]
+ },
+ "star": {
+  "space": "plane",
+  "smallest": 0.20553849275941713,
+  "mean_distance": 0.21497730215188876,
+  "direction": [
+   -0.5948227867513411,
+   0.8038568606172174
+  ],
+  "limit": 0.1,
+  "best_slope": 0.0,
+  "grows": false,
+  "slope_at_the_end": [
+   0.0
+  ],
+  "steps": [
+   6000
+  ]
+ }
+}

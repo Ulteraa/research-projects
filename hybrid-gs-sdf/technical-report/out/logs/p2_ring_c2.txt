@@ -1,0 +1,1 @@
+ring_project+strong_2 368 s {'total': 0.15, 'box': 1.0, 'iou': 0.001, 'slope': 0.828, 'error': 0.167, 'error_unsigned': 0.114, 'surface': 0.001, 'inside_negative': 0.0, 'outside_positive': 0.0, 'accuracy': 0.001, 'completeness': 0.002, 'chamfer': 0.002} {}

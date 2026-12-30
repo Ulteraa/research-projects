@@ -1,0 +1,30 @@
+{
+ "gaussian_test": {
+  "estimate": 1.2620455772604888,
+  "exact": 1.2773718532738632
+ },
+ "walker2d": {
+  "entropy_of_the_actions": 0.3937072946109481,
+  "rows_with_five_equal_actions": 0.0,
+  "entropy_left_by_the_clone": -3.2702864888379928,
+  "unexplained": 0.09638473391532898,
+  "uniform": 4.1588830833596715,
+  "smallest_penalty": {
+   "library": 4.4880518568330485,
+   "right": 0.8240580733841076,
+   "constant_critic": 8.253227645581772
+  }
+ },
+ "hopper": {
+  "entropy_of_the_actions": 1.4236360981085667,
+  "rows_with_five_equal_actions": 0.0,
+  "entropy_left_by_the_clone": -0.543653354969857,
+  "unexplained": 0.1517159342765808,
+  "uniform": 2.0794415416798357,
+  "smallest_penalty": {
+   "library": 5.517980660330667,
+   "right": 3.5506912072522434,
+   "constant_critic": 6.173786103901936
+  }
+ }
+}

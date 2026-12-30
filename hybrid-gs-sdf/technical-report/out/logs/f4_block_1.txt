@@ -1,0 +1,1 @@
+block both 1 239 s {'heldout': 31.1529, 'mean_depth': 0.0308, 'median_depth': 0.0039, 'depth_far': 0.0132, 'distance': 0.0078, 'far': 0.0406, 'wrong_distance': 0.0148, 'wrong_far': 0.2093, 'coupling': 0.0047} {'iou': 0.978, 'slope': 0.984, 'chamfer': 0.003}

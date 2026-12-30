@@ -1,0 +1,1 @@
+block_project+strong_2 329 s {'total': 0.139, 'box': 1.0, 'iou': 0.008, 'slope': 1.006, 'error': 0.182, 'error_unsigned': 0.039, 'surface': 0.002, 'inside_negative': 0.0, 'outside_positive': 0.0, 'accuracy': 0.003, 'completeness': 0.004, 'chamfer': 0.003} {}

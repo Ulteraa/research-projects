@@ -1,0 +1,24 @@
+{
+ "walker2d": {
+  "episodes": 1044,
+  "library_episodes": 1044,
+  "equal_to_ours": 1044,
+  "episodes_with_right_states": 1,
+  "rows": 999613,
+  "right_rows": 1000,
+  "transitions": 998627,
+  "our_transitions": 998627,
+  "terminated": 58
+ },
+ "hopper": {
+  "episodes": 1327,
+  "library_episodes": 1327,
+  "equal_to_ours": 1327,
+  "episodes_with_right_states": 1,
+  "rows": 999404,
+  "right_rows": 1000,
+  "transitions": 998718,
+  "our_transitions": 998718,
+  "terminated": 641
+ }
+}

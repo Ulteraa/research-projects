@@ -1,0 +1,150 @@
+{
+ "cases": {
+  "desk13": {
+   "error": -2.860670479380678,
+   "stored": -2.860670479380678,
+   "low": -7.064930061842578,
+   "high": 2.8321550993643196,
+   "pairs": 13
+  },
+  "freiburg1_desk": {
+   "error": -0.6419028879083188,
+   "stored": -0.6419028879083188,
+   "low": -6.741414629802667,
+   "high": 2.1409378054630945,
+   "pairs": 38
+  },
+  "freiburg1_desk2": {
+   "error": -0.8429385419869373,
+   "stored": -0.8429385419869373,
+   "low": -6.8922812287111945,
+   "high": 7.640376765281198,
+   "pairs": 26
+  },
+  "freiburg1_floor": {
+   "error": -1.440207689461348,
+   "stored": -1.440207689461348,
+   "low": -8.549107465652162,
+   "high": 1.4890731661225676,
+   "pairs": 27
+  },
+  "freiburg1_plant": {
+   "error": 1.1412112811391317,
+   "stored": 1.1412112811391317,
+   "low": -6.560196224223058,
+   "high": 4.034552718337059,
+   "pairs": 21
+  },
+  "freiburg1_room": {
+   "error": -3.8333641705069144,
+   "stored": -3.8333641705069144,
+   "low": -6.459269340425067,
+   "high": 2.0356641454175595,
+   "pairs": 25
+  },
+  "freiburg1_teddy": {
+   "error": -0.9765007257170555,
+   "stored": -0.9765007257170555,
+   "low": -4.785908471856293,
+   "high": 5.166400842135621,
+   "pairs": 32
+  },
+  "freiburg1_xyz": {
+   "error": 1.7490666791645904,
+   "stored": 1.7490666791645904,
+   "low": -7.067544625399746,
+   "high": 4.504883374743263,
+   "pairs": 12
+  },
+  "freiburg3_cabinet": {
+   "error": -4.269632961154501,
+   "stored": -4.269632961154501,
+   "low": -5.954508718676443,
+   "high": 1.2647468229380454,
+   "pairs": 25
+  },
+  "freiburg3_large_cabinet": {
+   "error": -2.362770772327749,
+   "stored": -2.362770772327749,
+   "low": -5.528843910034165,
+   "high": 2.9712857070099297,
+   "pairs": 22
+  },
+  "freiburg3_long_office_household": {
+   "error": -0.06125154035518943,
+   "stored": -0.06125154035518943,
+   "low": -2.3988944789437583,
+   "high": 2.5713813927568108,
+   "pairs": 44
+  },
+  "freiburg3_nostructure_texture_near_withloop": {
+   "error": 0.3133642839869166,
+   "stored": 0.3133642839869166,
+   "low": -2.7389396318205916,
+   "high": 2.3173019371035775,
+   "pairs": 46
+  },
+  "freiburg3_sitting_halfsphere": {
+   "error": -1.5002307767116863,
+   "stored": -1.5002307767116863,
+   "low": -4.770827451746151,
+   "high": 2.6812492308954106,
+   "pairs": 25
+  },
+  "freiburg3_sitting_xyz": {
+   "error": -5.079466195308868,
+   "stored": -5.079466195308868,
+   "low": -9.883771381949092,
+   "high": 2.9110581912153766,
+   "pairs": 12
+  },
+  "freiburg3_structure_texture_far": {
+   "error": -0.478573424573292,
+   "stored": -0.478573424573292,
+   "low": -3.0566042108522984,
+   "high": 1.1906406255836277,
+   "pairs": 37
+  },
+  "freiburg3_structure_texture_near": {
+   "error": -0.5182204713803928,
+   "stored": -0.5182204713803928,
+   "low": -5.851443058507256,
+   "high": 5.164428830732648,
+   "pairs": 25
+  },
+  "freiburg3_teddy": {
+   "error": -2.3300069861652783,
+   "stored": -2.3300069861652783,
+   "low": -5.5171894616032,
+   "high": 0.4716543289738695,
+   "pairs": 44
+  }
+ },
+ "mean_error": {
+  "desk13": -2.2244177930664835,
+  "freiburg1_desk": -0.5340418381621825,
+  "freiburg1_desk2": -0.4081119359551866,
+  "freiburg1_floor": -1.5274903535436437,
+  "freiburg1_plant": 0.4064196968300271,
+  "freiburg1_room": -3.848754413435394,
+  "freiburg1_teddy": -0.8974147677517543,
+  "freiburg1_xyz": 1.396013716712412,
+  "freiburg3_cabinet": -3.420605082427291,
+  "freiburg3_large_cabinet": -2.363000255867303,
+  "freiburg3_long_office_household": -0.16055487954772962,
+  "freiburg3_nostructure_texture_near_withloop": 0.31273378945470665,
+  "freiburg3_sitting_halfsphere": -0.9125484844556375,
+  "freiburg3_sitting_xyz": -4.479752772734205,
+  "freiburg3_structure_texture_far": -0.8226017749576053,
+  "freiburg3_structure_texture_near": -0.3983561382896883,
+  "freiburg3_teddy": -2.5254242904793944
+ },
+ "summary": {
+  "cases": 17,
+  "contain_zero": 17,
+  "recordings": 16,
+  "negative": 13,
+  "mean": -1.2614681115381168,
+  "sign_test": 0.021270751953125
+ }
+}
