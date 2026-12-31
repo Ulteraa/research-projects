@@ -69,11 +69,11 @@ A reproducible offline reinforcement learning project on Minari Walker2d, coveri
 
 ### [Safe Offline-to-Online RL for Vision-Based Robotic Manipulation](safe-o2o-robomimic)
 
-A RoboMimic research prototype that combines a visual behavior-cloning prior, conservative actor-critic updates, critic-ensemble disagreement, and multi-camera RoboSuite evaluation. The validated implementation covers the offline policy-improvement stage; online adaptation remains future work.
+A RoboMimic research prototype that combines a visual behavior-cloning prior, conservative actor-critic updates, critic-ensemble disagreement, and multi-camera RoboSuite evaluation. The validated implementation covers the offline stage; online adaptation remains future work.
 
 **Topics:** Robot learning · Offline RL · Behavior cloning · RoboMimic · RoboSuite · Multi-camera perception · Uncertainty
 
-**Status:** Working Lift prototype with a measured improvement from 68% BC success to 76% actor success over 50 episodes. The Can extension achieved 0/20 BC success with both one and two cameras, and is documented as an honest negative result requiring sequence modeling and stronger baselines.
+**Status:** Working Lift prototype: 68% success for the BC prior and 76% for the actor in 50 episodes each. Later checks with new trainings and more episodes did not confirm this gain. The Can extension achieved 0/20 BC success with both one and two cameras, and is documented as an honest negative result.
 
 ### [Reliable Camera–LiDAR BEV Fusion with Proposal-Level 3D Box Refinement](bevfusion-reliable-refinement)
 

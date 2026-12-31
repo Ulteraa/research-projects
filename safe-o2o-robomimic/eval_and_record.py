@@ -9,6 +9,7 @@ from typing import Dict, List, Optional
 import imageio.v2 as imageio
 import numpy as np
 import robosuite as suite
+import robosuite.macros as macros
 import torch
 
 from safe_o2o_robomimic import (
@@ -64,11 +65,19 @@ def build_env(args: argparse.Namespace):
 
 
 def process_image(obs: Dict, key: str) -> np.ndarray:
+    """Return a camera image as the policy saw it in training: upright, CHW, in [0, 1].
+
+    By default RoboSuite delivers the rows of an image from bottom to top
+    (macros.IMAGE_CONVENTION is "opengl"). RoboMimic turns the images before it stores them,
+    so the training images are upright, and the rollout images have to be turned as well.
+    """
     if key not in obs:
         raise KeyError(f"Missing image key '{key}'. Available keys: {list(obs.keys())}")
     image = np.asarray(obs[key], dtype=np.float32)
+    if macros.IMAGE_CONVENTION == "opengl":
+        image = image[::-1]
     if image.max() > 1.0:
-        image /= 255.0
+        image = image / 255.0
     return np.transpose(image, (2, 0, 1))
 
 

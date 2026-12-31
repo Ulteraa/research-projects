@@ -4,7 +4,7 @@ A research-oriented RoboMimic prototype for **behavior-cloning-preserving offlin
 
 The implementation combines a supervised behavior-cloning prior, a deterministic actor, a critic ensemble, behavior regularization, and uncertainty regularization. The long-term project direction is offline-to-online adaptation, but the code and results in this folder validate the **offline stage only**. No online environment fine-tuning result is claimed.
 
-> **Project status:** working research prototype on RoboMimic Lift, with an unsuccessful extension to PickPlaceCan. On Lift, the conservative actor improved success from **68% for the matched BC prior to 76% over 50 evaluation episodes**. On Can, both single-camera and two-camera feedforward BC achieved **0/20 success**, showing that the current architecture does not transfer automatically to a harder long-horizon task.
+> **Project status:** working research prototype on RoboMimic Lift, with an unsuccessful extension to PickPlaceCan. On Lift, the matched BC prior succeeded in **68%** and the conservative actor in **76%** of 50 evaluation episodes. This difference is within the noise of 50 episodes (see [Later checks](#later-checks)). On Can, both single-camera and two-camera feedforward BC achieved **0/20 success**, showing that the current architecture does not transfer automatically to a harder long-horizon task.
 
 ## Why this problem matters
 
@@ -75,11 +75,20 @@ If either threshold is exceeded, the action is blended toward BC. This mechanism
 | Task | Observation setup | Policy | Episodes | Success rate | Interpretation |
 |---|---|---:|---:|---:|---|
 | Lift PH | agent view + robot/object state | BC prior | 50 | 68% | Matched baseline from the conservative checkpoint |
-| Lift PH | agent view + robot/object state | conservative actor | 50 | 76% | +8 percentage points over BC |
+| Lift PH | agent view + robot/object state | conservative actor | 50 | 76% | +8 percentage points over BC; within the noise of 50 episodes |
 | Can PH | agent view + robot/object state | BC prior | 20 | 0% | Feedforward BC failed on the harder task |
 | Can PH | agent + wrist views + robot/object state | BC prior | 20 | 0% | Additional view alone did not solve the long-horizon problem |
 
 These are local experimental results, not a benchmark-wide claim. They were not averaged over multiple training seeds. The Can failure is retained because it identifies a real limitation rather than presenting only a successful task.
+
+## Later checks
+
+The recipe was repeated later with new trainings and many more episodes, in which all policies start from the same states. The scripts and results are in [`technical-report/`](technical-report).
+
+- **The step from 68% to 76% can be chance.** Fisher's exact test gives p = 0.50 for 34 against 38 successes in 50 episodes each. In four new trainings without the camera, the actor was 3.1 percentage points worse than its BC prior (95% interval: -7.2 to +1.1). In two new trainings with the camera, as in the recorded run, it was 8 points worse.
+- **`eval_and_record.py` showed the camera images to the policy upside down.** RoboMimic turns the images of the simulator before it stores them, and the evaluation program did not. This is repaired. The table above was measured before the repair. On Lift the effect on the BC policy is small, because the policy also receives the position of the cube as numbers (+4.5 points with upright images; 95% interval: -2.0 to +11.0). A policy that needs the camera suffers a lot: it succeeds in 47.5% of the episodes with the old images and in 69.5% with upright ones.
+- **Fewer inputs help more than the critic.** Without joint positions, joint velocities and finger velocities, feedforward BC reaches 90% instead of 77% on Lift, and 48% instead of 19% on Can (within 400 steps). So the missing memory is not the only reason for the failure on Can.
+- **The failure of the two-camera Can network is real.** With more starts and 400 steps, its BC policy succeeds in 0 of 100 episodes with the old images and in 2 of 100 with upright ones; the actor in 0 of 50 and 4 of 100.
 
 ## Requirements
 
@@ -207,4 +216,4 @@ For Can, the immediate priority is **BC-RNN before additional actor-critic tunin
 
 ## Responsible project claim
 
-This project demonstrates practical multimodal robot-learning implementation, conservative offline policy improvement, closed-loop evaluation, debugging of environment/data mismatches, and honest failure analysis. It does **not** claim a novel state-of-the-art offline-to-online RL algorithm, certified safety, or successful online adaptation.
+This project demonstrates practical multimodal robot-learning implementation, conservative offline policy adaptation, closed-loop evaluation, debugging of environment/data mismatches, and honest failure analysis. It does **not** claim a novel state-of-the-art offline-to-online RL algorithm, certified safety, or successful online adaptation.

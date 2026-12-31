@@ -8,7 +8,7 @@ Scripts and result files of the report. The networks and the trainer are importe
 - the folder `safe-o2o-robomimic` of the public project code
 - the official low-dimensional demonstrations of robomimic 1.5, `lift/ph` and `can/ph`, saved as `lift_low_dim.hdf5` and `can_low_dim.hdf5`
 
-Environment variables: `ARM_PROJECT` (folder of `safe_o2o_robomimic.py`), `ARM_DATA` (folder with the demonstrations), `ARM_WORK` (working folder for pictures and weights), `MUJOCO_GL=egl`. Only `scale.py` needs `ARM_SCALE` (folder with the checkpoints of the project, named `lift.pt` and `can.pt`).
+Environment variables: `ARM_PROJECT` (folder of `safe_o2o_robomimic.py`), `ARM_DATA` (folder with the demonstrations), `ARM_WORK` (working folder for pictures and weights), `MUJOCO_GL=egl`. Only `scale.py` and `a13_stored.py` need `ARM_SCALE` (folder with two checkpoints of the project, which are not part of this supplement: `can.pt`, the recorded run on Can with two cameras, and `lift.pt`, an earlier version on Lift).
 
 ## Scripts
 
@@ -30,6 +30,9 @@ Environment variables: `ARM_PROJECT` (folder of `safe_o2o_robomimic.py`), `ARM_D
 | `a9b_split.py <seed> [starts]` | 5.3 | added later: the change of the adapted actor (160 epochs) split into the rotation of the hand and the rest; checks also that 25 starts give the same results again |
 | `a11_critic_summary.py` | 5.3 | summary of `a9_critic.py` and `a9b_split.py` |
 | `a12_paths.py <seed> [starts]` | 5.2, 5.3 | for the drawings: distance and angle to the hand of the cloned policy |
+| `a13_stored.py play <can\|lift> <bc\|actor> <evaluator\|upright\|black> <first> <last>` | 5.7 | added later: the networks that the project itself stored play the starts of the other tests; also the step of the actor and the disagreement of the critics |
+| `a13_stored.py values <policy> <epochs>` | 5.7 | added later: the values that the recorded critic on Can gives along successful episodes of the policies of `a4_can.py` |
+| `a13b_summary.py` | 5.7 | summary of `a13_stored.py`: successes, intervals, differences on the same starts, and the values against the law |
 
 The trained policies of `a2_seed.py state <seed>` are stored in `ARM_WORK`; `a6_after.py direction`, `a8_thresholds.py`, `a9_critic.py`, `a9b_split.py`, `a10_checks.py` and `a12_paths.py` read them (`a12_paths.py` also needs the actor that `a9b_split.py` stores).
 
