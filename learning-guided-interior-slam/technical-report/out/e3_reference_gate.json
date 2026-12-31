@@ -1,6 +1,6 @@
 {
  "dataset": "rgbd_dataset_freiburg1_room",
- "input_mesh": "/tmp/tmptzrpkpsi/m.ply",
+ "input_mesh": "m.ply",
  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
  "reasons": [
   "Fewer than three perimeter walls have strong structural coverage.",
@@ -288,7 +288,7 @@
   }
  },
  "outputs": {
-  "topdown": "/tmp/tmptzrpkpsi/room_structure_coverage.png",
-  "histograms": "/tmp/tmptzrpkpsi/room_plane_histograms.png"
+  "topdown": "room_structure_coverage.png",
+  "histograms": "room_plane_histograms.png"
  }
 }

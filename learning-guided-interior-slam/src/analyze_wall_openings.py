@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from pathlib import Path
 import json
 import math
@@ -15,7 +16,8 @@ from scipy.ndimage import binary_closing
 
 
 ROOT = Path(
-    "/workspace/interior-slam/results/tum_fr1_room_baseline/"
+    os.environ.get("INTERIOR_SLAM_ROOT", "/workspace/interior-slam")
+    + "/results/tum_fr1_room_baseline/"
     "tsdf/final/structure_baseline"
 )
 

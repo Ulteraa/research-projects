@@ -3,6 +3,7 @@ from __future__ import annotations
 import bisect
 import json
 import math
+import os
 import warnings
 from pathlib import Path
 
@@ -22,7 +23,7 @@ from scipy.ndimage import (
 from scipy.spatial.transform import Rotation
 
 
-PROJECT_ROOT = Path("/workspace/interior-slam")
+PROJECT_ROOT = Path(os.environ.get("INTERIOR_SLAM_ROOT", "/workspace/interior-slam"))
 REPO = PROJECT_ROOT / "third_party/MASt3R-SLAM"
 
 DATASET = (

@@ -1,5 +1,19 @@
 # Experiment Protocol
 
+This page describes the original runs of the project with MASt3R-SLAM and the scripts in `src/`. For a recording of your own, use `interior_slam.py`, see the [main page](../README.md).
+
+## Environment
+
+The recorded runs used Python 3.11, PyTorch 2.5.1 with CUDA 12.4 for MASt3R-SLAM, Open3D 0.19, NumPy 1.26.4, SciPy, OpenCV, Matplotlib and Trimesh. MASt3R-SLAM and its models are installed separately, following its own instructions.
+
+All scripts read and write inside one workspace folder. The default is `/workspace/interior-slam`. Another folder is set with:
+
+```bash
+export INTERIOR_SLAM_ROOT=$HOME/interior-slam
+```
+
+The layout of this folder is shown in [data/README.md](../data/README.md).
+
 ## Scope
 
 The project evaluates a learned-SLAM-to-structured-reconstruction stack on two TUM RGB-D sequences:
@@ -53,6 +67,8 @@ Then run `src/evaluate_tsdf_ablation_repeated.py` with five deterministic seeds 
 Interpretation: all variants fuse the same RGB-D observations. The comparison isolates pose/scale effects and is not independent laser-scan evaluation.
 
 ## 5. Room structure
+
+These scripts start from the fused mesh of Room, `results/tum_fr1_room_baseline/tsdf/final/estimated_pose_tsdf_mesh_clean.ply`. The script that wrote this mesh is not part of the release. `interior_slam.py fuse` fuses a recording with the same voxel size and truncation.
 
 Run, in order:
 

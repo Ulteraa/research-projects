@@ -31,15 +31,13 @@ Huber refinement reduced held-out grasp error from 2.19 mm to
 from 19.78 mm to 2.80 mm under camera–robot timestamp mismatch.
 No real-robot validation is claimed.
 
-### [Learning-Guided Dense SLAM for Structured Interior Reconstruction](learning-guided-interior-slam)
+### [Learning-Guided Interior SLAM](learning-guided-interior-slam)
 
-A metric and uncertainty-aware interior reconstruction pipeline extending MASt3R-SLAM with RGB-D scale anchoring, TSDF fusion, Manhattan-structure recovery, multi-view opening validation, and selective structural abstention.
+Metric scale and a room model for the camera path of a learned SLAM system (MASt3R-SLAM), with an explicit refusal when the evidence is too weak. One command-line program finds the scale from a few RGB-D motions, fuses the surface, and states a room only if floor and walls were really seen. A demo runs without any download.
 
 **Topics:** Dense SLAM · RGB-D odometry · Metric scale · TSDF fusion · Manhattan structure · Interior reconstruction · Uncertainty and abstention
 
-**Status:** Working TUM Freiburg1 Room/Desk prototype. Ground-truth-free RGB-D scale anchoring reduced repeated TSDF surface RMSE from 4.405 cm to 2.106 cm on Desk, while the unchanged structural-confidence policy accepted Room and abstained on the partial Desk sequence. Dense evaluation reuses the same RGB-D observations and is not independent scan evaluation.
-
-
+**Status:** Working prototype, tested on public TUM RGB-D recordings. On Desk, the scale from the depth images lowers the surface RMSE from 4.405 to 2.106 cm without reference poses. On eight new recordings the scale rule answers 30 of 40 cases, with a median error of 1.9% and a maximum of 5.1%. On 57 maps of one office, a system that always answers is wrong in 87% of its answers; the strict gate answers 12 times and is always right. The surface comparison reuses the same depth images and is not a comparison with a laser scan.
 
 ### [Hybrid Exterior Reconstruction](exterior-hybrid-reconstruction)
 

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 from pathlib import Path
 
 import matplotlib
@@ -14,7 +15,8 @@ from scipy.signal import find_peaks
 
 
 ROOT = Path(
-    "/workspace/interior-slam/results/"
+    os.environ.get("INTERIOR_SLAM_ROOT", "/workspace/interior-slam")
+    + "/results/"
     "tum_fr1_desk_baseline"
 )
 

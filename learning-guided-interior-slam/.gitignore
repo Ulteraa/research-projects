@@ -1,0 +1,5 @@
+# results of interior_slam.py
+/demo/
+/room/
+/mesh*.ply
+/metric.txt

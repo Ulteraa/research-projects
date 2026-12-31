@@ -7,6 +7,9 @@ Needs: Python 3.10, NumPy, SciPy, Open3D 0.19, OpenCV, Matplotlib.
 Data: recordings of the TUM RGB-D benchmark (https://cvg.cit.tum.de/data/datasets/rgbd-dataset, CC BY 4.0), unpacked into
 one folder; set the environment variable `TUM_DATA` to this folder.
 
+Sections, figures and tables are those of the paper "Learning-Guided Interior SLAM: Reconstruct the Space, Know When to
+Abstain".
+
 | Script | What it does | Used in |
 |---|---|---|
 | `e0_*.py` | exact error split and stability of the recorded scale factor, from the project files only | Section 4, 5.2, Fig. 4 |
@@ -24,8 +27,31 @@ one folder; set the environment variable `TUM_DATA` to this folder.
 JSON files that the report quotes. The first version of the revised rule, which used only the minimum baseline and failed on
 the design data, is kept in `out/e1d_v1_baseline_only/`.
 
-## Note
+## Run the scripts
 
-An AI assistant (Claude, Anthropic) helped to write the scripts and to draft the text of the report; the author is responsible for the content.
+These scripts need no recording, because they read the stored results in `out/` and `project_results/`:
 
-Not in this folder: 1 binary data file(s) (`*.npz`, `*.pt`, for example saved fields or weights). They are in the supplementary archive of the report, and the scripts write them again.
+```bash
+python e0_stored_records.py
+python e1_analyse.py
+python e1b_analyse.py
+python e1d_analyse.py
+python e1f_bootstrap.py
+python e3_score.py
+python e3_policies.py
+```
+
+The others read recordings. The first argument is the name of the recording, for example:
+
+```bash
+export TUM_DATA=$HOME/tum                          # holds rgbd_dataset_freiburg1_desk, rgbd_dataset_freiburg1_360, ...
+python e1_scale_controlled.py freiburg1_desk 1.113          # known factor 1.113, one pass and two passes
+python e1d_revised_anchor.py freiburg1_desk 1.113           # the final rule
+python e2_surface_vs_scale.py freiburg1_desk desk13         # the 13 keyframes of the recorded run
+python e3_gate_runs.py freiburg1_360 prefix                 # the gate after 5, 10, 15, ... keyframes
+python e3_reference_room.py desk room desk2 360 xyz rpy floor plant teddy
+```
+
+Each script overwrites its own file in `out/`. `gatelib.py` runs the gate of the project, the unchanged script
+`assess_room_positive_control_fullmesh_envelope_confidence.py` in the folder `src` next to this folder. If this folder
+stands alone, set the environment variable `GATE_SCRIPT` to that file.

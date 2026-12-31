@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 import json
 
@@ -5,7 +6,8 @@ import trimesh
 
 
 root = Path(
-    "/workspace/interior-slam/results/tum_fr1_room_baseline/"
+    os.environ.get("INTERIOR_SLAM_ROOT", "/workspace/interior-slam")
+    + "/results/tum_fr1_room_baseline/"
     "tsdf/final/structure_baseline/final_structured_model"
 )
 

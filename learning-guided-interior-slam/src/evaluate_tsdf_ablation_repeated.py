@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from pathlib import Path
 import json
 
@@ -9,7 +10,8 @@ from scipy.spatial import cKDTree
 
 
 ROOT = Path(
-    "/workspace/interior-slam/results/"
+    os.environ.get("INTERIOR_SLAM_ROOT", "/workspace/interior-slam")
+    + "/results/"
     "tum_fr1_desk_baseline/tsdf_ablation"
 )
 

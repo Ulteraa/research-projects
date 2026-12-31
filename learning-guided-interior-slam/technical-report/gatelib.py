@@ -1,7 +1,10 @@
 """Runs the project's own acceptance script, unchanged, on any mesh (only its input path is replaced and its plots are skipped)."""
 import contextlib, io, json, os, re, tempfile
 import numpy as np
-SRC = os.path.expanduser("~/Documents/GitHub/research-projects/learning-guided-interior-slam/src/assess_room_positive_control_fullmesh_envelope_confidence.py")
+HERE, NAME = os.path.dirname(os.path.abspath(__file__)), "assess_room_positive_control_fullmesh_envelope_confidence.py"
+SRC = next((p for p in (os.environ.get("GATE_SCRIPT", ""), f"{HERE}/{NAME}", f"{HERE}/../src/{NAME}") if os.path.isfile(p)), None)
+if SRC is None:
+    raise SystemExit(f"{NAME} not found: it is in the folder src of the repository; set GATE_SCRIPT to this file")
 _t = open(SRC, encoding="utf-8").read()
 _t = re.sub(r"MESH_PATH = \(.*?\n\)", "MESH_PATH = Path(_IN)", _t, count=1, flags=re.S)
 _t = re.sub(r"OUTPUT_DIR = \(.*?\n\)", "OUTPUT_DIR = Path(_OUT)", _t, count=1, flags=re.S)

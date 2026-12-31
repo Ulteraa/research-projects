@@ -3,6 +3,7 @@ from __future__ import annotations
 import bisect
 import gc
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -11,7 +12,7 @@ from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation
 
 
-ROOT = Path("/workspace/interior-slam")
+ROOT = Path(os.environ.get("INTERIOR_SLAM_ROOT", "/workspace/interior-slam"))
 REPO = ROOT / "third_party/MASt3R-SLAM"
 
 DATASET = REPO / "datasets/tum/rgbd_dataset_freiburg1_desk"

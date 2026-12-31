@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import bisect
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -9,7 +10,7 @@ import open3d as o3d
 from scipy.spatial.transform import Rotation
 
 
-ROOT = Path("/workspace/interior-slam")
+ROOT = Path(os.environ.get("INTERIOR_SLAM_ROOT", "/workspace/interior-slam"))
 REPO = ROOT / "third_party/MASt3R-SLAM"
 
 DATASET = (

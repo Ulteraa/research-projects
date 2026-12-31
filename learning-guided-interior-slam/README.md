@@ -1,174 +1,220 @@
-# Learning-Guided Dense SLAM for Structured Interior Reconstruction
+# Learning-Guided Interior SLAM
 
-A research and systems prototype that extends a learned visual-SLAM backend into a metric RGB-D reconstruction pipeline with scale diagnosis, TSDF fusion, Manhattan-structure recovery, visibility-aware opening validation, and evidence-based structural abstention.
+**Reconstruct the space, know when to abstain.**
 
-**Project page:** https://ulteraa.github.io/projects/learning-guided-interior-slam.html  
-**Full experiment bundle:** https://ulteraa.github.io/downloads/interior-slam-v1.tar.gz
+A learned SLAM system recovers the shape of a room from colour images. Two questions stay open before the result can be used as a measurement. Is the scale right? Was enough of the room seen to state a room model at all? This project answers both with rules that can be checked. If the evidence is too weak, the program says `NO ANSWER` and gives the reason.
 
-## Why this project
+<p align="center">
+  <img src="figures/paper/room_turntable.gif" width="620" alt="Rotating view of the reconstructed office with its room model as a blue box">
+</p>
+<p align="center"><sub>Room recording of the TUM RGB-D benchmark: the reconstructed mesh and the room model of the project (blue), 5.60 × 4.35 × 2.90 m. Walls between the viewer and the room are left out.</sub></p>
 
-Learned SLAM can recover camera motion and dense scene geometry, but its output is not automatically suitable for measurement, floor-plan recovery, or design-oriented modeling. A usable interior reconstruction stack must also handle:
+[Quick start](#quick-start) · [Your own recording](#your-own-recording) · [How it works](#how-it-works) · [Results](#results) · [Repeat the paper](#repeat-the-paper) · [Limits](#limits) · [Project page](https://ulteraa.github.io/projects/learning-guided-interior-slam.html)
 
-- scene-dependent metric-scale error;
-- pose-induced dense-fusion distortion;
-- clutter and furniture planes competing with architectural boundaries;
-- partially observed walls and ceilings;
-- false opening hypotheses caused by occlusion or missing depth;
-- uncertainty cases where the system should abstain instead of hallucinating a room.
+![Overview: colour gives the shape but not the size, a few depth motions give the metres, and a room is stated only with evidence](figures/paper/overview.png)
 
-This project treats those issues as system-level responsibilities rather than assuming that a successful SLAM trajectory is equivalent to a reliable structured model.
+## Quick start
 
-## System overview
+Python 3.10 or 3.11. The three steps need no training and no model weights.
 
-```text
-RGB-D sequence
-    ↓
-MASt3R-SLAM trajectory and dense reconstruction
-    ↓
-SE(3) / Sim(3) trajectory diagnosis
-    ↓
-Ground-truth-free RGB-D translation-scale anchoring
-    ↓
-Metric TSDF fusion and repeated surface evaluation
-    ↓
-Floor, ceiling, and vertical-plane extraction
-    ↓
-Manhattan-frame and perimeter reasoning
-    ↓
-Occupancy opening proposals + multi-view depth validation
-    ↓
-Conservative / hypothesis-aware structured model export
-    ↓
-Coverage confidence assessment: accept or abstain
+```bash
+git clone https://github.com/Ulteraa/research-projects.git
+cd research-projects/learning-guided-interior-slam
+pip install -r requirements.txt
+python interior_slam.py demo
 ```
 
-## Verified results
+The demo needs no download. It makes a small synthetic recording of a furnished room of 5.0 × 4.0 × 2.7 m, with a camera path that is 1.15 times too small, and runs the three steps on it. This takes a minute or two.
 
-### TUM Freiburg1 Desk: metric-scale diagnosis and correction
+![Demo: the synthetic images, the answer for all images, and the refusal for the first six images](figures/paper/demo.png)
 
-The learned trajectory exhibited approximately 11% translation-scale compression. A scale estimate derived from RGB-D odometry—without using ground-truth poses for estimation—recovered a median scale of **1.09905**. The ground-truth-derived diagnostic reference was **1.11323**, an absolute difference of **0.01417**.
+This is the output, without the lines that name the saved files:
 
-Across five deterministic sampled-surface evaluations:
+```text
+1. Metric scale
+$ python interior_slam.py scale --sequence demo --trajectory demo/slam.txt --reference demo/groundtruth.txt --out demo/metric.txt
+36 poses, 36 with a colour and a depth image, 36 keyframes
+ANSWER: multiply the trajectory by 1.1478  (69 of 69 image pairs count, 23 are needed; the middle half of them lies between 1.139 and 1.161)
+reference trajectory: 1.1499, error of the answer -0.19%
 
-| Pose / scale variant | Surface RMSE | Surface within 2 cm |
-|---|---:|---:|
-| Estimated SE(3) | **4.405 ± 0.015 cm** | **33.37%** |
-| Ground-truth-derived Sim(3) diagnostic | **2.267 ± 0.074 cm** | **69.83%** |
-| Deployable RGB-D scale anchor | **2.106 ± 0.008 cm** | **71.04%** |
+2. Surface
+$ python interior_slam.py fuse --sequence demo --trajectory demo/metric.txt --out demo/mesh.ply
+36 depth images fused: 370239 vertices, turned upright by 109.5 degrees
 
-The RGB-D scale anchor reduced measured TSDF surface RMSE by **52.2%** relative to the uncorrected estimated-pose fusion.
+3. Room model, whole walk
+$ python interior_slam.py room --mesh demo/mesh.ply --out demo/room
+ANSWER (room): 4.00 x 5.00 m, height 2.70 m, floor 20.00 m2
+walls: x_min strong, x_max strong, y_min strong, y_max strong
 
-### TUM Freiburg1 Room: structured reconstruction
+4. The same after the first 6 images only: too little was seen
+$ python interior_slam.py fuse --sequence demo --trajectory demo/metric.txt --first 6 --out demo/mesh_6.ply
+$ python interior_slam.py room --mesh demo/mesh_6.ply --out demo/room_6
+NO ANSWER: no pair of opposite walls across x; no pair of opposite walls across y
+```
 
-The refined architectural envelope measured approximately:
+## Your own recording
 
-- **5.599 m × 4.347 m × 2.898 m**;
-- **24.34 m²** floor area;
-- **70.54 m³** conservative watertight volume.
+You need an RGB-D recording and a camera path from a SLAM system.
 
-The opening-analysis stage retained one geometry-supported probable window hypothesis on the `y_min` wall. It is intentionally labeled as a hypothesis: no RGB semantic classifier was used to confirm a window category, and no door was confirmed.
+1. **The recording** is a folder in the format of the TUM RGB-D benchmark: `rgb.txt` and `depth.txt` with the lines `timestamp filename`, and the images. Depth images are 16-bit PNG files, 5000 units for one metre (`--depth-factor` changes this). [data/README.md](data/README.md) shows the layout.
+2. **The camera path** is a text file with the lines `timestamp tx ty tz qx qy qz qw`, camera to world, with the time stamps of `rgb.txt`. [MASt3R-SLAM](https://github.com/rmurai0610/MASt3R-SLAM) and most other systems write this format. The unit does not matter, because the first step finds the scale.
+3. **The camera matrix** is given as `--intrinsics FX FY CX CY` in pixels. The default is the one of the TUM benchmark.
 
-### Selective structural reasoning
+```bash
+python interior_slam.py scale --sequence my_room --trajectory slam.txt   --out metric.txt
+python interior_slam.py fuse  --sequence my_room --trajectory metric.txt --out mesh.ply
+python interior_slam.py room  --mesh mesh.ply --out room
+```
 
-The same coverage-confidence policy produced different decisions on the two sequences:
+| File | Content |
+|---|---|
+| `metric.txt` | the camera path in metres |
+| `mesh.ply` | the coloured surface, turned so that z points up |
+| `room/room.png` | floor plan with the evidence of each wall |
+| `room/room_box.ply` | the accepted room as a box, in the frame of the mesh |
+| `room/room.json` | all numbers and reasons |
 
-| Sequence | Decision | Interpretation |
+`scale` and `room` end with exit code 0 if they answer and with exit code 2 if they do not, so a script can react. `python interior_slam.py scale --help` lists all options.
+
+### If the program does not answer
+
+| Message | Meaning | What helps |
 |---|---|---|
-| Freiburg1 Room | `FULL_3D_ROOM_ENVELOPE_SUPPORTED` | Three strongly observed walls, one weak-but-supported wall, floor, ceiling, and opposing plane pairs |
-| Freiburg1 Desk | `ABSTAIN_INSUFFICIENT_ROOM_COVERAGE` | No reliable opposing wall pairs and no reliable ceiling |
+| `moved less than 20 cm` | The camera mostly turned. Rotation does not show the scale. | Walk while you film. |
+| `only repeat their start value` | The two depth images of a pair hardly overlap or hold too little depth, so the odometry returned its start value. | Move more slowly, and check `--depth-factor` and `--intrinsics`. |
+| `no pair of opposite walls` | Only a part of the room was seen. | Film all four walls from the floor to the ceiling. |
+| `only weak evidence`, `no sufficient evidence` | Furniture, glass or a door hides much of this wall. | Film this wall again from another place. |
+| `floor plan only` | No ceiling was seen, so the height is unknown. | Tilt the camera up once. |
+| `the mesh is too coarse` | The thresholds count vertices and were set for 2 cm voxels. | Use the mesh of `fuse`, not a simplified one. |
 
-The negative control is important: the system does not force a room model from a partial, furniture-dominated sequence.
+Use `room --strict` if a wrong room is worse for you than no room. It answers only if all four walls have strong evidence.
 
-## Repository structure
+### Try it on a public recording
 
-```text
-learning-guided-interior-slam/
-├── configs/
-├── data/
-├── docs/
-├── figures/
-├── outputs/
-├── results/
-├── src/
-├── environment.yml
-├── requirements.txt
-└── THIRD_PARTY.md
-```
-
-## Environment
-
-The validated experiment used Python 3.11, PyTorch 2.5.1 with CUDA 12.4 for MASt3R-SLAM, Open3D 0.19, NumPy 1.26.4, SciPy, OpenCV, Matplotlib, and Trimesh.
+Download recordings from the [TUM RGB-D benchmark](https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download) and unpack them into one folder. The motion-capture path can stand in for a SLAM path: `--shrink 1.15` makes it 1.15 times too small, and the program has to find this factor.
 
 ```bash
-conda env create -f environment.yml
-conda activate interior-slam
+TUM=~/tum
+python interior_slam.py scale --sequence $TUM/rgbd_dataset_freiburg1_desk --trajectory $TUM/rgbd_dataset_freiburg1_desk/groundtruth.txt --shrink 1.15
+python interior_slam.py fuse --keyframes --keep-axes --sequence $TUM/rgbd_dataset_freiburg1_360 --trajectory $TUM/rgbd_dataset_freiburg1_360/groundtruth.txt --out office.ply
+python interior_slam.py room --mesh office.ply --out office
 ```
 
-MASt3R-SLAM and its learned-model dependencies must be installed separately according to the upstream repository. The exact upstream commit is pinned in `configs/mast3r_slam_commit.txt`.
+`--keep-axes` is right here because the z axis of the motion-capture system points up already.
 
-## Data preparation
+## How it works
 
-Download these TUM RGB-D sequences directly from the benchmark:
+![Architecture: a learned backend gives the shape, depth odometry gives the scale, and fusion, planes and an acceptance gate give the room model or a refusal](figures/paper/architecture.png)
 
-- `rgbd_dataset_freiburg1_room`
-- `rgbd_dataset_freiburg1_desk`
+**Scale.** For pairs of nearby keyframes, RGB-D odometry measures the motion in metres, starting from the motion of the SLAM system. The scale is a robust median over these pairs. A single run can fail silently: if the two depth images share no valid point, the odometry returns its start value and reports success. Therefore every pair is measured twice, from two different starts. It counts only if both runs end at nearly the same motion and if the camera moved at least 20 cm. The scale is refused if fewer than six pairs, or fewer than one third of all pairs, remain. No reference pose is used.
 
-No TUM images, depth maps, trajectories, or MASt3R model weights are redistributed here. See `data/README.md` for the expected layout.
+**Surface.** The depth images are fused along the metric camera path (truncated signed distance function, 2 cm voxels, 6 cm truncation).
 
-## Execution model
+**Room model and acceptance gate.** Floor and ceiling come from the histogram of heights, the walls from vertical planes along two common directions. The gate accepts a room only if both pairs of opposite walls were found, the floor is visible, at least three walls have strong evidence and no wall is unsupported.
 
-These files preserve the validated experiment implementation. The scripts use explicit path constants matching the original RunPod workspace:
+![What the gate sees: the four walls of the Room recording with the seen columns and rows, three strong and one weak](figures/paper/gate_evidence.png)
+<sub>The four walls of Room, seen from inside. The strips mark the columns and rows of 15 cm that count as seen.</sub>
 
-```text
-/workspace/interior-slam/
-```
+## Results
 
-For exact reproduction, mirror that layout. For another workstation, update the path constants near the top of each script. The experiment protocol documents the intended order and distinguishes deployable estimates from ground-truth-only diagnostics.
+All numbers come from public TUM RGB-D recordings. "Recorded" results belong to the original runs of the project with MASt3R-SLAM. "Controlled" tests use motion-capture poses with a known scale factor.
+
+### Scale
+
+Almost the whole error of the learned path on the Desk recording is scale (97.2% of the squared error). The scale from the depth images is 1.0991. The best factor from the motion-capture poses is 1.1132, so the answer is 1.3% too small.
+
+| Desk, recorded | Error of the camera path | Error of the surface (RMSE) | Surface within 2 cm |
+|---|---:|---:|---:|
+| Learned path, no correction | 8.95 cm | 4.405 ± 0.015 cm | 33.4% |
+| **Scale from the depth images** | **1.86 cm** | **2.106 ± 0.008 cm** | **71.0%** |
+| Best scale from the motion capture | 1.50 cm | 2.267 ± 0.074 cm | 69.8% |
+
+The surface error compares fusions of the same depth images with different poses. It shows the effect of the poses and is not a comparison with a laser scan.
+
+With a known scale factor the reason for the two starts becomes visible:
+
+![Error of the scale after one pass and after two passes, and the error of single depth motions](figures/paper/known_scale.png)
+<sub>Controlled test on twelve recordings. (a) One pass keeps a part of a wrong start. (b) A second pass removes it. In the two recordings with mostly rotation (orange) both fail, and no usual check notices it. (c) The error of a single depth motion does not shrink with its length, so short motions cannot show the scale.</sub>
+
+The rule was fixed on these twelve recordings and then tested on eight new ones, with five scale factors each:
+
+| Eight new recordings, 40 cases, controlled | Answers | Median error | Largest error |
+|---|---:|---:|---:|
+| One pass, always answer | 40 | 2.5% | 14.6% |
+| **Two starts and the rule** | **30** | **1.9%** | **5.1%** |
+
+<p align="center"><img src="figures/paper/rule.png" width="430" alt="Error of the scale for every recording, with and without the rule"></p>
+<p align="center"><sub>Error of the scale for every recording and start value. Blue: the rule answers. Grey: one pass without the rule. The rule refuses all four recordings in which the camera mainly rotates.</sub></p>
+
+### Room model
+
+57 maps of one office were made from growing parts of three recordings, from different keyframes and from complete recordings. An answer is wrong if its overlap (IoU) with the reference room is below 0.9.
+
+| Policy, controlled | Answers | Wrong answers |
+|---|---:|---:|
+| Always answer with the outermost planes | 55 | 48 (87%) |
+| Large vertical planes, no wall test | 36 | 21 (58%) |
+| **Gate**, one weak wall allowed | 14 | 1 (7%) |
+| **Gate, `--strict`**, four strong walls | 12 | 0 |
+
+![All answers of the four policies, drawn over the reference map](figures/paper/footprints.png)
+<sub>All answers of the four policies over the reference map (grey). Green: right. Red: wrong. Many answers lie on top of each other.</sub>
+
+The gate is careful: it also refuses many maps, among them two whose room would have been right. All 12 answers of the strict gate come from one recording. One weak wall was allowed only after the Room recording had failed the strict gate.
+
+![The released mesh of Room, the reference map, and the distance between them](figures/paper/room_mesh.png)
+<sub>Room, recorded: mesh and room model, reference map from nine recordings, distance between them. The median distance is 2.4 cm; 77% of the mesh lies within 5 cm and 95% within 10 cm.</sub>
+
+The recorded room model measures 5.60 × 4.35 × 2.90 m. Its overlap with the reference room is 0.946, and its short side is 0.20 m too short. The one opening that the system accepted is real, but nothing shows that it is a window.
+
+![Reference room, recorded room model and the answer without a gate; the wall with the accepted opening](figures/paper/room_audit.png)
+<sub>(a) Vertical surfaces of the reference map from above, with the reference room (green), the recorded room model (blue) and the answer without a gate (orange). (b) The wall with the accepted opening: dark blue means that no surface was found behind the wall plane.</sub>
+
+## Repeat the paper
+
+| File or folder | Content |
+|---|---|
+| [`interior_slam.py`](interior_slam.py) | the program described above: the final scale rule and the gate in one file |
+| [`technical-report/`](technical-report) | the scripts behind the tables and figures of the paper, with all result files |
+| [`src/`](src) | the original scripts of the recorded runs with MASt3R-SLAM, including the test for openings |
+| [`results/`](results), [`figures/`](figures) | metrics and pictures of the recorded runs |
+| [`configs/`](configs), [`docs/`](docs) | MASt3R-SLAM commit and settings, order of the original steps |
+
+Meshes, logs and all metrics of the recorded runs are in one [archive](https://ulteraa.github.io/downloads/interior-slam-v1.tar.gz) on the project page.
+
+Several scripts need no recording, because the result files are included:
 
 ```bash
-python src/diagnose_desk_scale.py
-python src/estimate_rgbd_metric_scale.py
-python src/fuse_desk_tsdf_ablation.py
-python src/evaluate_tsdf_ablation_repeated.py
-
-python src/extract_structure_candidates.py
-python src/extract_manhattan_walls.py
-python src/refine_room_envelope.py
-python src/analyze_wall_openings.py
-python src/validate_openings_with_depth.py
-python src/build_final_structured_model.py
-python src/finalize_structured_meshes.py
+cd technical-report
+python e0_stored_records.py                       # how much of the error is scale
+python e1d_analyse.py                             # the scale rule on 20 recordings
+python e3_score.py && python e3_policies.py       # the four policies on the 57 maps
 ```
 
-The structural coverage controls are then run with the same confidence policy on Room and Desk.
+The others read the TUM recordings from the folder in the environment variable `TUM_DATA`. The [table of the scripts](technical-report/README.md) names the figure or table that each one belongs to.
 
-## Evaluation interpretation
+The original scripts in `src/` expect the folder `/workspace/interior-slam`. Set `INTERIOR_SLAM_ROOT` to use another one. [docs/experiment_protocol.md](docs/experiment_protocol.md) gives the order.
 
-The TSDF comparison uses the same RGB-D observations fused with different pose/scale variants. It isolates the effect of trajectory alignment and metric scale, but it is **not** an absolute surface-accuracy comparison against an independent laser scan.
+## Limits
 
-Ground truth is used for reporting trajectory diagnostics, constructing a diagnostic reference fusion, and measuring how close the deployable scale estimate is to the ground-truth-derived scale. Ground truth is **not** used to estimate the reported RGB-D metric scale.
+- The learned backend was run on two recordings, the scale step on Desk and the room model on Room. The whole chain was tested as one system only on the synthetic demo.
+- All tests of the gate show one office. The thresholds were set by hand and not tested in a second building.
+- The room model is one box with right angles. Other shapes are outside the model.
+- The gate tests what was seen, not the scale. A complete room with a wrong scale would pass, so both steps are needed.
+- The reference map comes from the same type of depth sensor. No laser scan exists for these recordings.
+- The demo, the step that turns the mesh upright, and the check of the mesh density are additions of `interior_slam.py`. They are not part of the paper.
 
-## Engineering contributions
+## Data and citation
 
-- Learned-SLAM trajectory and scale failure diagnosis.
-- RGB-D odometry-based metric translation-scale anchoring.
-- Four-way TSDF ablation and repeated deterministic surface evaluation.
-- Floor, ceiling, vertical-plane, and Manhattan-frame extraction.
-- Persistent perimeter versus internal-plane reasoning.
-- Occupancy-derived opening proposals with multi-view depth validation.
-- Conservative and probable-opening structured mesh export.
-- Evidence-aware envelope acceptance with a negative-control abstention test.
-- Machine-readable metrics, provenance, checksums, and visual diagnostics.
+The pictures and tests use the [TUM RGB-D benchmark](https://cvg.cit.tum.de/data/datasets/rgbd-dataset) (Sturm et al., IROS 2012, CC BY 4.0). MASt3R-SLAM is by Murai et al., CVPR 2025. Neither the recordings nor the learned models are part of this repository, see [THIRD_PARTY.md](THIRD_PARTY.md).
 
-## Limitations
+If this work helps you, please cite:
 
-- The verified study covers two TUM sequences rather than a broad benchmark suite.
-- The source files preserve the validated experiment layout and are not yet a unified config-driven CLI package.
-- The probable window is supported geometrically but not semantically confirmed.
-- Dense evaluation reuses the same RGB-D observations and is not independent scan evaluation.
-- The coverage policy was validated with one positive and one negative control; broader threshold calibration remains future work.
-- MASt3R-SLAM runtime, weights, and third-party code are not vendored here.
-
-## Status
-
-**Working research prototype with quantitative scale/fusion evaluation, structured-room reconstruction, opening validation, and selective abstention.** Claims are limited to the documented TUM Freiburg1 Room and Desk experiments.
+```bibtex
+@misc{taherkhani2026interiorslam,
+  title        = {Learning-Guided Interior {SLAM}: Reconstruct the Space, Know When to Abstain},
+  author       = {Taherkhani, Fariborz},
+  year         = {2026},
+  howpublished = {\url{https://github.com/Ulteraa/research-projects/tree/main/learning-guided-interior-slam}}
+}
+```

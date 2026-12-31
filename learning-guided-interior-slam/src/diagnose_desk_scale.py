@@ -1,12 +1,14 @@
 from __future__ import annotations
 
+import os
 from bisect import bisect_left
 from pathlib import Path
 import numpy as np
 
 
 REPO = Path(
-    "/workspace/interior-slam/third_party/MASt3R-SLAM"
+    os.environ.get("INTERIOR_SLAM_ROOT", "/workspace/interior-slam")
+    + "/third_party/MASt3R-SLAM"
 )
 
 ESTIMATED = (
