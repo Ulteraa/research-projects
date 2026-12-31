@@ -34,7 +34,8 @@ This is the output, without the lines that name the saved files:
 1. Metric scale
 $ python interior_slam.py scale --sequence demo --trajectory demo/slam.txt --reference demo/groundtruth.txt --out demo/metric.txt
 36 poses, 36 with a colour and a depth image, 36 keyframes
-ANSWER: multiply the trajectory by 1.1478  (69 of 69 image pairs count, 23 are needed; the middle half of them lies between 1.139 and 1.161)
+ANSWER: multiply the trajectory by 1.1478
+69 of 69 image pairs count, 23 are needed; the middle half of them lies between 1.139 and 1.161
 reference trajectory: 1.1499, error of the answer -0.19%
 
 2. Surface
@@ -48,6 +49,7 @@ walls: x_min strong, x_max strong, y_min strong, y_max strong
 
 4. The same after the first 6 images only: too little was seen
 $ python interior_slam.py fuse --sequence demo --trajectory demo/metric.txt --first 6 --out demo/mesh_6.ply
+6 depth images fused: 135450 vertices, turned upright by 109.4 degrees
 $ python interior_slam.py room --mesh demo/mesh_6.ply --out demo/room_6
 NO ANSWER: no pair of opposite walls across x; no pair of opposite walls across y
 ```
@@ -91,16 +93,54 @@ Use `room --strict` if a wrong room is worse for you than no room. It answers on
 
 ### Try it on a public recording
 
-Download recordings from the [TUM RGB-D benchmark](https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download) and unpack them into one folder. The motion-capture path can stand in for a SLAM path: `--shrink 1.15` makes it 1.15 times too small, and the program has to find this factor.
+Two recordings of the [TUM RGB-D benchmark](https://cvg.cit.tum.de/data/datasets/rgbd-dataset/download) are enough (344 MB and 418 MB):
 
 ```bash
-TUM=~/tum
-python interior_slam.py scale --sequence $TUM/rgbd_dataset_freiburg1_desk --trajectory $TUM/rgbd_dataset_freiburg1_desk/groundtruth.txt --shrink 1.15
-python interior_slam.py fuse --keyframes --keep-axes --sequence $TUM/rgbd_dataset_freiburg1_360 --trajectory $TUM/rgbd_dataset_freiburg1_360/groundtruth.txt --out office.ply
+mkdir -p ~/tum
+for name in desk 360; do
+  curl -L https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_$name.tgz | tar -xz -C ~/tum
+done
+```
+
+**Scale.** The motion-capture path stands in for a SLAM path. `--shrink 1.15` makes it 1.15 times too small, and the program has to find this factor.
+
+```bash
+DESK=~/tum/rgbd_dataset_freiburg1_desk
+python interior_slam.py scale --shrink 1.15 --sequence $DESK --trajectory $DESK/groundtruth.txt
+```
+
+```text
+2335 poses, 596 with a colour and a depth image, 29 keyframes
+ANSWER: multiply the trajectory by 1.1360
+39 of 55 image pairs count, 19 are needed; the middle half of them lies between 1.105 and 1.158
+```
+
+The answer is 1.2% too small. In the other recording, `freiburg1_360`, the camera mostly turns, and the same command refuses:
+
+```text
+NO ANSWER: 7 of 83 image pairs count, 28 are needed
+not measured: 21, moved less than 20 cm: 36, only repeat their start value: 28
+```
+
+**Room.** This recording shows the whole office, so with the motion-capture path a room model is possible:
+
+```bash
+OFFICE=~/tum/rgbd_dataset_freiburg1_360
+python interior_slam.py fuse --keyframes --keep-axes --sequence $OFFICE --trajectory $OFFICE/groundtruth.txt --out office.ply
 python interior_slam.py room --mesh office.ply --out office
 ```
 
-`--keep-axes` is right here because the z axis of the motion-capture system points up already.
+```text
+ANSWER (room): 4.50 x 5.55 m, height 2.96 m, floor 24.97 m2
+walls: x_min strong, x_max strong, y_min strong, y_max strong
+```
+
+<p align="center">
+  <img src="figures/paper/room_public_recording.png" width="380" alt="Floor plan of the office with four strong walls">
+</p>
+<p align="center"><sub><code>office/room.png</code>: the vertical surfaces from above and the accepted walls (green).</sub></p>
+
+`--keep-axes` is right here because the z axis of the motion-capture system points up already. Every step takes about a minute.
 
 ## How it works
 
@@ -145,6 +185,8 @@ The rule was fixed on these twelve recordings and then tested on eight new ones,
 
 <p align="center"><img src="figures/paper/rule.png" width="430" alt="Error of the scale for every recording, with and without the rule"></p>
 <p align="center"><sub>Error of the scale for every recording and start value. Blue: the rule answers. Grey: one pass without the rule. The rule refuses all four recordings in which the camera mainly rotates.</sub></p>
+
+The test adds a small random pose error to the start motions, drawn once for each recording. On `freiburg1_desk` the error of the answer is −0.4% with this draw and between −0.6% and −2.6% with eight others, so a single value can change by about two points.
 
 ### Room model
 

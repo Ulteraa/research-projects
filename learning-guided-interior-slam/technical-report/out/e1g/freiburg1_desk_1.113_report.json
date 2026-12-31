@@ -1,0 +1,11 @@
+{
+ "sequence": "freiburg1_desk",
+ "s": 1.113,
+ "draw": "report",
+ "keyframes": 25,
+ "pairs": 47,
+ "one_pass": 1.00230791106058,
+ "revised": 0.9961918889625324,
+ "used": 39,
+ "accepted": true
+}

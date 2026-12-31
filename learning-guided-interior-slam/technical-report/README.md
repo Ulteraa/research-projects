@@ -17,6 +17,7 @@ Abstain".
 | `e1b_start_dependence.py`, `e1b_analyse.py` | same pair from several start lengths (first remedy) | Section 5.4 |
 | `e1d_revised_anchor.py`, `e1d_analyse.py` | the revised rule; script fixed before the unseen recordings were used (`out/e1d_rule_frozen.txt`) | Section 5.4, Fig. 6, Fig. 7, Table 2 |
 | `e1f_bootstrap.py` | is the error that remains larger than the noise of the pairs? bootstrap over keyframes | Section 5.4 |
+| `e1g_disturbance.py` | the revised rule on one recording with other random pose errors, and without any | Section 5.4 |
 | `e2_surface_vs_scale.py` | surface error caused by scale alone | Section 6, Fig. 9 |
 | `e3_*.py`, `gatelib.py` | reference room, 57 maps, four answer policies | Section 7 and 8, Fig. 11a, Fig. 15, Fig. 16, Table 3 |
 | `e2b_visibility.py` | the spread along the normals, only for cameras that see a point; used for the model in Fig. 9 | Section 6, Fig. 9 |
@@ -47,6 +48,7 @@ The others read recordings. The first argument is the name of the recording, for
 export TUM_DATA=$HOME/tum                          # holds rgbd_dataset_freiburg1_desk, rgbd_dataset_freiburg1_360, ...
 python e1_scale_controlled.py freiburg1_desk 1.113          # known factor 1.113, one pass and two passes
 python e1d_revised_anchor.py freiburg1_desk 1.113           # the final rule
+python e1g_disturbance.py freiburg1_desk 1.113 report none 1 2 3 4 5 6 7 8    # the same with other pose errors
 python e2_surface_vs_scale.py freiburg1_desk desk13         # the 13 keyframes of the recorded run
 python e3_gate_runs.py freiburg1_360 prefix                 # the gate after 5, 10, 15, ... keyframes
 python e3_reference_room.py desk room desk2 360 xyz rpy floor plant teddy

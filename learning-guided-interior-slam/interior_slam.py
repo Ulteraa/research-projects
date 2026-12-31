@@ -574,10 +574,12 @@ def command_scale(o):
     counts = f"{result['pairs_that_count']} of {result['pairs']} image pairs count, {result['pairs_needed']} are needed"
     if result["answer"]:
         low, high = result["middle_half"]
-        print(f"ANSWER: multiply the trajectory by {result['factor']:.4f}  ({counts}; the middle half of them lies between {low:.3f} and {high:.3f})")
+        print(f"ANSWER: multiply the trajectory by {result['factor']:.4f}")
+        print(f"{counts}; the middle half of them lies between {low:.3f} and {high:.3f}")
     else:
-        print(f"NO ANSWER: {counts}. Not measured: {result['pairs_not_measured']}, moved less than 20 cm: "
-              f"{result['pairs_too_short']}, only repeat their start value: {result['pairs_that_follow_their_start']}")
+        print(f"NO ANSWER: {counts}")
+        print(f"not measured: {result['pairs_not_measured']}, moved less than 20 cm: {result['pairs_too_short']}, "
+              f"only repeat their start value: {result['pairs_that_follow_their_start']}")
     if o.reference:
         reference_times, reference = read_trajectory(o.reference)
         match = [(pose, nearest(reference_times, frame["time"], 0.020)) for pose, frame in zip(path, chosen)]
