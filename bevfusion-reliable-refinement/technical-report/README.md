@@ -17,7 +17,7 @@ Environment variables: `MMDET3D` (public code), `NUS` (data), `BEV_CKPT` (checkp
 |---|---|---|
 | `bev_model.py` | all | the public detector; two of its steps are replaced by our own versions |
 | `m0_prepare.py`, `m0_check.py` | all | index files; checks of the two replaced steps |
-| `m1_features.py`, `run_m1.sh` | 5, 6, 7 | runs the detector on all frames, also with changed inputs, and stores the maps |
+| `m1_features.py`, `run_m1.sh` | 5, 6, 7 | runs the detector on the 81 validation frames, on 247 of the 323 training frames, and on validation frames with changed inputs; stores the maps |
 | `m3_baseline.py`, `m_eval.py` | 5 | scores of the public detector, of the true boxes, noise of the two scenes (official evaluation code) |
 | `m5_mirror.py` | 4.2 | the reading position of the recorded refinement head, for all cells and for all true objects |
 | `m2_data.py` | 6 | proposals, targets and patches, read in the recorded and in the repaired way |
@@ -29,6 +29,10 @@ Environment variables: `MMDET3D` (public code), `NUS` (data), `BEV_CKPT` (checkp
 Order: m0, m1, m3, m5, m2, m4, m6.
 
 The results in `out/m4/` cover all six conditions for the first random start of every fuser. The second random start was tested with complete inputs, without the camera map and without the LiDAR map. All tests use every second frame (41 of 81).
+
+The refinement head in the public code was corrected after these tests. `m2_data.py` keeps both ways of reading (`recorded` and `repaired`), so the tests can still be repeated.
+
+In `out/m2_refine.json`, `frames` counts all frames of a split. The layers were trained on 247 of the 323 training frames.
 
 ## Note
 

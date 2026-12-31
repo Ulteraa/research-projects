@@ -994,30 +994,40 @@ class ObjectRefineTransFusionHead(TransFusionHead):
             )
 
     def _build_patch_grid(self, centers, H, W):
-        """centers: [B, 2, N] in BEV feature coordinates."""
+        """Sampling positions of the patch around every proposal center.
+
+        ``centers`` is [B, 2, N] in BEV feature coordinates: the first number
+        counts rows, the second one columns, and the middle of the first cell
+        is at 0.5 (see ``create_2D_grid``). ``F.grid_sample`` expects the
+        column first and, with ``align_corners=True``, the middle of the first
+        cell at 0. ``scripts/check_patch_position.py`` tests this conversion.
+        """
         r = self.patch_radius
         device = centers.device
         dtype = centers.dtype
 
-        ys, xs = torch.meshgrid(
+        row_offsets, col_offsets = torch.meshgrid(
             torch.arange(-r, r + 1, device=device, dtype=dtype),
             torch.arange(-r, r + 1, device=device, dtype=dtype),
             indexing='ij'
         )
-        offsets = torch.stack([xs.reshape(-1), ys.reshape(-1)], dim=-1)  # [K2, 2]
+        offsets = torch.stack(
+            [row_offsets.reshape(-1), col_offsets.reshape(-1)], dim=-1)  # [K2, 2]
         centers = centers.permute(0, 2, 1)  # [B, N, 2]
 
-        grid = centers[:, :, None, :] + offsets[None, None, :, :]  # [B, N, K2, 2]
+        # Subtract 0.5, so that the middle of the first cell is at 0.
+        grid = centers[:, :, None, :] + offsets[None, None, :, :] - 0.5  # [B, N, K2, 2]
+        rows, cols = grid[..., 0], grid[..., 1]
 
         if W > 1:
-            grid_x = grid[..., 0] / (W - 1) * 2 - 1
+            grid_x = cols / (W - 1) * 2 - 1
         else:
-            grid_x = torch.zeros_like(grid[..., 0])
+            grid_x = torch.zeros_like(cols)
 
         if H > 1:
-            grid_y = grid[..., 1] / (H - 1) * 2 - 1
+            grid_y = rows / (H - 1) * 2 - 1
         else:
-            grid_y = torch.zeros_like(grid[..., 1])
+            grid_y = torch.zeros_like(rows)
 
         return torch.stack([grid_x, grid_y], dim=-1)  # [B, N, K2, 2]
 

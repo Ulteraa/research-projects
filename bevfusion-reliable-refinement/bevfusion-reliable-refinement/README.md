@@ -52,6 +52,8 @@ The refinement head:
 
 With `patch_radius=2`, each proposal uses a **5×5 local BEV neighborhood**.
 
+> **Corrected reading position.** Up to commit `2c61f81`, `_build_patch_grid` gave row and column to `grid_sample` in the wrong order and was half a cell off. Each patch was therefore read at the mirrored place of the BEV map. No error was raised, because the map is square. The recorded refinement run was made before this correction. The current code reads the patch around the proposal, and `scripts/check_patch_position.py` tests this. The corrected head has not been trained yet, so there is no result for it. The two results in the table below are not affected, because those runs use the standard TransFusion head.
+
 ## Repository contents
 
 | Path | Purpose |
@@ -62,6 +64,7 @@ With `patch_radius=2`, each proposal uses a **5×5 local BEV neighborhood**.
 | `configs/bevfusion_lidar-cam_reliablefuser_objectrefine_6e_mini.py` | Six-epoch nuScenes-mini object-refinement experiment overlay |
 | `scripts/install_into_mmdet3d.sh` | Copies the modified files into an MMDetection3D checkout and backs up originals |
 | `scripts/check_install.py` | Verifies that the custom modules are registered |
+| `scripts/check_patch_position.py` | Tests that the refinement head reads the BEV map around the proposal (needs only PyTorch, no data) |
 | `RESULTS.md` | Recorded ablation results and evidence limitations |
 | `assets/README.md` | Recommended encoding for the qualitative demo video |
 
@@ -131,6 +134,14 @@ Expected output:
 ```text
 Custom BEVFusion modules are registered: ReliabilityAwareFuser, ObjectRefineTransFusionHead
 ```
+
+The reading position of the refinement head can be tested without MMDetection3D and without data:
+
+```bash
+python /path/to/bevfusion-reliable-refinement/scripts/check_patch_position.py
+```
+
+The last line of the output must start with `PASS`.
 
 ## Dataset preparation
 
@@ -269,6 +280,7 @@ The reliability-aware fuser therefore did **not** beat the baseline in that shor
 - The reliability signals are feature-derived proxies, not explicit camera depth entropy or raw LiDAR point density.
 - The recorded reliability-fuser experiment underperformed the baseline.
 - Final proposal-refinement metrics cannot be independently reconstructed without the original logs.
+- The refinement head has not been trained again since its reading position was corrected. Older checkpoints still load, but their refinement layers learned from the mirrored patches and must be trained again.
 - The config uses a short six-epoch debugging budget and batch size 1.
 - Upstream OpenMMLab APIs and compiled CUDA operators are version-sensitive.
 - Checkpoints, nuScenes data, generated predictions, logs, and large videos are excluded.
