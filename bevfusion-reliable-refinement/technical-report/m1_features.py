@@ -5,7 +5,7 @@ lidar_beams (one of eight laser rings, all sweeps); lidar_off (no point beyond 2
 M1_EVERY=2 in the environment takes only every second frame (used for the later part of the training frames and for all changed inputs).
 Per sample in $BEV_WORK/<split>_<condition>/<i>.pt: raw head output, proposals, query features, shared map (half precision) and, for "all", the camera map and the laser map before fusion."""
 import time
-from bev_cpu import *
+from bev_model import *
 from mmengine.dataset import pseudo_collate
 split, cond, th = sys.argv[1], sys.argv[2], int(sys.argv[3]); store = sys.argv[4] if len(sys.argv) > 4 else "head"; out = f"{WORK}/{split}_{cond}"; os.makedirs(out, exist_ok=True)
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """A2c: the tests of the policies with a camera. Usage: a2c_camera.py <image|imgnoobj> <seed> [starts]      -> out/a2/<setting>_<seed>.json
-The policies were trained by a2_seed.py (settings image and imgnoobj) and stored in $ARM_WORK/pol. The computer ran out of memory during their tests, so the stored policies are tested here from the first start on. Same starts, same player.
+The policies were trained by a2_seed.py (settings image and imgnoobj) and stored in $ARM_WORK/pol. Their first tests were not complete, so the stored policies are tested here from the first start on. Same starts, same player.
 bc40 = policy cloned for 40 epochs, rec = after the recorded adaptation (the encoder stays frozen in it). The project's evaluator gives the pictures upside down; upright = as in the training data; black = black pictures."""
 import ast
 from arm import *

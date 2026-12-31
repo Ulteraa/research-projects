@@ -3,7 +3,7 @@
 Sets: s0..s4 = six photos with falling overlap, c12 = twelve consecutive photos. For Courtyard also p12 = the twelve photos of the project,
 once with the full frame (518 x 350, as for its depth maps) and once padded to a square (518 x 518, as in its camera step)."""
 from exlib import *
-from vggt_cpu import *
+from vggt_model import *
 from PIL import Image
 os.makedirs(f"{WORK}/vggt", exist_ok=True); R = Runner(int(sys.argv[1])); jobs = []
 for n in SCENES:
@@ -22,6 +22,6 @@ for n, tag, ix, sq in jobs:
     f = f"{WORK}/vggt/{n}_{tag}.npz"
     if os.path.exists(f): continue
     S = Scene(n); paths = [S.path(i) for i in ix]
-    if sq: import vggt_cpu; keep = vggt_cpu.load_and_preprocess_images; vggt_cpu.load_and_preprocess_images = square; o = R(paths); vggt_cpu.load_and_preprocess_images = keep
+    if sq: import vggt_model; keep = vggt_model.load_and_preprocess_images; vggt_model.load_and_preprocess_images = square; o = R(paths); vggt_model.load_and_preprocess_images = keep
     else: o = R(paths)
     np.savez_compressed(f + ".tmp.npz", index=np.array(ix), names=np.array([S.names[i] for i in ix]), **o); os.replace(f + ".tmp.npz", f); print(f"{n:14s} {tag:6s} {len(ix)} photos {o['seconds']:.0f} s", flush=True)

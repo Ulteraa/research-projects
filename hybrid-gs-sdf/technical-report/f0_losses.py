@@ -1,9 +1,9 @@
-"""Hybrid GS + SDF prototype: a small CPU test of the SDF losses.
+"""Hybrid GS + SDF prototype: a small test of the SDF losses.
 
-Usage:  python -I -B f0_losses.py <copy of the folder hybrid-gs-sdf> [steps, default 29000 = the script's 30,000 iterations minus the first 1,000 without SDF losses; about 90 minutes on 4 processor threads]
+Usage:  python -I -B f0_losses.py <copy of the folder hybrid-gs-sdf> [steps, default 29000 = the script's 30,000 iterations minus the first 1,000 without SDF losses]
 The class SDFDecoder and the loss and sampling functions are taken from the project's own file
 train_unified_world_model.py (only these pieces: the file as a whole needs the 3D Gaussian Splatting
-repository and a graphics card). The data is a made-up sphere. Nothing is written.
+repository). The data is a made-up sphere. Nothing is written.
 """
 import sys, os, ast, math, time, types
 from typing import Tuple, List, Dict

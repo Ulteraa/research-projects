@@ -4,7 +4,7 @@ Scripts and result files of the repeat and of the controlled tests in the report
 
 ## What is needed
 
-- Python 3 with numpy, scipy, PyTorch (CPU), Pillow, safetensors and pycolmap 4
+- Python 3 with numpy, scipy, PyTorch, Pillow, safetensors and pycolmap 4
 - the public code of VGGT (commit a288dd0) and the weights VGGT-1B (CC BY-NC 4.0)
 - the training scenes of ETH3D "high-res multi-view" (undistorted photos, scans, reference cameras; CC BY-NC-SA 4.0)
 - for x0, x8 and x9: the archived results of the project (`exterior-hybrid-reconstruction/results` in the public repository)
@@ -16,7 +16,7 @@ Environment variables: `ETH3D` (folder with the scenes), `EXT_WORK` (large inter
 | Script | Section | What it does |
 |---|---|---|
 | `x1_subsets.py <scene>` | 6.1 | photo sets with a controlled overlap, measured with the laser scan |
-| `x2_vggt_runs.py`, `run_x2.sh`, `vggt_cpu.py` | 5, 6 | the network on all sets |
+| `x2_vggt_runs.py`, `run_x2.sh`, `vggt_model.py` | 5, 6 | the network on all sets |
 | `x3_classical.py`, `run_x3.sh` | 5, 6.1 | COLMAP with SIFT on all sets |
 | `x4_hybrid.py`, `run_x4.sh` | 3, 6.1 | network as the start, bundle adjustment with a robust loss; rules frozen in `out/x4_frozen.txt` |
 | `x5_poses.py` | 6.1 | errors of the relative poses of all pairs |

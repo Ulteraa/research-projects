@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""B2: analysis of the CPU re-test. Usage: b2_analyse.py <test_set.jsonl> <model tag, e.g. 2B> [dev]      (reads out/b1_*.jsonl, writes out/b2_<tag>.json)
+"""B2: analysis of the re-test. Usage: b2_analyse.py <test_set.jsonl> <model tag, e.g. 2B> [dev]      (reads out/b1_*.jsonl, writes out/b2_<tag>.json)
 Systems, all from the same probabilities:
   D   direct verdict, every claim alone (argmax of SUPPORT / CONTRADICT / NEUTRAL)
   Dc  the same two direct answers decoded together: exactly one of the two claims is right, or the figure does not address them (no new model call)

@@ -1,10 +1,10 @@
 # Supplement: Gaussian Splatting Meets Implicit Geometry
 
-Scripts and result files of the report. The decoder class and the loss functions are taken from the project's file `train_unified_world_model.py` at run time (only these pieces; the rest of that file needs the repository of Gaussian splatting and a graphics card).
+Scripts and result files of the report. The decoder class and the loss functions are taken from the project's file `train_unified_world_model.py` at run time (only these pieces; the rest of that file needs the repository of Gaussian splatting).
 
 ## What is needed
 
-Python 3 with numpy and PyTorch (CPU), and the public project code. Environment variable `GSSDF` = path of `train_unified_world_model.py`.
+Python 3 with numpy and PyTorch, and the public project code. Environment variable `GSSDF` = path of `train_unified_world_model.py`.
 
 ## Scripts
 

@@ -1,4 +1,4 @@
-"""Small, fast versions of BC, TD3+BC, IQL and CQL for one CPU core. The losses, networks (two hidden layers of 256) and update order follow d3rlpy 2.8.1, the library of the project;
+"""Small, fast versions of BC, TD3+BC, IQL and CQL. The losses, networks (two hidden layers of 256) and update order follow d3rlpy 2.8.1, the library of the project;
 c1b_losses.py compares them with the library. Data: Minari files mujoco/<env>/medium-v0 (environment variable MINARI_DATASETS_PATH or ~/.minari/datasets)."""
 import copy, json, math, os, sys, time
 import numpy as np

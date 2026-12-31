@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """M0: index files of nuScenes mini with the public converter. Usage: m0_prepare.py"""
-from bev_cpu import *
+from bev_model import *
 from tools.dataset_converters import nuscenes_converter as nc
 from tools.dataset_converters.update_infos_to_v2 import update_pkl_infos
 nc.create_nuscenes_infos(NUS, "nuscenes", version="v1.0-mini", max_sweeps=10)

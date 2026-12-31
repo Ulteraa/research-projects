@@ -1,4 +1,4 @@
-"""VGGT-1B on a CPU: cameras, depth maps and depth confidence for a list of images (point and track heads are not used)."""
+"""VGGT-1B: cameras, depth maps and depth confidence for a list of images (point and track heads are not used)."""
 import os, sys, time
 import numpy as np
 import torch

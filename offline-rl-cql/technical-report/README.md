@@ -4,7 +4,7 @@ Scripts and result files of the report. Every script writes a JSON file to `out/
 
 ## What is needed
 
-- Python 3 with numpy, PyTorch (CPU), h5py, gymnasium 1.0.0 with MuJoCo (we used mujoco 3.6.0); for `c1_check.py` and `c1b_losses.py` also d3rlpy 2.8.1 and minari
+- Python 3 with numpy, PyTorch, h5py, gymnasium 1.0.0 with MuJoCo (we used mujoco 3.6.0); for `c1_check.py` and `c1b_losses.py` also d3rlpy 2.8.1 and minari
 - the data sets `mujoco/walker2d/medium-v0` and `mujoco/hopper/medium-v0` of Minari (`minari download ...`); the variable `MINARI_DATASETS_PATH` names the folder if it is not the usual one
 
 ## Scripts
@@ -22,6 +22,8 @@ Scripts and result files of the report. Every script writes a JSON file to `out/
 | `c6_ends.py` | 6 | how much of the critic loss comes from falls that the state does not announce |
 | `c7_checks.py <folder with saved policies>` | 5, 6 | numbers of the analysis: what the action tells about the reward, how much the right answer changes within one step, where the states of the library come from, what the policy of IQL does after a training with the wrong pairs |
 | `c9_penalty.py <folder with saved policies>` | 5 | the smallest penalty that CQL can reach with both kinds of pairs, from estimated entropies |
+| `c10_distance.py` | 4 | how far the state that the library joins to an action lies from the right state, for every episode |
+| `c11_cart.py` | 5 | the small example of the cart on a line, with the same fault; needs no data |
 | `c8_values.py` | 6 | are the predicted values possible: the discounted return of every recorded state against the mean value that the critics predict |
 
 `out/runs/` has one file for each training run with all losses and all test returns. The names contain the options and end with the random seed. The runs of CQL have 15,000 updates for seed 0 and 10,000 for the other seeds.

@@ -1,6 +1,6 @@
 """Scores of the public nuScenes evaluation, and the same scores for resampled frames.
 official(): the devkit itself. Table.score(weights): our own fast version with a weight per frame; equal to the devkit for equal weights (checked in m3_baseline.py)."""
-from bev_cpu import *
+from bev_model import *
 import json, tempfile, io, contextlib
 TP = ("trans_err", "scale_err", "orient_err", "vel_err", "attr_err"); DIST = (0.5, 1.0, 2.0, 4.0); RANGE = dict(car=50, truck=50, bus=50, trailer=50, construction_vehicle=50, pedestrian=40, motorcycle=40, bicycle=40, traffic_cone=30, barrier=30)
 _nusc = None

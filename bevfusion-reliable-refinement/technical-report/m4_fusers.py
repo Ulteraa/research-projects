@@ -5,7 +5,7 @@ Fusers: public (no training); conv+fail (the public fuser, trained on with failu
 Failures in training: in one third of the crops the camera map is zero, in one third the laser map is zero. The fusers are trained on parts of the maps (30 x 30 cells) and tested on whole maps.
 Results: out/m4/<fuser>_<seed>_<condition>.json; the boxes stay in BEV_WORK (for m6_pairs.py)"""
 import json, time
-from bev_cpu import *
+from bev_model import *
 import torch.nn as nn
 PROJECT = os.environ.get("PROJECT_HEAD", ""); O = f"{H}/out/m4"; os.makedirs(O, exist_ok=True); STEPS, CROP, FRAMES, PER = 1500, 30, 4, 2
 norm = lambda x: torch.linalg.vector_norm(x.float(), dim=1, keepdim=True)

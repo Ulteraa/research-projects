@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""M0: one sample through the CPU version; checks of the two replaced steps."""
+"""M0: one sample through our version of the detector; checks of the two replaced steps."""
 import time
-from bev_cpu import *
+from bev_model import *
 m, c = build(6); d = dataset("val"); print("samples", len(d))
 # the two replaced steps against direct loops
 rng = np.random.default_rng(0); p = torch.from_numpy(np.c_[rng.uniform(-3, 3, (4000, 2)), rng.uniform(-5, 3, 4000), rng.random((4000, 2))].astype(np.float32)); V, Q, N = torch.zeros(5000, 3, 5), torch.zeros(5000, 3, dtype=torch.int), torch.zeros(5000, dtype=torch.int)

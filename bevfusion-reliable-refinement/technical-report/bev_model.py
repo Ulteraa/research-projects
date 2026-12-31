@@ -1,6 +1,6 @@
-"""The public BEVFusion detector (MMDetection3D 1.4.0) on a CPU.
+"""The public BEVFusion detector (MMDetection3D 1.4.0).
 Environment: MMDET3D = folder of the public code, NUS = folder of nuScenes v1.0-mini, BEV_CKPT = the public camera+LiDAR checkpoint, BEV_WORK = folder for large intermediate files.
-The public code needs a graphics card for two steps only. Both are replaced by plain PyTorch/NumPy versions that do the same sums (checked in m0_check.py):
+Two compiled steps of the public code are replaced by plain PyTorch/NumPy versions that do the same sums (compared with direct loops in m0_check.py):
 the collection of points in voxels and the sum of image features in the cells of the map."""
 import os, sys, types
 import numpy as np
@@ -23,7 +23,7 @@ def bev_pool(feats, coords, B, D, HH, W):  # sum of all features that fall into 
 
 
 def patch():
-    """Give the public package our two CPU functions instead of the compiled ones."""
+    """Give the public package our two functions instead of the compiled ones."""
     import importlib
     base = "projects.BEVFusion.bevfusion.ops"
     ext = types.ModuleType(base + ".bev_pool.bev_pool_ext"); vox = types.ModuleType(base + ".voxel.voxel_layer"); vox.hard_voxelize = hard_voxelize; vox.dynamic_voxelize = None

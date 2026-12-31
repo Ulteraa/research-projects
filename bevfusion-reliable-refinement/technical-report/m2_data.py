@@ -1,5 +1,5 @@
 """Proposals of the frozen public detector with their targets and the map features around them (used by m2_refine.py and m2_jitter.py)."""
-from bev_cpu import *
+from bev_model import *
 from mmengine import load
 R0, CELL, CODE = -54.0, 0.6, [1.0] * 8 + [0.2] * 2                     # start of the map (m), size of a cell (m), weights of the ten numbers in the public loss
 

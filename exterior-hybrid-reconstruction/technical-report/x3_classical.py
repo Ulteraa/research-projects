@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """X3: the classical program (COLMAP through pycolmap) on the photo sets of X1. Usage: x3_classical.py <scene> <threads>      (writes $EXT_WORK/colmap/<scene>/)
-SIFT on the CPU (longer side 2400), exhaustive matching inside every set, incremental mapping per set, one camera per photo (SIMPLE_RADIAL): the settings of the project."""
+SIFT (longer side 2400), exhaustive matching inside every set, incremental mapping per set, one camera per photo (SIMPLE_RADIAL): the settings of the project."""
 import shutil, time
 from exlib import *
 import pycolmap

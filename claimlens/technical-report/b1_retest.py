@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""B1: the re-test on a CPU. Starts llama-server with one Qwen3-VL model and asks every question once; the answer is read as three probabilities from the first token.
+"""B1: the re-test. Starts llama-server with one Qwen3-VL model and asks every question once; the answer is read as three probabilities from the first token.
 Conditions: full (figure + caption), caption (caption only), text (neither; only the comparison questions). Results are appended to out/b1_<model>_<condition>.jsonl, so a stopped run goes on.
 Usage: b1_retest.py <test_set.jsonl> <folder with paper_figures> <llama-server> <model folder> <2B|4B|8B> <full|caption|text> <dev|test> [threads] [port]"""
 import collections, os, subprocess, sys, time

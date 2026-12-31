@@ -1,6 +1,6 @@
 """Hybrid GS + SDF prototype: two control runs for f0_losses.py.
 
-Usage:  python -I -B f0_control.py <copy of the folder hybrid-gs-sdf> [steps, default 3000; about 25 minutes on 4 processor threads]
+Usage:  python -I -B f0_control.py <copy of the folder hybrid-gs-sdf> [steps, default 3000]
 Run B: the project's own SDFDecoder, the same optimizer and step size, but a loss that knows the truth
        (the signed distance to the sphere). It shows whether the network and the step size can learn the shape at all.
 Run C: the project's own three losses, with the weight of the Eikonal loss raised from 0.05 to 1.0.

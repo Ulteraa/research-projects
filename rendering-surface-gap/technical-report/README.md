@@ -1,6 +1,6 @@
 # Supplement: The Rendering-Surface Gap in Gaussian Splatting
 
-Scripts and result files of the new tests in the report. Python 3 with numpy, scipy, matplotlib, OpenCV and PyTorch (CPU) is enough. Every script writes a JSON file to `out/`.
+Scripts and result files of the new tests in the report. Python 3 with numpy, scipy, matplotlib, OpenCV and PyTorch is enough. Every script writes a JSON file to `out/`.
 
 | Script | Section | What it does |
 |---|---|---|
