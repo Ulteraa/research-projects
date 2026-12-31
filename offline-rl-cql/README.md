@@ -4,7 +4,7 @@ A reproducible offline reinforcement learning project built around Conservative 
 
 The central engineering question is not whether one additional trick always improves CQL. It is how offline-RL performance changes with conservatism, checkpoint selection, critic configuration, training horizon, evaluation variance, and dataset/runtime integrity.
 
-> **Project status:** working research prototype. The training, evaluation, checkpointing, sweep, and rollout pipelines have run successfully. Increasing the critic count did not reliably improve closed-loop performance, so this repository does not claim a universally improved CQL variant.
+> **Project status:** working research prototype. The training, evaluation, checkpointing, sweep, and rollout pipelines have run successfully. Increasing the critic count did not reliably improve closed-loop performance, so this repository does not claim a universally improved CQL variant. The data loading has been corrected since those runs (see [Corrected state-action pairs](#corrected-state-action-pairs)), and they have not been repeated yet.
 
 ## What this project demonstrates
 
@@ -22,6 +22,7 @@ The central engineering question is not whether one additional trick always impr
 |---|---|
 | `train_cql_walker.py` | Main single-run CQL training entry point |
 | `walker_cql_utils.py` | Shared dataset, seeding, CQL construction, evaluation, and checkpoint utilities |
+| `check_dataset_alignment.py` | Check that every action is paired with the state in which it was taken |
 | `eval_cql_walker_rollout.py` | Evaluate a saved CQL model over multiple environment episodes |
 | `record_cql_walker_video.py` | Record rollout videos from a trained model |
 | `sweep_cql_walker.py` | Sweep key CQL hyperparameters and save the best run |
@@ -90,6 +91,25 @@ rm -rf datasets/mujoco/walker2d/medium-v0
 ```
 
 Downloaded datasets are intentionally excluded from Git.
+
+## Corrected state-action pairs
+
+A Minari episode with T steps stores T actions but T + 1 states, because one state follows the last action. The function `d3rlpy.datasets.get_minari` (d3rlpy 2.8.1) joins the states of all episodes first and cuts them afterwards at the rows where the actions end. Every further episode therefore receives states that start one more row too early ([takuseno/d3rlpy, issue 480](https://github.com/takuseno/d3rlpy/issues/480)). On this dataset only 1 of 1,044 episodes keeps the right states, and nothing reports an error.
+
+Earlier versions of this project used that function. The scripts now use `load_aligned_minari` in `walker_cql_utils.py`. It leaves out the last state of every episode before the episodes are joined, and it stops with an error if the result does not agree with the recording. The check can be repeated in a few seconds:
+
+```bash
+python check_dataset_alignment.py
+```
+
+```text
+mujoco/walker2d/medium-v0: 1,044 episodes, 1,000,657 states, 999,613 actions
+d3rlpy get_minari:   1 of 1,044 episodes have the right states
+load_aligned_minari: 1,044 of 1,044 episodes have the right states
+PASS
+```
+
+With the right pairs, the penalty of CQL needs another setting. Its weight is now fixed by default (`--alpha_lr 0 --conservative_weight 10`, as in d3rlpy's own CQL script for medium data). With the earlier default (`--alpha_lr 1e-4 --conservative_weight 1`), the critic loss rose from 3 to about 154,000 within 15,000 updates in a test with the right pairs (see `technical-report`).
 
 ## Quick smoke test
 
@@ -181,8 +201,8 @@ python sweep_cql_walker.py \
 
 The current grid covers:
 
-- conservative weight;
-- alpha threshold;
+- conservative weight, fixed or adapted during the training;
+- alpha threshold (only for the adapted weight);
 - action-sample count;
 - batch size;
 - backup mode; and
@@ -208,6 +228,8 @@ This extension tests critic ensembles of 2, 4, and 8 around the best baseline co
 ### Observed result
 
 Increasing critic count did **not** reliably improve policy performance. This is a useful negative result: the dominant limitation was not necessarily critic under-ensembling. Potential bottlenecks include conservatism calibration, dataset support, optimization horizon, actor learning, and evaluation variance.
+
+These runs used the earlier data loading. With such pairs, no number of critics can learn what an action does. The study has to be repeated with the corrected pairs before it says something about the number of critics.
 
 ## Behavior-cloning baseline
 
@@ -249,6 +271,7 @@ The project supports the following conclusions:
 - The 10k-step cloud run is a smoke test, not a meaningful benchmark result.
 - No universal improvement over standard CQL is claimed.
 - The critic extension produced a negative result rather than a consistent gain.
+- The runs made before the corrected data loading have not been repeated yet.
 - Multi-task, multi-dataset, and multi-seed result tables remain future work.
 - The BC preprocessing pipeline is not included.
 - Headless video rendering depends on host OpenGL configuration.

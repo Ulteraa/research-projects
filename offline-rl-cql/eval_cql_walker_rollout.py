@@ -3,9 +3,8 @@ import argparse
 import json
 
 import d3rlpy
-from d3rlpy.datasets import get_minari
 
-from walker_cql_utils import DATASET_ID, evaluate_model, resolve_dataset_root
+from walker_cql_utils import DATASET_ID, evaluate_model, load_aligned_minari, resolve_dataset_root
 
 
 def default_model_path(project_root: Path) -> Path:
@@ -40,7 +39,7 @@ def main():
         raise FileNotFoundError(f"Model file not found: {model_path}")
 
     print("Loading dataset/environment...")
-    dataset, env = get_minari(DATASET_ID, tuple_observation=False)
+    _, env = load_aligned_minari(DATASET_ID)
 
     print("Loading trained CQL model...")
     algo = d3rlpy.load_learnable(str(model_path), device=False)

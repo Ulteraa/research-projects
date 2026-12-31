@@ -3,11 +3,10 @@ import csv
 import itertools
 import json
 
-from d3rlpy.datasets import get_minari
-
 from walker_cql_utils import (
     DATASET_ID,
     build_cql,
+    load_aligned_minari,
     resolve_dataset_root,
     set_global_seed,
     train_with_periodic_eval,
@@ -46,6 +45,7 @@ def main():
             "seed",
             "conservative_weight",
             "alpha_threshold",
+            "alpha_lr",
             "n_steps",
             "n_critics",
             "n_action_samples",
@@ -62,13 +62,15 @@ def main():
         ])
 
     print("Loading dataset/environment...")
-    dataset, env = get_minari(DATASET_ID, tuple_observation=False)
+    dataset, env = load_aligned_minari(DATASET_ID)
     print("Dataset size:", dataset.size())
     print("Observation space:", env.observation_space)
     print("Action space:", env.action_space)
 
-    conservative_weights = [0.5, 1.0, 2.5, 5.0]
-    alpha_thresholds = [1.0, 5.0, 10.0]
+    # Penalty of CQL as (conservative_weight, alpha_threshold, alpha_lr). With alpha_lr = 0 the
+    # weight stays fixed and the threshold has no effect.
+    fixed_penalties = [(cw, 5.0, 0.0) for cw in (5.0, 10.0)]
+    adapted_penalties = list(itertools.product([0.5, 1.0, 2.5, 5.0], [1.0, 5.0, 10.0], [1e-4]))
     n_action_samples_list = [10, 20]
     actor_lrs = [1e-4]
     critic_lrs = [3e-4]
@@ -83,8 +85,7 @@ def main():
     best_score = float("-inf")
 
     grid = itertools.product(
-        conservative_weights,
-        alpha_thresholds,
+        fixed_penalties + adapted_penalties,
         n_action_samples_list,
         actor_lrs,
         critic_lrs,
@@ -93,12 +94,12 @@ def main():
         range(args.num_seeds),
     )
 
-    for cw, at, n_action_samples, actor_lr, critic_lr, batch_size, backup_mode, seed_offset in grid:
+    for (cw, at, alpha_lr), n_action_samples, actor_lr, critic_lr, batch_size, backup_mode, seed_offset in grid:
         seed = args.base_seed + seed_offset
         set_global_seed(seed)
 
         run_name = (
-            f"seed_{seed}_cw_{cw}_at_{at}_nas_{n_action_samples}"
+            f"seed_{seed}_cw_{cw}_at_{at}_alr_{alpha_lr:g}_nas_{n_action_samples}"
             f"_bs_{batch_size}_soft_{int(backup_mode['soft_q_backup'])}"
             f"_max_{int(backup_mode['max_q_backup'])}_steps_{args.n_steps}"
         )
@@ -111,7 +112,7 @@ def main():
             actor_learning_rate=actor_lr,
             critic_learning_rate=critic_lr,
             temp_learning_rate=1e-4,
-            alpha_learning_rate=1e-4,
+            alpha_learning_rate=alpha_lr,
             batch_size=batch_size,
             gamma=0.99,
             tau=0.005,
@@ -146,6 +147,7 @@ def main():
                 seed,
                 cw,
                 at,
+                alpha_lr,
                 args.n_steps,
                 n_critics,
                 n_action_samples,
@@ -168,6 +170,7 @@ def main():
                 "seed": seed,
                 "conservative_weight": cw,
                 "alpha_threshold": at,
+                "alpha_lr": alpha_lr,
                 "n_steps": args.n_steps,
                 "n_critics": n_critics,
                 "n_action_samples": n_action_samples,

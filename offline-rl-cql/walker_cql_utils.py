@@ -5,9 +5,11 @@ from pathlib import Path
 from typing import Any
 
 import d3rlpy
+import minari
 import numpy as np
 import torch
 from d3rlpy.algos import CQLConfig
+from d3rlpy.dataset import MDPDataset
 from d3rlpy.preprocessing import MinMaxActionScaler, StandardObservationScaler
 
 DATASET_ID = "mujoco/walker2d/medium-v0"
@@ -25,6 +27,46 @@ def resolve_dataset_root(project_root: Path) -> None:
     else:
         os.environ["MINARI_DATASETS_PATH"] = str(default_dataset_root)
         print("Using default Minari dataset root:", default_dataset_root)
+
+
+def count_aligned_episodes(dataset: Any, recorded_episodes: list[Any]) -> int:
+    """Count the episodes in which every action is paired with the state in which it was taken."""
+    aligned = 0
+    for recorded, loaded in zip(recorded_episodes, dataset.episodes, strict=True):
+        n_steps = len(recorded.actions)
+        aligned += int(
+            np.array_equal(loaded.observations, recorded.observations[:n_steps])
+            and np.array_equal(loaded.actions, recorded.actions)
+        )
+    return aligned
+
+
+def load_aligned_minari(dataset_id: str = DATASET_ID) -> tuple[MDPDataset, Any]:
+    """Load a Minari dataset so that every action keeps the state in which it was taken.
+
+    A Minari episode with T steps stores T actions but T + 1 observations: the last one follows
+    the last action. d3rlpy.datasets.get_minari (d3rlpy 2.8.1) joins the observations of all
+    episodes first and cuts them afterwards at the rows where the actions of an episode end.
+    Every further episode therefore receives observations that start one more row too early
+    (https://github.com/takuseno/d3rlpy/issues/480). Here the last observation of every episode
+    is left out before the episodes are joined, and the result is compared with the recording.
+    """
+    minari_dataset = minari.load_dataset(dataset_id, download=True)
+    episodes = list(minari_dataset)
+
+    dataset = MDPDataset(
+        observations=np.concatenate([ep.observations[: len(ep.actions)] for ep in episodes]),
+        actions=np.concatenate([ep.actions for ep in episodes]),
+        rewards=np.concatenate([ep.rewards for ep in episodes]),
+        terminals=np.concatenate([ep.terminations for ep in episodes]),
+        timeouts=np.concatenate([ep.truncations for ep in episodes]),
+    )
+
+    aligned = count_aligned_episodes(dataset, episodes)
+    if aligned != len(episodes):
+        raise RuntimeError(f"Only {aligned} of {len(episodes)} episodes have the right states.")
+
+    return dataset, minari_dataset.recover_environment()
 
 
 def set_global_seed(seed: int) -> None:

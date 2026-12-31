@@ -1,10 +1,9 @@
 from pathlib import Path
 
-from d3rlpy.datasets import get_minari
-
 from walker_cql_utils import (
     DATASET_ID,
     build_cql,
+    load_aligned_minari,
     resolve_dataset_root,
     set_global_seed,
     train_with_periodic_eval,
@@ -23,7 +22,12 @@ def parse_args():
     p.add_argument("--actor_lr", type=float, default=1e-4)
     p.add_argument("--critic_lr", type=float, default=3e-4)
     p.add_argument("--temp_lr", type=float, default=1e-4)
-    p.add_argument("--alpha_lr", type=float, default=1e-4)
+    p.add_argument(
+        "--alpha_lr",
+        type=float,
+        default=0.0,
+        help="Learning rate of the penalty weight. 0 keeps the weight fixed; --alpha_threshold then has no effect.",
+    )
     p.add_argument("--batch_size", type=int, default=256)
     p.add_argument("--gamma", type=float, default=0.99)
     p.add_argument("--tau", type=float, default=0.005)
@@ -31,7 +35,7 @@ def parse_args():
     p.add_argument("--initial_temperature", type=float, default=1.0)
     p.add_argument("--initial_alpha", type=float, default=1.0)
     p.add_argument("--alpha_threshold", type=float, default=5.0)
-    p.add_argument("--conservative_weight", type=float, default=1.0)
+    p.add_argument("--conservative_weight", type=float, default=10.0)
     p.add_argument("--n_action_samples", type=int, default=20)
     p.add_argument("--soft_q_backup", action="store_true")
     p.add_argument("--max_q_backup", action="store_true")
@@ -47,8 +51,8 @@ def main():
     resolve_dataset_root(project_root)
     set_global_seed(args.seed)
 
-    print("Loading Minari dataset through d3rlpy...")
-    dataset, env = get_minari(DATASET_ID, tuple_observation=False)
+    print("Loading Minari dataset with aligned states and actions...")
+    dataset, env = load_aligned_minari(DATASET_ID)
     print("Dataset and environment loaded.")
     print("Dataset size:", dataset.size())
     print("Action space:", env.action_space)
@@ -74,7 +78,7 @@ def main():
     )
 
     run_name = (
-        f"seed_{args.seed}_cw_{args.conservative_weight}_at_{args.alpha_threshold}"
+        f"seed_{args.seed}_cw_{args.conservative_weight}_at_{args.alpha_threshold}_alr_{args.alpha_lr:g}"
         f"_steps_{args.n_steps}_crit_{args.n_critics}"
     )
     out_dir = project_root / "outputs" / "walker_cql_runs" / run_name

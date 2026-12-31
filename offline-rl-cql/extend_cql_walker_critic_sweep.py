@@ -2,11 +2,10 @@ from pathlib import Path
 import csv
 import json
 
-from d3rlpy.datasets import get_minari
-
 from walker_cql_utils import (
     DATASET_ID,
     build_cql,
+    load_aligned_minari,
     resolve_dataset_root,
     set_global_seed,
     train_with_periodic_eval,
@@ -55,6 +54,7 @@ def main():
             "seed",
             "conservative_weight",
             "alpha_threshold",
+            "alpha_lr",
             "n_steps",
             "n_critics",
             "n_action_samples",
@@ -69,16 +69,17 @@ def main():
         ])
 
     print("Loading dataset/environment...")
-    dataset, env = get_minari(DATASET_ID, tuple_observation=False)
+    dataset, env = load_aligned_minari(DATASET_ID)
 
     n_critics_list = [2, 4, 8]
+    alpha_lr = float(best_run.get("alpha_lr", 1e-4))  # older best_run.json files do not contain alpha_lr
     best_ext = None
     best_score = float("-inf")
 
     for n_critics in n_critics_list:
         run_name = (
             f"seed_{args.seed}_cw_{best_run['conservative_weight']}"
-            f"_at_{best_run['alpha_threshold']}_ncrit_{n_critics}"
+            f"_at_{best_run['alpha_threshold']}_alr_{alpha_lr:g}_ncrit_{n_critics}"
             f"_steps_{args.n_steps}"
         )
         run_dir = out_root / run_name
@@ -90,7 +91,7 @@ def main():
             actor_learning_rate=float(best_run["actor_lr"]),
             critic_learning_rate=float(best_run["critic_lr"]),
             temp_learning_rate=1e-4,
-            alpha_learning_rate=1e-4,
+            alpha_learning_rate=alpha_lr,
             batch_size=int(best_run["batch_size"]),
             gamma=0.99,
             tau=0.005,
@@ -125,6 +126,7 @@ def main():
                 args.seed,
                 best_run["conservative_weight"],
                 best_run["alpha_threshold"],
+                alpha_lr,
                 args.n_steps,
                 n_critics,
                 best_run["n_action_samples"],
