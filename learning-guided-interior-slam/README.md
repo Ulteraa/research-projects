@@ -204,9 +204,9 @@ The original scripts in `src/` expect the folder `/workspace/interior-slam`. Set
 - The reference map comes from the same type of depth sensor. No laser scan exists for these recordings.
 - The demo, the step that turns the mesh upright, and the check of the mesh density are additions of `interior_slam.py`. They are not part of the paper.
 
-## Data and citation
+## Licence, data and citation
 
-The pictures and tests use the [TUM RGB-D benchmark](https://cvg.cit.tum.de/data/datasets/rgbd-dataset) (Sturm et al., IROS 2012, CC BY 4.0). MASt3R-SLAM is by Murai et al., CVPR 2025. Neither the recordings nor the learned models are part of this repository, see [THIRD_PARTY.md](THIRD_PARTY.md).
+The code has the [MIT licence](LICENSE): you may use and change it if you keep the copyright notice. The pictures and tests use the [TUM RGB-D benchmark](https://cvg.cit.tum.de/data/datasets/rgbd-dataset) (Sturm et al., IROS 2012, CC BY 4.0). MASt3R-SLAM is by Murai et al., CVPR 2025. Neither the recordings nor the learned models are part of this repository. The figures with TUM data stay under CC BY 4.0, see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 If this work helps you, please cite:
 
