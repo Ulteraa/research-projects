@@ -28,9 +28,8 @@ chart do not alter inference or scoring.
 
 | File | SHA-256 |
 |---|---|
-| `README.md` | `8df37f482812e35ddeec0f7d02d29b18b7da57b3323757e573bcc3694a8d1ee5` |
+| `README.md` | `acaf37a88a72fdcd1e2d14b06bb22249a34abe25381e1752cb56a0e18b9d7ab4` |
 | `FROZEN_HELDOUT_AUDIT.md` | `4e2e95e2e39df2a52eb1d44d18522e1b1134ca89a3dc6cd7a1058d783c763904` |
-| `PORTFOLIO_COPY.md` | `16a687a4855c9c17677287abac4e05e09d24b59a0c0de42a9093664a79cd44c4` |
 | `PROTOCOL.md` | `93fae492621b30b30e3bebf00cc4ea75d2403cd98526a8b14c03340b78d1644c` |
 | `DEV_AUDIT_21.md` | `65292b6b07d11d4106eb878a85c02717ab8e4e175db488a3144c60b74f8086b8` |
 | `assets/heldout_scorecard.png` | `cdfb9dbfb36613e3a4f87f77ca3d851d971b21f68b21044eef4456d0a7545fe4` |

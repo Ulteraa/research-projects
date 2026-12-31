@@ -19,7 +19,7 @@ generation, and cache entry.
 
 ![Frozen held-out scorecard](assets/heldout_scorecard.png)
 
-## Why this is a senior-level VLM project
+## What this project contains
 
 The contribution is not a larger model or a tuned leaderboard number. It is an end-to-end reliability
 system with:
@@ -89,7 +89,9 @@ experiment does **not** establish an overall accuracy improvement.
 
 The full tradeoff matters:
 
-- ClaimLens was much better at recognizing when a figure did not address a claim.
+- ClaimLens refused more often: for 71 of 100 claims paired with another figure (baseline: 59, counting
+  ABSTAIN), but also for 50 of 200 claims paired with their own figure (baseline: 22). This is a shift
+  toward NEUTRAL, not evidence of better recognition.
 - It produced more complete three-label triplets and slightly better contradiction separation.
 - It became too eager to say NEUTRAL, losing 21 points of SUPPORT recall.
 - Every agent answer reported HIGH certainty and none abstained, so certainty is not calibrated.
@@ -163,7 +165,6 @@ triplets.
 - [Evaluation protocol](PROTOCOL.md)
 - [Development audit history](DEV_AUDIT_21.md)
 - [Frozen held-out audit](FROZEN_HELDOUT_AUDIT.md)
-- [Portfolio and interview copy](PORTFOLIO_COPY.md)
 - [Native v4.3 development outputs](results/dev21_v4_3/)
 - [Frozen v4.3 held-out outputs](results/heldout300_v4_3/)
 - [Artifact provenance and hashes](ARTIFACT_PROVENANCE.md)

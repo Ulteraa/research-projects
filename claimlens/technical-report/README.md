@@ -28,7 +28,7 @@ Scripts, plan and result files of the audit, of the analysis of the stored answe
 | `b1d_highres.py` | the 4B model with larger pictures of the same figures (added later) |
 | `a8_highres.py` | compares the larger pictures with the normal ones and with the caption alone, for the same pairs (written before its answers were there) |
 | `b1e_form.py` | asks the 8B model again on the 300 held-out examples with the prompt of the frozen baseline, which changes only in the lines that say how to answer: one word, verdict first, and the recorded evidence with a new verdict (added later) |
-| `a9_form.py` | compares these answers with the frozen run and with the re-test on the same examples (written before the answers were there; the refusals were added afterwards) |
+| `a9_form.py` | compares these answers with the frozen run and with the re-test on the same examples (written before the answers were there; the refusals and the comparison of the direct judge with ClaimLens on right triplets and foreign figures were added afterwards) |
 | `b1f_prompt.py` | asks the same 300 examples again with one word and without ABSTAIN: the text of the project or the short text of the re-test, claim before or after the caption (added after the result of `b1e_form.py`) |
 | `a10_prompt.py` | compares these four questions (written before any of the answers was looked at) |
 | `finished.py` | which triplets are complete for a model; it was needed while the run of the 8B model was not finished, now all 388 are complete for every model |
