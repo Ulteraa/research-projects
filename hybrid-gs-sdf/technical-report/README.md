@@ -25,8 +25,4 @@ Python 3 with numpy and PyTorch, and the public project code. Environment variab
 
 Files in `out/f2/` and `out/flat/` have the name `<shape>_<variant>_<seed>`; the additions `_l<n>` and `_g<x>` give the number of inputs for the scene code and the factor on the start weights of the coordinates.
 
-## Note
-
-An AI assistant (Claude, Anthropic) helped to write the scripts and to draft the text of the report; the author is responsible for the content.
-
 Not in this folder: 338 binary data file(s) (`*.npz`, `*.pt`, for example saved fields or weights). They are in the supplementary archive of the report, and the scripts write them again.

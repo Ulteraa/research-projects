@@ -52,7 +52,7 @@ The refinement head:
 
 With `patch_radius=2`, each proposal uses a **5×5 local BEV neighborhood**.
 
-> **Corrected reading position.** Up to commit `2c61f81`, `_build_patch_grid` gave row and column to `grid_sample` in the wrong order and was half a cell off. Each patch was therefore read at the mirrored place of the BEV map. No error was raised, because the map is square. The recorded refinement run was made before this correction. The current code reads the patch around the proposal, and `scripts/check_patch_position.py` tests this. The corrected head has not been trained yet, so there is no result for it. The two results in the table below are not affected, because those runs use the standard TransFusion head.
+> **Corrected reading position.** Up to commit `6c62498`, `_build_patch_grid` gave row and column to `grid_sample` in the wrong order and was half a cell off. Each patch was therefore read at the mirrored place of the BEV map. No error was raised, because the map is square. The recorded refinement run was made before this correction. The current code reads the patch around the proposal, and `scripts/check_patch_position.py` tests this. The corrected head has not been trained yet, so there is no result for it. The two results in the table below are not affected, because those runs use the standard TransFusion head.
 
 ## Repository contents
 

@@ -36,7 +36,3 @@ Scripts, plan and result files of the audit, of the analysis of the stored answe
 ## Plan and changes
 
 `PROTOCOL_RETEST.md` is the plan. `out/b_plan_frozen.txt` has its check sum and those of the scripts, taken before the first question. `out/b_plan_notes.txt` lists every later change with time and reason. The most important one: the first version stored probabilities with six digits. For the 4B model many were below that and became zero, and 38 pairs could not be decoded. These pairs were asked again with the logarithm, and the analysis uses 5e-7 for the other zeros. The frozen versions are kept as `b1_retest_frozen.py` and `b2_analyse_frozen.py`.
-
-## Note
-
-An AI assistant (Claude, Anthropic) helped to write the scripts and to draft the text of the report; the author is responsible for the content.

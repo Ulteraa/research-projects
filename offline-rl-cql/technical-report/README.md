@@ -28,7 +28,3 @@ Scripts and result files of the report. Every script writes a JSON file to `out/
 | `c8_values.py` | 6 | are the predicted values possible: the discounted return of every recorded state against the mean value that the critics predict |
 
 `out/runs/` has one file for each training run with all losses and all test returns. The names contain the options and end with the random seed. The runs of CQL have 15,000 updates for seed 0 and 10,000 for the other seeds.
-
-## Note
-
-An AI assistant (Claude, Anthropic) helped to write the scripts and to draft the text of the report; the author is responsible for the content.

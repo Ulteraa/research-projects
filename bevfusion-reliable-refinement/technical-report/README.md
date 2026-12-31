@@ -33,7 +33,3 @@ The results in `out/m4/` cover all six conditions for the first random start of 
 The refinement head in the public code was corrected after these tests. `m2_data.py` keeps both ways of reading (`recorded` and `repaired`), so the tests can still be repeated.
 
 In `out/m2_refine.json`, `frames` counts all frames of a split. The layers were trained on 247 of the 323 training frames.
-
-## Note
-
-An AI assistant (Claude, Anthropic) helped to write the scripts and to draft the text of the report; the author is responsible for the content.

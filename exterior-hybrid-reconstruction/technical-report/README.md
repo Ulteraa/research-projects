@@ -32,7 +32,3 @@ Environment variables: `ETH3D` (folder with the scenes), `EXT_WORK` (large inter
 | `x15_checks.py focal`, `x15_checks.py protocol` | 5, 6.2 | the dense test with the focal lengths of the network; the recorded study with the sampling and the weights of the project |
 
 Order: x1, x2, x3, x4, then the others.
-
-## Note
-
-An AI assistant (Claude, Anthropic) helped to write the scripts and to draft the text of the report; the author is responsible for the content.

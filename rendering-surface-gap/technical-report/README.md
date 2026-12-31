@@ -18,7 +18,3 @@ Scripts and result files of the new tests in the report. Python 3 with numpy, sc
 | `g6_small.py` | 3, 5 | small numbers for the text |
 
 The DTU images and the trained models are not included. The numbers of Table 1 are the recorded results of the project.
-
-## Note
-
-An AI assistant (Claude, Anthropic) helped to write the scripts and to draft the text of the report; the author is responsible for the content.

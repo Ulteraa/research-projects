@@ -39,7 +39,3 @@ The trained policies of `a2_seed.py state <seed>` are stored in `ARM_WORK`; `a6_
 `scale.py` reads the scaling of the inputs from a checkpoint of the project, for tests with stored policies when the demonstrations are not at hand. `a12_paths.py` was run in this way. The last digits differ from the scaling of the demonstrations, so that single episodes end differently: of 100 starts, 94 to 100 gave the same result as in the first tests, for each policy and training (`equal_to_the_stored_results` in `out/a12`).
 
 `out/plan.txt` is the plan with our expectations, written before the runs. `out/frozen.txt` has the check sums of the scripts at that time. `out/plan_after.txt` is the plan of the added tests. Fewer seeds were run than planned; the report gives the number for every result.
-
-## Note
-
-An AI assistant (Claude, Anthropic) helped to write the scripts and to draft the text of the report; the author is responsible for the content.
