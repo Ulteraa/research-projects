@@ -1,0 +1,58 @@
+{
+ "case": "d1",
+ "degree": 1,
+ "gloss": 0.0,
+ "splats": 7138,
+ "path": [
+  {
+   "steps": 1000,
+   "train": 19.36,
+   "test": 16.66,
+   "error": 1.646,
+   "median": 1.638,
+   "signed": 1.593
+  },
+  {
+   "steps": 3000,
+   "train": 20.44,
+   "test": 18.18,
+   "error": 1.652,
+   "median": 1.601,
+   "signed": 1.577
+  },
+  {
+   "steps": 6000,
+   "train": 20.93,
+   "test": 18.51,
+   "error": 1.656,
+   "median": 1.579,
+   "signed": 1.566
+  },
+  {
+   "steps": 10000,
+   "train": 21.36,
+   "test": 18.9,
+   "error": 1.651,
+   "median": 1.559,
+   "signed": 1.552
+  },
+  {
+   "steps": 15000,
+   "train": 21.74,
+   "test": 19.13,
+   "error": 1.64,
+   "median": 1.544,
+   "signed": 1.532
+  }
+ ],
+ "end": {
+  "train": 21.73,
+  "test": 19.13,
+  "error": 1.644,
+  "median": 1.541,
+  "signed": 1.532,
+  "offset": 1.00067937374115,
+  "mean": 1.00067937374115,
+  "rms": 1.0006815195083618
+ }
+}

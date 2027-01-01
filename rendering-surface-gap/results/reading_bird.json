@@ -1,0 +1,24 @@
+{
+ "unit": "mm, mean absolute distance to the true surface",
+ "models": 2,
+ "medians": {
+  "before": 1.5501601696014404,
+  "with depth maps": 0.3683560937643051,
+  "images only": 0.3554604947566986,
+  "report": 0.37000828981399536
+ },
+ "rows": {
+  "bird_200_3_0": {
+   "before": 1.5952918529510498,
+   "with depth maps": 0.4110981225967407,
+   "images only": 0.39928895235061646,
+   "report": 0.4132002890110016
+  },
+  "bird_200_3_3": {
+   "before": 1.505028486251831,
+   "with depth maps": 0.3256140649318695,
+   "images only": 0.31163203716278076,
+   "report": 0.32681629061698914
+  }
+ }
+}

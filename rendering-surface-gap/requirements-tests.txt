@@ -1,0 +1,6 @@
+# For the tests with splats in space (technical-report/), the animations and tests/compare_with_report.py
+-r requirements.txt
+numba>=0.59
+open3d==0.19.0
+pillow>=10
+torch>=2.2

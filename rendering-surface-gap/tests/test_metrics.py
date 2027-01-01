@@ -33,13 +33,13 @@ class MetricSnapshotTests(unittest.TestCase):
         self.assertEqual(tsgs["measured_chamfer"], self.snapshot["published_baselines"]["TSGS"]["chamfer_mm"])
         self.assertEqual(tsgs["decision"], "reproduction_fail")
 
-    def test_tsgs_is_best_renderer_in_snapshot(self):
+    def test_tsgs_has_the_best_recorded_image_metrics(self):
         baselines = self.snapshot["published_baselines"]
         self.assertEqual(max(baselines, key=lambda name: baselines[name]["psnr"]), "TSGS")
         self.assertEqual(max(baselines, key=lambda name: baselines[name]["ssim"]), "TSGS")
         self.assertEqual(min(baselines, key=lambda name: baselines[name]["lpips"]), "TSGS")
 
-    def test_milo_is_best_published_geometry_baseline(self):
+    def test_milo_has_the_smallest_recorded_chamfer_distance(self):
         baselines = self.snapshot["published_baselines"]
         self.assertEqual(min(baselines, key=lambda name: baselines[name]["chamfer_mm"]), "MILo")
 

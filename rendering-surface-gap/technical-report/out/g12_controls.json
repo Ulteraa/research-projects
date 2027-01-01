@@ -1,0 +1,555 @@
+{
+ "pixel": 1.6844547634309688,
+ "finished": {
+  "models": 38,
+  "median_depth": {
+   "median": 0.8005,
+   "low": 0.704,
+   "high": 0.972
+  },
+  "correlation": 0.28312787455856425,
+  "mean": {
+   "centres": 1.6195187998918226,
+   "layer": 1.8262152486061258,
+   "centres_pixel": 0.7643345390426812,
+   "layer_pixel": 0.524212316649052,
+   "centres_best": 0.6881242544518995,
+   "layer_best": 0.49336744307265346,
+   "reading": 0.37548016360746794
+  },
+  "typical": {
+   "centres": 1.5096187591552734,
+   "layer": 1.8221594095230103,
+   "centres_pixel": 0.6519440412521362,
+   "layer_pixel": 0.4609259366989136,
+   "centres_best": 0.5824517011642456,
+   "layer_best": 0.42824316024780273,
+   "reading": 0.22140701115131378
+  },
+  "different": {
+   "models": 36,
+   "before": 1.6195187998918226,
+   "after": 0.37447455030533994,
+   "best": 0.48533919259629765
+  },
+  "each": [
+   {
+    "model": "end_d2_0_0_own",
+    "centres": 1.139,
+    "layer_best": 0.531,
+    "reading": 0.461
+   },
+   {
+    "model": "end_d2_0_0_on",
+    "centres": 1.187,
+    "layer_best": 0.537,
+    "reading": 0.483
+   },
+   {
+    "model": "end_d0_3_0_reset",
+    "centres": 1.492,
+    "layer_best": 0.472,
+    "reading": 0.344
+   },
+   {
+    "model": "end_d2_0_0_photos",
+    "centres": 1.329,
+    "layer_best": 0.539,
+    "reading": 0.449
+   },
+   {
+    "model": "end_d2_0_0_reset",
+    "centres": 1.186,
+    "layer_best": 0.537,
+    "reading": 0.491
+   },
+   {
+    "model": "end_d2_1_0_on",
+    "centres": 1.168,
+    "layer_best": 0.536,
+    "reading": 0.458
+   },
+   {
+    "model": "end_d2_1_0_own",
+    "centres": 1.439,
+    "layer_best": 0.457,
+    "reading": 0.4
+   },
+   {
+    "model": "end_d2_1_0_photos",
+    "centres": 1.614,
+    "layer_best": 0.471,
+    "reading": 0.388
+   },
+   {
+    "model": "end_d2_1_0_reset",
+    "centres": 1.373,
+    "layer_best": 0.486,
+    "reading": 0.404
+   },
+   {
+    "model": "end_d2_3_0_on",
+    "centres": 0.728,
+    "layer_best": 0.559,
+    "reading": 0.415
+   },
+   {
+    "model": "end_d2_3_0_photos",
+    "centres": 1.685,
+    "layer_best": 0.438,
+    "reading": 0.326
+   },
+   {
+    "model": "end_d2_3_0_own",
+    "centres": 1.578,
+    "layer_best": 0.443,
+    "reading": 0.335
+   },
+   {
+    "model": "end_d2_3_0_reset",
+    "centres": 1.324,
+    "layer_best": 0.501,
+    "reading": 0.374
+   },
+   {
+    "model": "end_in_3_0_on",
+    "centres": 1.864,
+    "layer_best": 0.349,
+    "reading": 0.242
+   },
+   {
+    "model": "end_in_3_0_own",
+    "centres": 1.765,
+    "layer_best": 0.389,
+    "reading": 0.298
+   },
+   {
+    "model": "end_in_3_0_photos",
+    "centres": 1.783,
+    "layer_best": 0.377,
+    "reading": 0.295
+   },
+   {
+    "model": "end_in_3_0_reset",
+    "centres": 1.753,
+    "layer_best": 0.401,
+    "reading": 0.296
+   },
+   {
+    "model": "end_wave1_0_0_on",
+    "centres": 1.642,
+    "layer_best": 0.55,
+    "reading": 0.428
+   },
+   {
+    "model": "end_wave1_0_0_reset",
+    "centres": 1.643,
+    "layer_best": 0.547,
+    "reading": 0.426
+   },
+   {
+    "model": "end_wave1_1_0_on",
+    "centres": 1.546,
+    "layer_best": 0.58,
+    "reading": 0.404
+   },
+   {
+    "model": "end_wave1_1_0_reset",
+    "centres": 1.641,
+    "layer_best": 0.515,
+    "reading": 0.397
+   },
+   {
+    "model": "end_wave1_3_0_on",
+    "centres": 1.421,
+    "layer_best": 0.719,
+    "reading": 0.378
+   },
+   {
+    "model": "end_wave1_3_0_photos",
+    "centres": 1.771,
+    "layer_best": 0.443,
+    "reading": 0.325
+   },
+   {
+    "model": "end_wave1_3_0_own",
+    "centres": 1.714,
+    "layer_best": 0.462,
+    "reading": 0.329
+   },
+   {
+    "model": "end_wave2_3_0_on",
+    "centres": 1.435,
+    "layer_best": 0.653,
+    "reading": 0.375
+   },
+   {
+    "model": "end_wave2_3_0_own",
+    "centres": 1.707,
+    "layer_best": 0.45,
+    "reading": 0.338
+   },
+   {
+    "model": "end_wave1_3_0_reset",
+    "centres": 1.585,
+    "layer_best": 0.524,
+    "reading": 0.349
+   },
+   {
+    "model": "end_wave2_3_0_reset",
+    "centres": 1.595,
+    "layer_best": 0.485,
+    "reading": 0.357
+   },
+   {
+    "model": "end_wave2_3_0_photos",
+    "centres": 1.783,
+    "layer_best": 0.446,
+    "reading": 0.331
+   },
+   {
+    "model": "learn_200_3_0",
+    "centres": 1.725,
+    "layer_best": 0.518,
+    "reading": 0.399
+   },
+   {
+    "model": "learn_200_3_3",
+    "centres": 1.67,
+    "layer_best": 0.501,
+    "reading": 0.323
+   },
+   {
+    "model": "end_d0_3_0_photos",
+    "centres": 1.677,
+    "layer_best": 0.454,
+    "reading": 0.32
+   },
+   {
+    "model": "end_d0_3_0_own",
+    "centres": 1.596,
+    "layer_best": 0.452,
+    "reading": 0.309
+   },
+   {
+    "model": "end_d0_3_0_on",
+    "centres": 1.112,
+    "layer_best": 0.467,
+    "reading": 0.333
+   },
+   {
+    "model": "end_wave1_1_0_own",
+    "centres": 1.666,
+    "layer_best": 0.505,
+    "reading": 0.404
+   },
+   {
+    "model": "end_wave1_0_0_own",
+    "centres": 1.625,
+    "layer_best": 0.544,
+    "reading": 0.425
+   },
+   {
+    "model": "end_wave1_0_0_photos",
+    "centres": 1.705,
+    "layer_best": 0.521,
+    "reading": 0.411
+   },
+   {
+    "model": "end_wave1_1_0_photos",
+    "centres": 1.772,
+    "layer_best": 0.464,
+    "reading": 0.376
+   }
+  ],
+  "reading_beats_best_shift": 38
+ },
+ "glaze": {
+  "models": 12,
+  "median_depth": {
+   "median": 0.8140000000000001,
+   "low": 0.721,
+   "high": 0.962
+  },
+  "correlation": 0.2628255634563732,
+  "mean": {
+   "centres": 1.5991235395526493,
+   "layer": 1.8197284977415291,
+   "centres_pixel": 0.7311555294836942,
+   "layer_pixel": 0.5415049511985679,
+   "centres_best": 0.6866994647957518,
+   "layer_best": 0.46305960884270625,
+   "reading": 0.38260127531445776
+  },
+  "typical": {
+   "centres": 1.541529893875122,
+   "layer": 1.8219562768936157,
+   "centres_pixel": 0.6070055961608887,
+   "layer_pixel": 0.4642548804468074,
+   "centres_best": 0.5843685269355774,
+   "layer_best": 0.3908371925354004,
+   "reading": 0.2350749373435974
+  },
+  "different": {
+   "models": 12,
+   "before": 1.5991235395526493,
+   "after": 0.38260127531445776,
+   "best": 0.46305960884270625
+  },
+  "each": [
+   {
+    "model": "end_d0_3_1_on",
+    "centres": 1.084,
+    "layer_best": 0.463,
+    "reading": 0.381
+   },
+   {
+    "model": "end_d0_3_1_reset",
+    "centres": 1.48,
+    "layer_best": 0.484,
+    "reading": 0.385
+   },
+   {
+    "model": "end_d2_3_1_on",
+    "centres": 0.715,
+    "layer_best": 0.575,
+    "reading": 0.455
+   },
+   {
+    "model": "end_d0_3_1_photos",
+    "centres": 1.718,
+    "layer_best": 0.445,
+    "reading": 0.351
+   },
+   {
+    "model": "end_d0_3_1_own",
+    "centres": 1.633,
+    "layer_best": 0.454,
+    "reading": 0.358
+   },
+   {
+    "model": "end_d2_3_1_own",
+    "centres": 1.605,
+    "layer_best": 0.448,
+    "reading": 0.364
+   },
+   {
+    "model": "end_d2_3_1_photos",
+    "centres": 1.729,
+    "layer_best": 0.443,
+    "reading": 0.372
+   },
+   {
+    "model": "end_d2_3_1_reset",
+    "centres": 1.309,
+    "layer_best": 0.532,
+    "reading": 0.433
+   },
+   {
+    "model": "end_wave1_3_1_on",
+    "centres": 1.424,
+    "layer_best": 0.734,
+    "reading": 0.403
+   },
+   {
+    "model": "end_wave1_3_1_own",
+    "centres": 1.783,
+    "layer_best": 0.463,
+    "reading": 0.385
+   },
+   {
+    "model": "end_wave1_3_1_photos",
+    "centres": 1.846,
+    "layer_best": 0.442,
+    "reading": 0.365
+   },
+   {
+    "model": "end_wave1_3_1_reset",
+    "centres": 1.594,
+    "layer_best": 0.538,
+    "reading": 0.401
+   }
+  ],
+  "reading_beats_best_shift": 12
+ },
+ "found": {
+  "own": {
+   "0": {
+    "on_the_surface": 0.5580122470855713,
+    "1 mm": 0.4573005437850952,
+    "2 mm": 0.3982381820678711,
+    "4 mm": 0.4311399459838867
+   },
+   "1": {
+    "on_the_surface": 0.23531682789325714,
+    "1 mm": 0.6253255158662796,
+    "2 mm": 0.5528270974755287,
+    "4 mm": 0.4439348168671131
+   },
+   "3": {
+    "on_the_surface": -0.012531795538961887,
+    "1 mm": 1.0455064056441188,
+    "2 mm": 0.8727704170159996,
+    "4 mm": 0.8166211748030037
+   }
+  },
+  "photos": {
+   "0": {
+    "on_the_surface": -0.01863345503807068,
+    "1 mm": 0.9899377161636949,
+    "2 mm": 0.9838655828498304,
+    "4 mm": 0.9832172626629472
+   },
+   "1": {
+    "on_the_surface": -0.021352006122469902,
+    "1 mm": 0.9892800012603402,
+    "2 mm": 0.9896995484014042,
+    "4 mm": 0.9909801557660103
+   },
+   "3": {
+    "on_the_surface": -0.01605045236647129,
+    "1 mm": 1.0191136728972197,
+    "2 mm": 1.0035084607079625,
+    "4 mm": 0.9840487907640636
+   }
+  }
+ },
+ "reset": {
+  "d0": {
+   "3": {
+    "test": [
+     26.63,
+     28.28
+    ],
+    "error": [
+     0.71,
+     0.718
+    ],
+    "offset": [
+     1.1116524934768677,
+     1.4923163652420044
+    ]
+   }
+  },
+  "d2": {
+   "0": {
+    "test": [
+     23.17,
+     23.19
+    ],
+    "error": [
+     0.975,
+     0.975
+    ],
+    "offset": [
+     1.1865224838256836,
+     1.1863272190093994
+    ]
+   },
+   "1": {
+    "test": [
+     24.32,
+     24.04
+    ],
+    "error": [
+     0.838,
+     0.794
+    ],
+    "offset": [
+     1.16767418384552,
+     1.3727753162384033
+    ]
+   },
+   "3": {
+    "test": [
+     23.04,
+     24.67
+    ],
+    "error": [
+     0.96,
+     0.777
+    ],
+    "offset": [
+     0.7283910512924194,
+     1.324087142944336
+    ]
+   }
+  },
+  "in": {
+   "3": {
+    "test": [
+     28.75,
+     29.56
+    ],
+    "error": [
+     0.891,
+     0.821
+    ],
+    "offset": [
+     1.8635715246200562,
+     1.7527343034744263
+    ]
+   }
+  },
+  "wave1": {
+   "0": {
+    "test": [
+     26.65,
+     26.61
+    ],
+    "error": [
+     0.786,
+     0.787
+    ],
+    "offset": [
+     1.6417391300201416,
+     1.643368124961853
+    ]
+   },
+   "1": {
+    "test": [
+     26.75,
+     27.07
+    ],
+    "error": [
+     0.809,
+     0.772
+    ],
+    "offset": [
+     1.546402096748352,
+     1.6414536237716675
+    ]
+   },
+   "3": {
+    "test": [
+     25.8,
+     27.13
+    ],
+    "error": [
+     0.881,
+     0.767
+    ],
+    "offset": [
+     1.4207614660263062,
+     1.5847476720809937
+    ]
+   }
+  },
+  "wave2": {
+   "3": {
+    "test": [
+     25.23,
+     26.3
+    ],
+    "error": [
+     0.924,
+     0.826
+    ],
+    "offset": [
+     1.43514883518219,
+     1.594618320465088
+    ]
+   }
+  }
+ }
+}

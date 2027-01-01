@@ -8,12 +8,11 @@ These projects emphasize hands-on system design and implementation. Each folder 
 
 ### [The Rendering–Surface Gap in Gaussian Splatting](rendering-surface-gap)
 
-An audited DTU Scan 24 study of why high-quality Gaussian-splatting renders do not necessarily imply accurate extracted surfaces. It compares published PGSR, MILo, and TSGS baselines with controlled RayOT, GaugeSplat, TraceSplat, VP0, and first-surface diagnostics, using separate image and geometry acceptance gates.
+How far can a surface move before the images notice? A parallax law gives the answer in millimetres, and tests with splats whose true surface is known exactly confirm it. One command-line program applies the results to your own cameras and models: it checks whether the renderings lie in the right place, computes the freedom of the surface before the training, tests two trial steps, and reads the surface back from the renderings of a finished model, as points or as a mesh. A demo runs without any download.
 
-**Topics:** Gaussian Splatting · Novel-view synthesis · Surface reconstruction · DTU · Chamfer distance · Controlled negative results
+**Topics:** Gaussian Splatting · Multi-view geometry · Surface reconstruction · Spherical harmonics · Plane-sweep stereo · Identifiability · Controlled negative results
 
-**Status:** Reproducible result-level artifact with exact metric snapshot, raw evaluator reports, validation code, report source, and representative renders. A local TSGS reproduction is the strongest renderer in the single-scene study but fails its official geometry-reproduction target; MILo is the strongest measured third-party geometry control, and none of the trained project interventions passes both acceptance gates. No benchmark-wide or state-of-the-art claim is made.
-
+**Status:** Working program with unit tests. For the cameras of DTU Scan 24, a surface can be 0.43 mm (constant colours) to 2.69 mm (degree 3) wrong before the added error is as large as the error of a trained model. In 38 finished splat models of a painted jar, the centres lie 1.62 mm from the true surface (median), and the surface that is read from the models' own renderings 0.38 mm; two models of a second object give the same picture. In the recorded study of DTU Scan 24, no probe that changed a model met both its image limits and its geometry limit, and an optical centre that two of the baselines expect in another place is a probable cause of their large surface errors. No benchmark-wide or state-of-the-art claim is made.
 
 ### [CalibGraph — Robust Multi-Camera Calibration for Articulated Robots](calibgraph)
 

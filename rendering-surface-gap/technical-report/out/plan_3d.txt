@@ -1,0 +1,116 @@
+Paper 4, test G9 (three dimensions). Written before the runs of hold, repair and gloss.
+
+Question 1. Does the law hold for 3D splats, real camera positions and a curved object? How much of the freedom of view-dependent colours do trained splats use?
+Question 2. If colours that depend on the view hide a wrong surface, can the surface be read back from the finished model alone, without the photographs?
+
+Object: a painted jar, 223 mm high, whose surface is given by a function (experiments/world3d.py). Cameras: the 49 calibrated cameras of DTU Scan 24, 42 for training, images of 200 x 150 pixels, noise 0.01. The light does not depend on the view, so a right model needs no view-dependent colour.
+Model: about 7,000 flat splats, 3 mm apart, learning rates of 3D Gaussian Splatting, absolute error, no densification (experiments/train3d.py).
+
+hold:    the splats stay on a given surface, colour, opacity and size learn for 15,000 steps. Surfaces: displaced by 0, 1, 2, 4 mm outwards; 2 mm inwards; two smooth waves with 2 mm in the mean square. Degree of the colours 0, 1, 3.
+reading: the colours are replaced by one colour for each splat. The splats may move only along the normals of their own surface, by a smooth field with one number about every 10 mm. The field and the colours are fitted for 252 steps (6 times all training views, images softened by 4 pixels)
+         to the images of the finished model itself (own) or to the photographs (photos).
+repair:  from the same held model everything learns for 3,000 steps in all four ways: (on) no change, (reset) one colour for each splat, no displacement, (own), (photos); the 252 steps of the reading count.
+Measures: PSNR against the images without noise (training views, seven test views); distance of the surface that the cameras read (median depth) to the true surface; distance of the splats to the true surface along its normal, weighted by opacity, for splats that 40% of the cameras see.
+
+Known before (trials on the same jar with the seed 0): the ceiling of exact paint for the displaced surfaces (out/g9/ceiling.json: for 2 mm 22.1, 29.1, 34.2, 38.4 dB for degree 0 to 3); held models after 3,000 steps for 2 mm (degree 3: 20.5 dB) and 4 mm (degree 0, 1, 3: 16.1, 16.4, 18.1 dB);
+readings from these models of degree 3: about -1.7 of -2.0 mm and -2.1 to -2.4 of -4.0 mm (own), with some changes of the blur, of which we kept the best. Models that learned everything from a wavy start repaired most of the wave by themselves. In the plane (G8) the reading had already worked for all stored models of degree 3.
+Not known: everything after more than 3,000 steps of holding, all waves, the surface that is 2 mm too far inside, the right surface (does the reading leave it alone?), every model that learned on after a reading, and the glazed jar.
+
+Expectation:
+(1) The ceiling falls with the displacement as the law says, and a higher degree hides more. Trained splats stay below the ceiling of their degree for degree 1 and 3, but models of degree 3 come above the ceiling of degree 0.
+(2) For degree 3 the reading from the own images has the right sign everywhere and finds at least half of the displacement (error of the splats at least halved). For degree 0 the own images contain nothing that could be read; the photographs do.
+(3) On the right surface the reading moves the splats by less than 0.3 mm in the mean.
+(4) After equal numbers of steps, the models that were moved by the reading have a smaller error of the surface than those that only learned on. The reset alone does less than the reading.
+(5) With a glaze whose highlights depend on the view, the reading gets worse but keeps its sign.
+
+First addition. Written after the repair runs of d2, wave1 and in, before the run d0, before all runs of degree 0 and 1, before the gloss and before every run of g10_sink.py test.
+What we have seen: the readings of d2 (-2.60 own, -3.43 photos) and of in (+0.01 own, -0.10 photos) do not lie around the true surface but around a place about 1.3 mm (own) or 1.8 mm (photos) below it, and all four ways of learning on end with splats 1.3 to 1.9 mm below it
+(in the mean over the splats; without any reading, too). Expectation (3) will therefore fail. Own and photos agree (wave1: correlation 0.96, slope 0.79).
+Possible reason: splats are blended from near to far. Where splats of one layer overlap, the centres nearer to the camera win, so that a ray shows paint from centres that lie towards the camera. This looks like a layer that lies further outside; the best layer lies deeper.
+Calculated before any test (out/g10_theory.json; equal round splats, sd 0.6 times their distance, true jar, real cameras, no free number; mean, in brackets the median over the places):
+  distance 1.5, 2, 3, 4.5, 6 mm at opacity 0.9: -1.83 (-1.54), -1.72 (-1.44), -1.67 (-1.32), -1.83 (-1.28), -2.10 (-1.35) mm
+  opacity 0.3, 0.6, 0.9, 0.99 at 3 mm: -0.59 (-0.52), -1.17 (-0.98), -1.67 (-1.32), -1.81 (-1.40) mm
+  the size hardly matters because the renderer widens every ellipse by 0.3 squared pixels (one pixel is 1.7 mm here) and keeps its opacity. Without this blur: -0.41, -0.55, -0.82, -1.23, -1.64 mm for the five distances.
+Test (g10_sink.py test): splats with the true paint exactly on the true surface; smooth displacement and colours are fitted to the photographs as in the reading.
+Expectation: (6) the run d0 reads about -1.8 mm from the photographs and between -1 and -1.8 mm from its own images; (7) the fitted displacements of the eight settings lie within 30% of the calculated means, rise with the opacity and change by less than a third over the sizes;
+(8) without the blur they grow with the size, and the smallest splats sink by less than half of what they do with the blur.
+For the readings of G9 the zero is then not the true surface but the place where the same splats reproduce the photographs; we compare own with photos and report both against the true surface, too.
+
+Results of g10_sink.py test (out/g10_test.json): with the blur of the renderer -2.01, -1.96, -1.98, -2.17, -2.48 mm for the five distances at opacity 0.9 and -2.02 at 0.99, that is 10 to 19% more than calculated, with the same shape. Without the blur -0.97, -1.04, -1.20, -1.50, -1.90: they grow with the size, and the rest
+above the calculation is nearly constant (-0.3 to -0.6 mm). For layers that are not opaque the calculation fails: -3.59 and -2.22 mm at opacity 0.3 and 0.6, where 48% and 20% of the light pass. The two models of G4 that learned everything from the start in the plane lie 1.2 and 1.3 mm below the curve in the mean.
+
+Second addition. Written before any run of g10_sink.py lift.
+If the shift is the reason, the sink of a finished model can be calculated from the model and its cameras alone: render the centres of the splats as colours; the difference between the centre that a camera sees at the pixel of a splat and the centre of this splat, along the surface, is its shift for this camera;
+the displacement that balances the shifts of all cameras best (weights cos^3, as in the calculation) is the sink; its mean over 10 mm is taken away along the normals of the model (own normals, as in the reading). No photograph, no true surface, no free number.
+Test: all finished models of the repair runs of G9 (everything learned for 3,000 steps). They were trained before this idea or without it.
+Expectation: (9) the mean signed offset of the splats goes from -1.1 to -1.9 mm to between -0.5 and +0.5 mm, and the mean absolute offset becomes smaller in every run. Models whose colours hide a part of the shift (degree 3) may be lifted too far.
+
+Result of the second addition (out/g10_lift.json, 21 finished models): (9) holds for 19 of 21. The sink calculated from the models is -1.5 to -1.9 mm for the models that were set back (reset, own, photos), their true mean offset -1.3 to -1.8 mm; after lifting it is -0.06 to +0.32 mm, and the mean absolute offset falls from 1.3-1.8 to 0.7-0.9 mm.
+The two models of d2 that only learned on are lifted to +0.55 (degree 1) and +0.73 mm (degree 3): their colours still hide a part of the first 2 mm. For the second one the absolute offset grows (0.73 to 1.14 mm).
+
+Third addition. Written before every run of g10_sink.py cause and learn. We change the cause.
+(10) Blending without an order (average: the front splats are averaged with their weights, only the outline comes from the usual blending): the calculated shift is zero. We expect between -0.6 and +0.1 mm for all five distances, that is only the rest that the calculation did not explain.
+(11) Opacity that pays for the blur (mip: as in Mip-Splatting, the widened ellipse keeps its total weight): calculated -0.78, -0.87, -1.08, -1.43, -1.80 mm; we expect these numbers within 0.6 mm, so small splats sink less than half as much as before.
+(12) If only pixels count that are 9 or more pixels inside the outline, the rest becomes smaller (the outline of soft splats is larger than that of the jar and pulls the layer inwards, too).
+(13) Images of twice the size (one pixel is 0.84 mm): the sink follows the pixel. Calculated by scaling -0.84 mm for the distance 1.5 mm and -1.05 mm for 3 mm; expected within 30%.
+(14) learn: splats with the true paint start on the true surface and learn everything with the usual rates. They leave it and sink by about one pixel in 3,000 steps at both sizes; the calculation from the finished model brings the mean back to within 0.5 pixel.
+
+Results of the third addition so far (out/g10_cause.json will hold all): (10) fails as it was written: without an order the layer still sinks by 1.2 to 1.4 mm when all pixels count. (11) fails, too: -1.82, -1.82, -1.89, -2.08, -2.34 mm. With the inner pixels only the picture is clear: with the order -1.52 mm
+at the distance 3 mm (calculated -1.67), without the order +0.03 mm. So there are two causes: the order of the blending moves the paint, and the outline of a layer of soft splats lies outside the layer and pulls it inwards, too. The calculation describes the first one.
+(14) at 200 pixels: after 3,000 steps -1.62 mm (degree 0) and -1.57 mm (degree 3), calculated from the models -1.62 and -1.52 mm.
+Fourth addition, written before these runs (g10_sink.py inner): splats start on the true surface and learn everything for 3,000 steps, degree 0, and only the inner pixels (9 pixels from the outline) count.
+(15) With the usual order they sink, and the calculation from the finished model is right within 0.3 mm. With the average in no order their mean offset stays within 0.3 mm of zero.
+
+Results of the fourth addition (out/g10_inner_*.json): (15) holds for the average (-0.04 mm after 3,000 steps) and fails for the usual order: -0.58 mm, calculated from the model -1.67 mm. Free splats have other ways out, for example one splat that lies above its neighbour for all cameras. So the good agreement of the lift with the truth in
+out/g10_lift.json is partly luck: the order and the outline together bring these models to about the depth that the calculation gives for the order alone. We keep the calculation as an explanation of the test with equal splats and do not use it as a correction.
+Fifth addition, written before these runs (g11_read.py). If the average in no order has its zero at the true surface, it is the right tool for the reading. The reading of G9 is repeated with one change: the displaced splats with one colour each are not blended in the usual order but averaged, and only the inner pixels count
+(9 pixels from the edge of the region that the model itself covers; for the photographs, from the outline of the jar). The images to be explained stay the same: the usual renderings of the finished model (own) or the photographs (photos). Nothing else is changed (252 steps, blur of 4 pixels, one number every 10 mm).
+Expectation: (16) Models at rest (all end models of G9, all learn models of G10) lie 1.0 to 1.9 mm too deep; their own images bring the mean signed offset to within 0.4 mm of zero and lower the mean absolute offset by at least 40%.
+(17) Held models of degree 3: on the right surface the reading moves less than 0.3 mm in the mean; for d1, d2, d4, in and the waves it has the right sign and finds at least half of the displacement from the own images, and at least 80% from the photographs (d4, far outside the linear range, perhaps less).
+(18) Held models of degree 0: their own images contain nothing (less than 0.3 mm); the photographs do.
+
+Result of the fifth addition: stopped after the first three models, because it fails: the averaged layer with one colour per splat read 0.0 of 1.6, 0.0 of 1.7 and -0.7 of 1.1 mm from the model's own images, with an absolute offset that grows by 0.4 to 0.8 mm. The fit of colours and places is too weak a measure for so small a distance. (16) does not hold for this way of reading.
+Sixth addition (g11_read.py was written again). A simpler reading without any rendering of a moved layer: classical multi-view stereo with a known start. Every centre is put into the plane through its 24 neighbours. Then it is moved along the normal in steps of 0.25 mm from -6 to +6 mm, and every training camera that sees it gives the colour of its
+image at the projected point (weights: cosine of the angle; only points inside the outline that the model itself covers, and not behind another part of the model). The place with the smallest variance of the colours is taken, after the variance was averaged over the neighbours with a Gaussian of 7 mm. The images are the usual renderings of the finished model (own) or the photographs (photos).
+Tried on five models before this text was written (end_d0_3_0_own: -1.59 -> -0.14 mm, absolute 1.60 -> 0.31; hold_d0_3_0 0.00 -> -0.01, 0.23; hold_d2_3_0 +2.00 -> +0.24, 0.41; hold_d2_0_0 own images +2.00 -> +1.76, photographs +0.01, 0.18; learn_200_3_0 -1.72 -> -0.20, 0.40). Expectation for all other models: (19) models at rest: the own images bring the mean offset to within 0.3 mm of zero and the
+absolute offset below 0.5 mm. (20) Held models of degree 3: the own images give at least 75% of the displacement; degree 1: at least 25%; degree 0: less than 10%; the photographs give at least 90% in every case. Renderings of a finished model were used for stereo before (Wolf et al., GS2Mesh, 2024, with a learned network); new here is the size of the sinking that they avoid, its cause, and the limit that the law sets.
+
+Results of the sixth addition (out/g11_read.json; the first version of the reading is kept in out/g11_average.json): (19) holds for all 38 finished models: mean offset after the reading from their own images -0.07 to -0.24 mm, mean absolute offset 0.24 to 0.49 mm (median 0.38; before 0.73 to 1.86, median 1.62; with the photographs median 0.34).
+(20) holds for degree 3 (1, 2, 4 mm outside and 2 mm inside: 106, 88, 82 and 97% of the displacement) and for degree 1 (39, 44 and 38%); for degree 0 it holds at 1 mm (-10%) and fails at 2 mm (12%) and at 4 mm (29%): constant colours hide a part as well, with sizes and opacities. The photographs give 99 to 101% for the constant displacements and 88 to 89% (slope) for the waves.
+Not expected, but what the calculation of the sinking demands: a layer of degree 0 that is held exactly on the surface renders the images of a surface 0.56 mm further outside. Free splats with inner pixels only sank by 0.58 mm.
+
+Seventh addition. Written before any glossy model was read with the stereo of the sixth addition (g11_read.py <workers> gloss -> out/g11_gloss.json).
+The glossy jar of G9 is now trained: degree 3, held on the right surface, 2 mm outside and on the first wave, then released for 3,000 steps in the four ways. Seen so far are only the offsets that the training prints: these models end below the surface, too (for example -1.07 mm for d0 that learned on, -1.78 mm for the wave after the earlier reading).
+The highlights move over the surface with the camera. They add view-dependent colours that have nothing to do with a wrong surface, and stereo assumes that there are none. Expectation: (21) for the released glossy models the own renderings still bring the mean offset to within 0.4 mm of zero and the mean absolute offset below 0.7 mm;
+(22) for the glossy model that is held on the right surface the reading moves the splats by less than 0.3 mm in the mean; (23) for the glossy model that is held 2 mm outside it finds at least 60% of the displacement.
+
+Results of the seventh addition (out/g11_gloss.json): (21), (22) and (23) hold. The twelve released glossy models lie 0.32 to 1.84 mm too deep in the mean; after the reading from their own renderings it is 0.09 to 0.18 mm, and the mean absolute offset goes from 0.72-1.85 to 0.35-0.46 mm.
+The glossy model that is held on the right surface is moved by 0.05 mm in the mean, and 88% of the 2 mm are found.
+
+After an independent reading of the report (not planned before, no new runs; g12_controls.py -> out/g12_controls.json, and g9_jar.py ceiling 600 -> out/g9/ceiling_600.json):
+(a) Most of the offset is the same for all splats of a model. The best common shift of each model would leave 0.49 mm in the median, one pixel outwards 0.52 mm, the reading leaves 0.38 mm. The reading is better than the best common shift in all 38 models (and in all 12 glossy ones).
+(b) The share of a displacement that the reading finds is now measured against splats of the same degree that are held on the surface. With this zero line, splats with constant colours show 40 to 46% of the displacement at 1, 2 and 4 mm, and not -10 to 29% as the first version of the text said.
+(c) With images of 600 x 450 pixels the best paint hides less: 16.8, 20.2, 23.4, 27.1 dB at 4 mm for degree 0 to 3, instead of 18.6, 23.5, 28.2, 33.2 dB with 200 x 150 pixels.
+
+Eighth addition (g13_centre.py). The large Chamfer values of the archive.
+The photographs of the archive still have the optical centre of the DTU calibration, pixel (823.2, 619.1) of 1600 x 1200 (epipolar test between the stored photographs of view 0 and view 24). The public programs of PGSR and MILo build their projection from the field of view alone and so put it into the middle of the image; TSGS reads it from the file.
+In the archive the rendering of MILo for view 0 lies 4.3 pixels above the photograph (800 x 600), the rendering of TSGS at the same place. Question: can this mistake alone make errors of the size that the archive holds?
+Calculated first, without training (g13_centre.py theory): if all cameras see the jar with the right centre and a program assumes the middle, the places that fit the images best lie 2.8 mm from the true surface in the mean, and 3.0 pixels (800 x 600) stay as an error in the training images.
+Then the training with the right centre and with the middle (degree 3 and 0, 6,000 steps, start on the true surface). No expectation in numbers was written before the first run with degree 3. Written before the results of degree 0 after 6,000 steps were read: the same picture, with a surface error within 0.3 mm of that of degree 3 and worse images in the training views.
+
+Ninth addition (g14_bird.py), written before any result of the bird was read. A second object.
+A painted bird without an axis of rotation: hollow places, creases, thin parts, flat parts. Cameras, light, noise, distance of the splats, learning rates and steps are those of the jar.
+Expectation: (24) Splats that start on the true surface with the true paint and learn everything sink here, too: after 3,000 steps their mean offset lies between -1.0 and -2.2 mm with images of 200 x 150 pixels (one pixel is 1.7 mm), for degree 0 and for degree 3. (25) With images of twice the size they sink by 0.5 to 0.8 times as much.
+(26) Stereo on the model's own renderings brings the mean absolute offset below 0.6 mm and to less than half of its value. (27) Splats that are held 2 mm outside fit the training images better with a higher degree of the colours.
+
+Correction of the eighth addition. Written after the values of 1,000 steps were seen and before those of 3,000 and 6,000 steps.
+The first four runs held out the wrong images. They took the places 0, 8, ..., 48 of the camera file, but this file lists the held-out images of the study first, so these places are the images 0, 2, 11, 20, 29, 38 and 47. All four runs are repeated with the images 0, 8, ..., 48, and with the other 42 for the training, as in the study. The first results are not used any more.
+Calculated first (g13_centre.py theory): the shift is 11.7 pixels (800 x 600) in view 0 and 0.6 to 3.1 pixels in the other six. Most of the error of the surface is one common move: the places that fit best lie 2.8 mm from the true surface, and 0.8 mm after one move of 5.3 mm.
+Expectation: (28) The Chamfer distances change by less than 0.3 mm against the first runs. (29) The held-out images with the middle lie above the 20.9 dB of the first run, because view 0 is the only one with a large shift. (30) The shift of the trained model is largest in view 0. (31) After one common move of the whole model the Chamfer distance with the middle is less than half of the value before.
+
+Results of the first runs of the eighth addition (wrong held-out images, not used in the report): with the right centre a Chamfer distance of 0.80 mm (degree 3) and 0.78 mm (degree 0) and 30.1 and 30.0 dB in the test views; with the middle 2.49 and 2.51 mm, 20.9 and 19.7 dB. The expectation for degree 0 holds.
+Results of the repeated runs (out/g13_*.json), 6,000 steps: right centre 0.81 mm and 32.8 dB (degree 3), 0.79 mm and 32.3 dB (degree 0); middle 2.47 mm and 22.3 dB (degree 3), 2.49 mm and 21.0 dB (degree 0).
+(28) holds. (29) holds. (30) holds. (31) holds: after one move of 5.6 mm the Chamfer distance falls from 2.47 to 1.06 mm (degree 3).
+TSGS reads the right centre, and its error of 2.75 mm stays without an explanation.
+
+Results of the ninth addition (out/g14_*.json): (24) holds: -1.56 mm (degree 0) and -1.46 mm (degree 3) after 3,000 steps. (25) holds: -0.92 mm with images of twice the size, 0.59 times as much. (26) holds: the mean absolute offset goes from 1.60 to 0.41 mm (degree 0) and from 1.51 to 0.33 mm (degree 3). (27) holds: 18.9, 19.1 and 20.3 dB for degree 0, 1 and 3.

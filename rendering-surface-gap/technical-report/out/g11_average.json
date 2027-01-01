@@ -1,0 +1,62 @@
+{
+ "note": "First version of the reading (fifth addition to plan_3d.txt): the displaced layer averaged in no order, one colour per splat. It fails and was stopped after these models.",
+ "models": [
+  {
+   "model": "end_d0_3_0_own",
+   "way": "own",
+   "before": {
+    "mean": -1.5930206775665283,
+    "absolute": 1.5958114862442017,
+    "rms": 1.7964352369308472
+   },
+   "after": {
+    "mean": -1.5480505228042603,
+    "absolute": 1.9653576612472534,
+    "rms": 2.5181374549865723
+   },
+   "read": -0.004423154052346945,
+   "true": 1.5930206775665283,
+   "share": -0.030850084498524666,
+   "correlation": -0.06573155522346497,
+   "error": 0.74
+  },
+  {
+   "model": "end_d0_3_0_photos",
+   "way": "own",
+   "before": {
+    "mean": -1.675240397453308,
+    "absolute": 1.6771200895309448,
+    "rms": 1.8949716091156006
+   },
+   "after": {
+    "mean": -1.7781341075897217,
+    "absolute": 2.0603785514831543,
+    "rms": 2.5992605686187744
+   },
+   "read": -0.1370425969362259,
+   "true": 1.675240397453308,
+   "share": -0.08518794924020767,
+   "correlation": -0.05401062220335007,
+   "error": 0.759
+  },
+  {
+   "model": "end_d0_3_0_on",
+   "way": "own",
+   "before": {
+    "mean": -1.098842740058899,
+    "absolute": 1.1116524934768677,
+    "rms": 1.3105590343475342
+   },
+   "after": {
+    "mean": -1.7792271375656128,
+    "absolute": 1.8866479396820068,
+    "rms": 2.3400301933288574
+   },
+   "read": -0.7148997783660889,
+   "true": 1.098842740058899,
+   "share": -0.4683222770690918,
+   "correlation": -0.01826496608555317,
+   "error": 0.704
+  }
+ ]
+}
