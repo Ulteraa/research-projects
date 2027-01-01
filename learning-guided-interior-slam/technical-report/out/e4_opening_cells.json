@@ -1,0 +1,102 @@
+{
+ "classes": {
+  "unobserved": {
+   "cells": 3680,
+   "open_in_reference": 0.2823369565217391
+  },
+  "wall": {
+   "cells": 821,
+   "open_in_reference": 0.146163215590743
+  },
+  "free": {
+   "cells": 127,
+   "open_in_reference": 0.9763779527559056
+  },
+  "hidden": {
+   "cells": 1282,
+   "open_in_reference": 0.3338533541341654
+  },
+  "uncertain": {
+   "cells": 586,
+   "open_in_reference": 0.27303754266211605
+  }
+ },
+ "box": {
+  "cells": 240,
+  "unobserved": 4,
+  "wall": 11,
+  "free": 118,
+  "hidden": 23,
+  "uncertain": 84,
+  "free_share": 0.49166666666666664,
+  "open_in_reference": 0.8708333333333333
+ },
+ "free_cells_in_box": 118,
+ "solid_part": {
+  "x_m": [
+   0.2,
+   1.15
+  ],
+  "z_m": [
+   0.6227242503665468,
+   1.3727242503665469
+  ],
+  "cells": 285,
+  "median_cm": 15.342485904693604,
+  "p10_cm": 11.187723875045776,
+  "p90_cm": 21.900019645690918,
+  "free_votes": 0,
+  "deeper_8cm": 0.9894736842105263
+ },
+ "limits": [
+  {
+   "limit_cm": 12,
+   "box_open": 0.925,
+   "solid_open": 0.8105263157894737,
+   "rest_open": 0.47921994884910485
+  },
+  {
+   "limit_cm": 15,
+   "box_open": 0.9041666666666667,
+   "solid_open": 0.519298245614035,
+   "rest_open": 0.3590153452685422
+  },
+  {
+   "limit_cm": 18,
+   "box_open": 0.8708333333333333,
+   "solid_open": 0.3017543859649123,
+   "rest_open": 0.2656649616368286
+  },
+  {
+   "limit_cm": 21,
+   "box_open": 0.8708333333333333,
+   "solid_open": 0.12280701754385964,
+   "rest_open": 0.21627237851662404
+  },
+  {
+   "limit_cm": 25,
+   "box_open": 0.8416666666666667,
+   "solid_open": 0.007017543859649123,
+   "rest_open": 0.17631074168797953
+  },
+  {
+   "limit_cm": 30,
+   "box_open": 0.8208333333333333,
+   "solid_open": 0.0,
+   "rest_open": 0.16735933503836317
+  },
+  {
+   "limit_cm": 35,
+   "box_open": 0.8041666666666667,
+   "solid_open": 0.0,
+   "rest_open": 0.1671994884910486
+  },
+  {
+   "limit_cm": 40,
+   "box_open": 0.775,
+   "solid_open": 0.0,
+   "rest_open": 0.16671994884910485
+  }
+ ],
+ "box_without_surface": 0.7375
+}

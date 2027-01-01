@@ -1,0 +1,33 @@
+{
+ "start_m": 0.45,
+ "further_inside_cm": {
+  "left wall": {
+   "rays": 1347,
+   "median": 2.746543288230896
+  },
+  "right wall": {
+   "rays": 1047,
+   "median": 7.608050107955933
+  },
+  "lower wall": {
+   "rays": 1537,
+   "median": -2.552849054336548
+  },
+  "upper wall": {
+   "rays": 1341,
+   "median": -1.379212737083435
+  },
+  "floor": {
+   "rays": 2811,
+   "median": -2.5253117084503174
+  }
+ },
+ "width_short_side": {
+  "rows": 392,
+  "mesh_minus_map_cm": -8.486174046993256
+ },
+ "width_long_side": {
+  "rows": 781,
+  "mesh_minus_map_cm": 0.9380757808685303
+ }
+}

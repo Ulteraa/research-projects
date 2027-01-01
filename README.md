@@ -37,7 +37,7 @@ Metric scale and a room model for the camera path of a learned SLAM system (MASt
 
 **Topics:** Dense SLAM · RGB-D odometry · Metric scale · TSDF fusion · Manhattan structure · Interior reconstruction · Uncertainty and abstention
 
-**Status:** Working prototype, tested on public TUM RGB-D recordings. On Desk, the scale from the depth images lowers the surface RMSE from 4.405 to 2.106 cm without reference poses. On eight new recordings the scale rule answers 30 of 40 cases, with a median error of 1.9% and a maximum of 5.1%. On 57 maps of one office, a system that always answers is wrong in 87% of its answers; the strict gate answers 12 times and is always right. The surface comparison reuses the same depth images and is not a comparison with a laser scan.
+**Status:** Working prototype, tested on public TUM RGB-D recordings. On Desk, the scale from the depth images lowers the surface RMSE from 4.405 to 2.106 cm without reference poses. On eight new recordings the scale rule answers 30 of 40 cases, with a median error of 1.9% and a maximum of 5.1%. On 57 maps of one office, a system that always answers is wrong in 87% of its answers; the strict gate answers 12 times and is always right. In two synthetic rooms that were not used before (ICL-NUIM), the gate answers on 50 of 132 maps and is always right. The surface comparison reuses the same depth images and is not a comparison with a laser scan.
 
 ### [Hybrid Exterior Reconstruction](exterior-hybrid-reconstruction)
 

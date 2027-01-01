@@ -1,0 +1,104 @@
+[
+ {
+  "seq": "icl_living_0",
+  "kind": "selection",
+  "rule": [
+   "every",
+   15,
+   0
+  ],
+  "keyframes": 101,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "envelope": null,
+  "scores": {},
+  "box": null,
+  "forced": [
+   [
+    -1.0837107367868144,
+    0.0219602230475214
+   ],
+   [
+    3.8149107674887976,
+    0.138181382259533
+   ],
+   [
+    3.790006233371938,
+    1.187885990318588
+   ],
+   [
+    -1.1086152709036738,
+    1.0716648311065764
+   ]
+  ],
+  "x": [
+   {
+    "coordinate_m": -1.0828849953181865,
+    "support_points": 19111,
+    "vertical_span_m": 1.98,
+    "tangent_span_m": 3.0406128101484455,
+    "occupied_cells": 352,
+    "residual_rmse_m": 0.01873433796653199,
+    "persistent": true
+   },
+   {
+    "coordinate_m": 3.817115004681818,
+    "support_points": 25893,
+    "vertical_span_m": 1.9739535855206412,
+    "tangent_span_m": 4.16089503254596,
+    "occupied_cells": 443,
+    "residual_rmse_m": 0.013206557288723463,
+    "persistent": true
+   }
+  ],
+  "y": [
+   {
+    "coordinate_m": 0.047658150803906896,
+    "support_points": 2319,
+    "vertical_span_m": 0.36,
+    "tangent_span_m": 2.140511176656081,
+    "occupied_cells": 77,
+    "residual_rmse_m": 0.010176717287438564,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 0.7476581508039044,
+    "support_points": 975,
+    "vertical_span_m": 0.2932297231147235,
+    "tangent_span_m": 2.862370079458507,
+    "occupied_cells": 38,
+    "residual_rmse_m": 0.024040702749463606,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 1.0976581508039032,
+    "support_points": 27315,
+    "vertical_span_m": 2.0,
+    "tangent_span_m": 4.520967451867986,
+    "occupied_cells": 484,
+    "residual_rmse_m": 0.013872144439541456,
+    "persistent": true
+   }
+  ],
+  "manhattan": {
+   "angle_rad": 0.023720828388425874,
+   "angle_deg": 1.3591033532109127,
+   "concentration": 0.7847308376036769
+  },
+  "floor": {
+   "z_m": -1.3770011588335649,
+   "support_points": 12793,
+   "support_area_m2": 5.23
+  },
+  "ceiling": {
+   "z_m": 1.11,
+   "support_points": 42051,
+   "support_area_m2": 13.980000000000002
+  }
+ }
+]

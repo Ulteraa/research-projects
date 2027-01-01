@@ -1,0 +1,95 @@
+[
+ {
+  "seq": "icl_living_0",
+  "kind": "selection",
+  "rule": [
+   "every",
+   30,
+   15
+  ],
+  "keyframes": 50,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "envelope": null,
+  "scores": {},
+  "box": null,
+  "forced": [
+   [
+    -1.085036334533182,
+    0.031847997735461014
+   ],
+   [
+    3.8135415608669514,
+    0.14989291586938142
+   ],
+   [
+    3.7882462212668253,
+    1.1995881791694052
+   ],
+   [
+    -1.1103316741333076,
+    1.081543261035485
+   ]
+  ],
+  "x": [
+   {
+    "coordinate_m": -1.0839541856662884,
+    "support_points": 19450,
+    "vertical_span_m": 1.9875883620977604,
+    "tangent_span_m": 2.9606985793817535,
+    "occupied_cells": 349,
+    "residual_rmse_m": 0.017928745866059453,
+    "persistent": true
+   },
+   {
+    "coordinate_m": 3.816045814333716,
+    "support_points": 22360,
+    "vertical_span_m": 1.98,
+    "tangent_span_m": 3.9404554182206613,
+    "occupied_cells": 427,
+    "residual_rmse_m": 0.014080684223004373,
+    "persistent": true
+   }
+  ],
+  "y": [
+   {
+    "coordinate_m": 0.05797814755142472,
+    "support_points": 2389,
+    "vertical_span_m": 0.36,
+    "tangent_span_m": 2.1405091500175573,
+    "occupied_cells": 79,
+    "residual_rmse_m": 0.0068711514261168725,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 1.107978147551421,
+    "support_points": 28495,
+    "vertical_span_m": 1.9903877957931315,
+    "tangent_span_m": 4.521029569343682,
+    "occupied_cells": 484,
+    "residual_rmse_m": 0.010247797961591767,
+    "persistent": true
+   }
+  ],
+  "manhattan": {
+   "angle_rad": 0.02409313047730719,
+   "angle_deg": 1.3804346916077166,
+   "concentration": 0.7435062259830308
+  },
+  "floor": {
+   "z_m": -1.3767200293254436,
+   "support_points": 12191,
+   "support_area_m2": 4.91
+  },
+  "ceiling": {
+   "z_m": 1.11,
+   "support_points": 41878,
+   "support_area_m2": 13.200000000000001
+  }
+ }
+]

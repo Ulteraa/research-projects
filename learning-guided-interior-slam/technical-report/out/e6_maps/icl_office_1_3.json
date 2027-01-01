@@ -1,0 +1,177 @@
+[
+ {
+  "seq": "icl_office_1",
+  "kind": "selection",
+  "rule": [
+   "motion",
+   0.35,
+   30
+  ],
+  "keyframes": 20,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "Floor evidence covers too little of the candidate envelope."
+  ],
+  "strong": [
+   "x_min",
+   "x_max",
+   "y_min",
+   "y_max"
+  ],
+  "weak": [],
+  "unsupported": [],
+  "envelope": {
+   "x_min_m": -2.8346685055520315,
+   "x_max_m": 2.1653314944479507,
+   "y_min_m": -5.872460383406041,
+   "y_max_m": 1.477539616593933,
+   "width_m": 4.999999999999982,
+   "length_m": 7.349999999999975,
+   "area_m2": 36.749999999999744,
+   "floor_support_fraction": 0.14693877551020512
+  },
+  "scores": {
+   "x_min": {
+    "support_points": 36767,
+    "tangent_span_m": 6.597142764406305,
+    "vertical_span_m": 1.6400000000000001,
+    "tangent_coverage": 1.0,
+    "vertical_coverage": 0.875,
+    "passes": true
+   },
+   "x_max": {
+    "support_points": 20725,
+    "tangent_span_m": 6.879959458622978,
+    "vertical_span_m": 1.82,
+    "tangent_coverage": 0.5918367346938775,
+    "vertical_coverage": 1.0,
+    "passes": true
+   },
+   "y_min": {
+    "support_points": 33798,
+    "tangent_span_m": 4.340066956157848,
+    "vertical_span_m": 2.0,
+    "tangent_coverage": 1.0,
+    "vertical_coverage": 1.0,
+    "passes": true
+   },
+   "y_max": {
+    "support_points": 25869,
+    "tangent_span_m": 4.479377903631456,
+    "vertical_span_m": 1.8800000000000001,
+    "tangent_coverage": 1.0,
+    "vertical_coverage": 1.0,
+    "passes": true
+   }
+  },
+  "box": [
+   [
+    -2.8583437075629172,
+    -5.860973275871295
+   ],
+   [
+    2.1416155792243603,
+    -5.8811507501802005
+   ],
+   [
+    2.1712764664584516,
+    1.4687894013970972
+   ],
+   [
+    -2.828682820328826,
+    1.4889668757060028
+   ]
+  ],
+  "forced": [
+   [
+    -2.8583437075629172,
+    -5.860973275871295
+   ],
+   [
+    2.1416155792243603,
+    -5.8811507501802005
+   ],
+   [
+    2.1712764664584516,
+    1.4687894013970972
+   ],
+   [
+    -2.828682820328826,
+    1.4889668757060028
+   ]
+  ],
+  "x": [
+   {
+    "coordinate_m": -2.8346685055520315,
+    "support_points": 36849,
+    "vertical_span_m": 1.6400000000000001,
+    "tangent_span_m": 6.6000151577861805,
+    "occupied_cells": 605,
+    "residual_rmse_m": 0.013859036984726085,
+    "persistent": true
+   },
+   {
+    "coordinate_m": -1.2346685055520372,
+    "support_points": 3389,
+    "vertical_span_m": 0.44123618475209425,
+    "tangent_span_m": 4.960002313364522,
+    "occupied_cells": 106,
+    "residual_rmse_m": 0.023277864013136775,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 2.1653314944479507,
+    "support_points": 20904,
+    "vertical_span_m": 1.8202882147651789,
+    "tangent_span_m": 6.899940962928238,
+    "occupied_cells": 382,
+    "residual_rmse_m": 0.030324167163342,
+    "persistent": true
+   }
+  ],
+  "y": [
+   {
+    "coordinate_m": -5.872460383406041,
+    "support_points": 33805,
+    "vertical_span_m": 2.0,
+    "tangent_span_m": 4.340074321650372,
+    "occupied_cells": 519,
+    "residual_rmse_m": 0.015056788362574776,
+    "persistent": true
+   },
+   {
+    "coordinate_m": 0.8275396165939353,
+    "support_points": 2694,
+    "vertical_span_m": 1.1193141258424586,
+    "tangent_span_m": 0.8201995308415346,
+    "occupied_cells": 90,
+    "residual_rmse_m": 0.018306674732774322,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 1.477539616593933,
+    "support_points": 25981,
+    "vertical_span_m": 1.8800000000000001,
+    "tangent_span_m": 4.480127348203484,
+    "occupied_cells": 472,
+    "residual_rmse_m": 0.010947962885484136,
+    "persistent": true
+   }
+  ],
+  "manhattan": {
+   "angle_rad": -0.004035505815014178,
+   "angle_deg": -0.2312174514008139,
+   "concentration": 0.6479140896973309
+  },
+  "floor": {
+   "z_m": -1.503649330618255,
+   "support_points": 13279,
+   "support_area_m2": 5.4
+  },
+  "ceiling": {
+   "z_m": 0.8925686229570564,
+   "support_points": 86502,
+   "support_area_m2": 28.6
+  }
+ }
+]

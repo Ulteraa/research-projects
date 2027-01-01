@@ -1,0 +1,51 @@
+Test in two rooms that were not used before. Written before any image of these rooms was opened and before any result.
+2026-12-31T20:41:06-05:00
+
+Data: ICL-NUIM benchmark (Handa et al., ICRA 2014), images in the TUM format with simulated sensor noise and exact camera paths.
+Living room: four recordings. Office: four recordings.
+
+A. Room check
+1. Maps: for every recording the twelve keyframe selections of e3_keyframe_stability.py and the growing parts (5, 10, 15, ... keyframes) of the standard
+   selection, fused with the exact camera path and the settings of the report (voxels of 2 cm, truncation of 6 cm, depth up to 5 m).
+2. Unchanged: the gate script, the four policies and the limit for a right answer (IoU of at least 0.9).
+3. Reference footprint: the walls are marked by hand in the map of all four recordings of a room, before the gate is run on any map.
+   If a room is not a box, the walls that enclose most of the floor are taken, and the report says so.
+4. Reported for each room: coverage and risk of the four policies; order of the boxes by the weakest wall, against the number of images, the share of the
+   floor and a random order.
+5. Sign for a wall that stands too far inside (e3_rejected_planes.py, unchanged): a rejected plane outside a wall has more points than the wall.
+   Reported: how many wrong and how many right boxes show it, and how many boxes are right after these walls are moved.
+
+B. Scale rule
+6. e1d_revised_anchor.py, unchanged, with the camera of these recordings and the same five factors (0.80, 0.90, 1.00, 1.113, 1.25): 40 cases.
+7. The parts of the rule as in e1h_rule_parts.py: one pass, two starts, one half alone, both halves. Limit for a large error: 5%.
+
+Expectations
+- Strict rule: no wrong footprint, but few answers. Final rule: at most one wrong answer in ten. Always answer: more than half wrong.
+- The weakest wall orders the boxes better than the number of images, the share of the floor and chance.
+- Most boxes with a wall more than 0.3 m too far inside show the sign, and fewer than one right box in ten shows it.
+- Scale rule: no error above 6%. Each half alone accepts more errors above 5% than both halves together.
+
+All results are reported, also those against the expectations. The gate, the sign and the scale rule are not changed after the results.
+
+Check sums (SHA-256)
+2a82ff34f26160b8cc3b6b47e8aa529501d27fae46eed5ab096df497fdfbab49  assess_room_positive_control_fullmesh_envelope_confidence.py
+2eb52b9cd88f1122dd1bfdaaa55317fbeeadfb16a5414953b1a9ffbbe060bf25  e3_rejected_planes.py
+fae95a9e645bde3537a5993ec3f516ab9a640eba7f8a23cd21efdcd95a5236db  e3_keyframe_stability.py
+dea985efcede7ac30b399a5a290cb4bea471d0f938e92762363d5af26cc43c2d  e3_policies.py
+e2ca715ccb231ca459bb8e6ea64dbe90028e22ba7a5bf485ad4d8f16f681f06a  e1d_revised_anchor.py
+9c06bfdd97daaecf6877547801c960e61a90a645b197174765578d78f3a0d9ee  e1h_rule_parts.py
+d1b52c6472a4b7b064a16383af215bb6b54618db42c19eddb54173e2a497df46  gatelib.py
+
+Added after the maps of the eight recordings were aligned, and before the gate was run on any of them
+2026-12-31T20:54:14-05:00
+- Each recording of ICL-NUIM has its own coordinate frame. So each was fused alone, and the four maps of a room were aligned to each other (e6_reference_rooms.py).
+  The turn of a room is chosen by the colours of the common surfaces.
+- Both rooms are boxes. The four walls are the planes from floor to ceiling with the largest area; each has at least four times the area of any other plane.
+  Living room 4.91 x 4.96 m, height 2.48 m. Office 4.98 x 7.37 m, height 2.38 m.
+4d480d895df54af7d0ff1a12774e28f8e0db68639efda3869ff4c19ae147a51e  e6_walls.json
+83ecf0a9de88108c41a60c38115f9b8a762b629246c6e1a118c9a5f2a98e2f24  e6_reference_rooms.py
+8eb793d2e8a6ec620463e1b55a9334d58ca40e974dbf2c7f3cb85ea12d928977  e6_second_rooms.py
+
+Decision during the test (2026-12-31T20:56:13-05:00), after the first lines of the log were read
+- The strict rule is the final rule with four strong walls, as the report defines it. e3_score.py counts four strong walls only; in the first test both give the same 12 maps.
+  In the new rooms the gate refuses some maps with four strong walls because too little floor was seen. They count as refused. Their number and their IoU are reported as well.

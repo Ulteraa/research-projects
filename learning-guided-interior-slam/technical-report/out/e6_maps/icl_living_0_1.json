@@ -1,0 +1,95 @@
+[
+ {
+  "seq": "icl_living_0",
+  "kind": "selection",
+  "rule": [
+   "motion",
+   0.25,
+   20
+  ],
+  "keyframes": 34,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "envelope": null,
+  "scores": {},
+  "box": null,
+  "forced": [
+   [
+    -1.0891067678214585,
+    0.021331920004490405
+   ],
+   [
+    3.8092514715188943,
+    0.14816471973121842
+   ],
+   [
+    3.7820730144345953,
+    1.197812913875575
+   ],
+   [
+    -1.1162852249057573,
+    1.070980114148847
+   ]
+  ],
+  "x": [
+   {
+    "coordinate_m": -1.088189698477931,
+    "support_points": 19837,
+    "vertical_span_m": 1.98,
+    "tangent_span_m": 2.941921453023928,
+    "occupied_cells": 349,
+    "residual_rmse_m": 0.015157434570819167,
+    "persistent": true
+   },
+   {
+    "coordinate_m": 3.8118103015220735,
+    "support_points": 18237,
+    "vertical_span_m": 2.0,
+    "tangent_span_m": 3.500726809318441,
+    "occupied_cells": 374,
+    "residual_rmse_m": 0.014930798060099856,
+    "persistent": true
+   }
+  ],
+  "y": [
+   {
+    "coordinate_m": 0.04951547891409547,
+    "support_points": 2391,
+    "vertical_span_m": 0.3799999999999999,
+    "tangent_span_m": 2.1804791930753775,
+    "occupied_cells": 92,
+    "residual_rmse_m": 0.009880692564977785,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 1.0995154789140917,
+    "support_points": 28382,
+    "vertical_span_m": 1.96,
+    "tangent_span_m": 4.500655752288283,
+    "occupied_cells": 483,
+    "residual_rmse_m": 0.013066892595799299,
+    "persistent": true
+   }
+  ],
+  "manhattan": {
+   "angle_rad": 0.02588713609600143,
+   "angle_deg": 1.4832236419816527,
+   "concentration": 0.7027849567804152
+  },
+  "floor": {
+   "z_m": -1.3773409210230976,
+   "support_points": 7250,
+   "support_area_m2": 3.49
+  },
+  "ceiling": {
+   "z_m": 1.11,
+   "support_points": 38545,
+   "support_area_m2": 12.100000000000001
+  }
+ }
+]

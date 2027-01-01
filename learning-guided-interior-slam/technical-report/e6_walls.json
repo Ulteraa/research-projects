@@ -1,0 +1,5 @@
+{
+  "note": "Real walls of the two rooms of ICL-NUIM, marked by hand in the aligned map of all four recordings (e6_reference_rooms.py), before the gate was run on any map. Rough positions in metres along the two main directions of the room, in the frame of the first recording; the script takes the median of the surface within 5 cm.",
+  "living": {"x": [-1.11, 3.81], "y": [-3.86, 1.12]},
+  "office": {"x": [-3.19, 1.79], "y": [-4.17, 3.21]}
+}

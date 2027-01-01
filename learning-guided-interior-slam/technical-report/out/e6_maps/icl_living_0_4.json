@@ -1,0 +1,95 @@
+[
+ {
+  "seq": "icl_living_0",
+  "kind": "selection",
+  "rule": [
+   "motion",
+   0.4,
+   35
+  ],
+  "keyframes": 18,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "envelope": null,
+  "scores": {},
+  "box": null,
+  "forced": [
+   [
+    -1.0861208600456798,
+    0.014195597085335366
+   ],
+   [
+    3.812452824221157,
+    0.13241513780712053
+   ],
+   [
+    3.7859137436509602,
+    1.2320949444792626
+   ],
+   [
+    -1.1126599406158764,
+    1.1138754037574774
+   ]
+  ],
+  "x": [
+   {
+    "coordinate_m": -1.085462217548026,
+    "support_points": 18650,
+    "vertical_span_m": 2.02,
+    "tangent_span_m": 2.6212480587921556,
+    "occupied_cells": 312,
+    "residual_rmse_m": 0.016647751116097096,
+    "persistent": true
+   },
+   {
+    "coordinate_m": 3.8145377824519784,
+    "support_points": 16838,
+    "vertical_span_m": 1.98,
+    "tangent_span_m": 3.3239038011748483,
+    "occupied_cells": 355,
+    "residual_rmse_m": 0.015201044190159501,
+    "persistent": true
+   }
+  ],
+  "y": [
+   {
+    "coordinate_m": 0.040395691338291684,
+    "support_points": 2454,
+    "vertical_span_m": 0.3799999999999999,
+    "tangent_span_m": 2.1606789468678027,
+    "occupied_cells": 94,
+    "residual_rmse_m": 0.017341658515156406,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 1.1403956913382878,
+    "support_points": 28488,
+    "vertical_span_m": 1.94,
+    "tangent_span_m": 4.480473405263812,
+    "occupied_cells": 483,
+    "residual_rmse_m": 0.034852523765251206,
+    "persistent": true
+   }
+  ],
+  "manhattan": {
+   "angle_rad": 0.024128778101297963,
+   "angle_deg": 1.3824771500120572,
+   "concentration": 0.665545429230648
+  },
+  "floor": {
+   "z_m": -1.3763731591702355,
+   "support_points": 5652,
+   "support_area_m2": 2.7700000000000005
+  },
+  "ceiling": {
+   "z_m": 1.11,
+   "support_points": 38115,
+   "support_area_m2": 11.670000000000002
+  }
+ }
+]

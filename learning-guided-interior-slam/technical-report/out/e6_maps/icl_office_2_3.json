@@ -1,0 +1,193 @@
+[
+ {
+  "seq": "icl_office_2",
+  "kind": "selection",
+  "rule": [
+   "motion",
+   0.35,
+   30
+  ],
+  "keyframes": 25,
+  "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+  "reasons": [],
+  "strong": [
+   "x_min",
+   "x_max",
+   "y_min",
+   "y_max"
+  ],
+  "weak": [],
+  "unsupported": [],
+  "envelope": {
+   "x_min_m": -3.269590539231537,
+   "x_max_m": 1.7804094607684449,
+   "y_min_m": -4.026183447878267,
+   "y_max_m": 3.3738165521217067,
+   "width_m": 5.049999999999982,
+   "length_m": 7.399999999999974,
+   "area_m2": 37.369999999999735,
+   "floor_support_fraction": 0.574792614396579
+  },
+  "scores": {
+   "x_min": {
+    "support_points": 33338,
+    "tangent_span_m": 5.279085015576147,
+    "vertical_span_m": 1.9200000000000002,
+    "tangent_coverage": 0.9,
+    "vertical_coverage": 1.0,
+    "passes": true
+   },
+   "x_max": {
+    "support_points": 30050,
+    "tangent_span_m": 4.859432423285261,
+    "vertical_span_m": 2.02,
+    "tangent_coverage": 0.82,
+    "vertical_coverage": 1.0,
+    "passes": true
+   },
+   "y_min": {
+    "support_points": 32280,
+    "tangent_span_m": 4.339269763167719,
+    "vertical_span_m": 1.98,
+    "tangent_coverage": 0.9705882352941176,
+    "vertical_coverage": 1.0,
+    "passes": true
+   },
+   "y_max": {
+    "support_points": 7240,
+    "tangent_span_m": 2.600026971186291,
+    "vertical_span_m": 1.780235608277835,
+    "tangent_coverage": 0.5588235294117647,
+    "vertical_coverage": 1.0,
+    "passes": true
+   }
+  },
+  "box": [
+   [
+    -3.205442801588652,
+    -4.077439379800122
+   ],
+   [
+    1.8439243518696058,
+    -3.9974934632272974
+   ],
+   [
+    1.7267758800599227,
+    3.401579197285794
+   ],
+   [
+    -3.322591273398335,
+    3.3216332807129696
+   ]
+  ],
+  "forced": [
+   [
+    -3.205442801588652,
+    -4.077439379800122
+   ],
+   [
+    1.8439243518696058,
+    -3.9974934632272974
+   ],
+   [
+    1.7267758800599227,
+    3.401579197285794
+   ],
+   [
+    -3.322591273398335,
+    3.3216332807129696
+   ]
+  ],
+  "x": [
+   {
+    "coordinate_m": -3.269590539231537,
+    "support_points": 33345,
+    "vertical_span_m": 1.9200000000000002,
+    "tangent_span_m": 5.279092290938415,
+    "occupied_cells": 573,
+    "residual_rmse_m": 0.03838043130683544,
+    "persistent": true
+   },
+   {
+    "coordinate_m": -1.5695905392315432,
+    "support_points": 5065,
+    "vertical_span_m": 0.52,
+    "tangent_span_m": 4.919192732427552,
+    "occupied_cells": 155,
+    "residual_rmse_m": 0.043116415996956384,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 1.7804094607684449,
+    "support_points": 30053,
+    "vertical_span_m": 2.02,
+    "tangent_span_m": 4.8594313999147705,
+    "occupied_cells": 575,
+    "residual_rmse_m": 0.04092657788853022,
+    "persistent": true
+   }
+  ],
+  "y": [
+   {
+    "coordinate_m": -4.026183447878267,
+    "support_points": 32380,
+    "vertical_span_m": 1.98,
+    "tangent_span_m": 4.339551913309501,
+    "occupied_cells": 531,
+    "residual_rmse_m": 0.0364481108051826,
+    "persistent": true
+   },
+   {
+    "coordinate_m": -1.776183447878275,
+    "support_points": 2975,
+    "vertical_span_m": 0.62,
+    "tangent_span_m": 1.4997424906100412,
+    "occupied_cells": 84,
+    "residual_rmse_m": 0.02371033685291471,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 1.4238165521217137,
+    "support_points": 4476,
+    "vertical_span_m": 0.7,
+    "tangent_span_m": 4.155809457253678,
+    "occupied_cells": 126,
+    "residual_rmse_m": 0.018778002157571402,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 2.673816552121709,
+    "support_points": 2515,
+    "vertical_span_m": 1.12,
+    "tangent_span_m": 0.8795604916088466,
+    "occupied_cells": 101,
+    "residual_rmse_m": 0.026272110207146714,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 3.3738165521217067,
+    "support_points": 7249,
+    "vertical_span_m": 1.7800000000000002,
+    "tangent_span_m": 2.619921632617741,
+    "occupied_cells": 256,
+    "residual_rmse_m": 0.02849382927776301,
+    "persistent": true
+   }
+  ],
+  "manhattan": {
+   "angle_rad": 0.015831535890093524,
+   "angle_deg": 0.907080189712248,
+   "concentration": 0.4885057047800674
+  },
+  "floor": {
+   "z_m": -1.4959711846819825,
+   "support_points": 54321,
+   "support_area_m2": 21.480000000000004
+  },
+  "ceiling": {
+   "z_m": 0.89,
+   "support_points": 87051,
+   "support_area_m2": 34.18
+  }
+ }
+]

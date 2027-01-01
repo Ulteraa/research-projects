@@ -1,0 +1,95 @@
+[
+ {
+  "seq": "icl_living_0",
+  "kind": "selection",
+  "rule": [
+   "motion",
+   0.35,
+   30
+  ],
+  "keyframes": 23,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "envelope": null,
+  "scores": {},
+  "box": null,
+  "forced": [
+   [
+    -1.0824299784300375,
+    0.0112138776529716
+   ],
+   [
+    3.816380776457823,
+    0.1191638095430363
+   ],
+   [
+    3.7921471182784208,
+    1.2188968361505104
+   ],
+   [
+    -1.1066636366094398,
+    1.1109469042604456
+   ]
+  ],
+  "x": [
+   {
+    "coordinate_m": -1.0819202209014769,
+    "support_points": 19982,
+    "vertical_span_m": 1.999781055737899,
+    "tangent_span_m": 2.9206917211661736,
+    "occupied_cells": 344,
+    "residual_rmse_m": 0.01914712726871199,
+    "persistent": true
+   },
+   {
+    "coordinate_m": 3.818079779098527,
+    "support_points": 20159,
+    "vertical_span_m": 1.94,
+    "tangent_span_m": 4.040572593325902,
+    "occupied_cells": 430,
+    "residual_rmse_m": 0.015855914359355062,
+    "persistent": true
+   }
+  ],
+  "y": [
+   {
+    "coordinate_m": 0.035057736101563375,
+    "support_points": 2350,
+    "vertical_span_m": 0.3799999999999999,
+    "tangent_span_m": 2.1604798953344733,
+    "occupied_cells": 89,
+    "residual_rmse_m": 0.02394948053879664,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 1.1350577361015595,
+    "support_points": 28591,
+    "vertical_span_m": 1.94,
+    "tangent_span_m": 4.481021940936932,
+    "occupied_cells": 484,
+    "residual_rmse_m": 0.02636028056970579,
+    "persistent": true
+   }
+  ],
+  "manhattan": {
+   "angle_rad": 0.022032380816011214,
+   "angle_deg": 1.2623624333824432,
+   "concentration": 0.6751699844406123
+  },
+  "floor": {
+   "z_m": -1.377252593770793,
+   "support_points": 6670,
+   "support_area_m2": 3.49
+  },
+  "ceiling": {
+   "z_m": 1.11,
+   "support_points": 41435,
+   "support_area_m2": 13.01
+  }
+ }
+]

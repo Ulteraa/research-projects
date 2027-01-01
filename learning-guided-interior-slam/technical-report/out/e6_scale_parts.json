@@ -1,0 +1,921 @@
+{
+ "cases": 40,
+ "variants": {
+  "one pass, always answer": {
+   "cases": 40,
+   "answers": 40,
+   "median": 1.0565926919546775,
+   "p90": 7.307379881295933,
+   "max": 14.484705967498602,
+   "above5": 6,
+   "coverage": 1.0,
+   "risk": 0.15
+  },
+  "two starts, always answer": {
+   "cases": 40,
+   "answers": 40,
+   "median": 0.7963815802610574,
+   "p90": 2.5805229238466287,
+   "max": 5.187815960796771,
+   "above5": 1,
+   "coverage": 1.0,
+   "risk": 0.025
+  },
+  "baseline of 20 cm only": {
+   "cases": 40,
+   "answers": 40,
+   "median": 1.0548866845504656,
+   "p90": 2.565298321272474,
+   "max": 5.187815960796771,
+   "above5": 1,
+   "coverage": 1.0,
+   "risk": 0.025
+  },
+  "agreement of the starts only": {
+   "cases": 40,
+   "answers": 38,
+   "median": 0.7324876537350922,
+   "p90": 1.2813209503146539,
+   "max": 1.4950746554171168,
+   "above5": 0,
+   "coverage": 0.95,
+   "risk": 0.0
+  },
+  "final rule": {
+   "cases": 40,
+   "answers": 26,
+   "median": 0.7267591458867129,
+   "p90": 1.07410974596997,
+   "max": 1.4950746554171168,
+   "above5": 0,
+   "coverage": 0.65,
+   "risk": 0.0
+  }
+ },
+ "recordings": {
+  "icl_living_0": {
+   "keyframes": 24,
+   "pairs": 45,
+   "baseline_m": 0.25452267935155204,
+   "rotation_deg": 25.2567550966537,
+   "one pass, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 2.0668272056628467,
+    "p90": 8.831712401705541,
+    "max": 12.666712817807802,
+    "above5": 1,
+    "coverage": 1.0,
+    "risk": 0.2
+   },
+   "two starts, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.0270192332443528,
+    "p90": 2.1561389249922946,
+    "max": 2.5769836466145613,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "baseline of 20 cm only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.2098868231062765,
+    "p90": 3.2465634679201827,
+    "max": 4.08898162694058,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "agreement of the starts only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.717388529452867,
+    "p90": 0.9161841645552982,
+    "max": 0.9166941063513234,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "final rule": {
+    "cases": 5,
+    "answers": 2,
+    "median": 0.7133550669165101,
+    "p90": 0.7165818369455956,
+    "max": 0.717388529452867,
+    "above5": 0,
+    "coverage": 0.4,
+    "risk": 0.0
+   }
+  },
+  "icl_living_1": {
+   "keyframes": 14,
+   "pairs": 25,
+   "baseline_m": 0.15179819276543755,
+   "rotation_deg": 25.77846392404246,
+   "one pass, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.4377481596829158,
+    "p90": 1.2493543552532094,
+    "max": 1.7704774591964512,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "two starts, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.19837695011160061,
+    "p90": 0.24123722321418573,
+    "max": 0.24902128773873766,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "baseline of 20 cm only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.0614923131436194,
+    "p90": 1.1929186320502128,
+    "max": 1.2758469092217117,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "agreement of the starts only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.2855079473095934,
+    "p90": 0.5833567807179874,
+    "max": 0.7810507523635435,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "final rule": {
+    "cases": 5,
+    "answers": 0,
+    "above5": 0,
+    "coverage": 0.0
+   }
+  },
+  "icl_living_2": {
+   "keyframes": 25,
+   "pairs": 47,
+   "baseline_m": 0.3133381648317806,
+   "rotation_deg": 20.000547452667824,
+   "one pass, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 2.031767487989289,
+    "p90": 10.273121173529365,
+    "max": 13.126582020921251,
+    "above5": 2,
+    "coverage": 1.0,
+    "risk": 0.4
+   },
+   "two starts, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.355025942480892,
+    "p90": 2.5470075713375273,
+    "max": 2.7050184229335805,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "baseline of 20 cm only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.3236487596674062,
+    "p90": 2.514263901920293,
+    "max": 2.7491261293259184,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "agreement of the starts only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.5796202453091315,
+    "p90": 0.7284656568215975,
+    "max": 0.7635869341184542,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "final rule": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.461578291659559,
+    "p90": 0.5971199360292845,
+    "max": 0.6087863965093865,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   }
+  },
+  "icl_living_3": {
+   "keyframes": 25,
+   "pairs": 47,
+   "baseline_m": 0.3132329832919899,
+   "rotation_deg": 14.56930888847101,
+   "one pass, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.5389156602366283,
+    "p90": 1.8419543932171667,
+    "max": 2.0307811698101252,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "two starts, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.6366370524392595,
+    "p90": 0.7125707854438468,
+    "max": 0.7131613606706,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "baseline of 20 cm only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.6366370524392595,
+    "p90": 0.7125707854438468,
+    "max": 0.7131613606706,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "agreement of the starts only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.46413864763319435,
+    "p90": 0.46523429618896994,
+    "max": 0.46545590971565076,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "final rule": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.46413864763319435,
+    "p90": 0.46523429618896994,
+    "max": 0.46545590971565076,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   }
+  },
+  "icl_office_0": {
+   "keyframes": 24,
+   "pairs": 45,
+   "baseline_m": 0.2545229377060196,
+   "rotation_deg": 25.256655327433954,
+   "one pass, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.0729856704188578,
+    "p90": 5.2540252419403775,
+    "max": 6.9356295288862,
+    "above5": 1,
+    "coverage": 1.0,
+    "risk": 0.2
+   },
+   "two starts, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.5574379292482501,
+    "p90": 0.928689742808273,
+    "max": 0.9701576650092081,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "baseline of 20 cm only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.730529652578471,
+    "p90": 0.8200119266919059,
+    "max": 0.8460700979436742,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "agreement of the starts only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.2716156900630327,
+    "p90": 1.2994787321030365,
+    "max": 1.3154016966502091,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "final rule": {
+    "cases": 5,
+    "answers": 1,
+    "median": 0.6505337516208964,
+    "p90": 0.6505337516208964,
+    "max": 0.6505337516208964,
+    "above5": 0,
+    "coverage": 0.2,
+    "risk": 0.0
+   }
+  },
+  "icl_office_1": {
+   "keyframes": 24,
+   "pairs": 45,
+   "baseline_m": 0.3068886400986682,
+   "rotation_deg": 21.495204555193435,
+   "one pass, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.6289324745558877,
+    "p90": 0.8645826155880276,
+    "max": 0.8792681053273577,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "two starts, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.7228463922952622,
+    "p90": 0.7253944128179302,
+    "max": 0.7262753010152445,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "baseline of 20 cm only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.7521444564809077,
+    "p90": 0.7550677097704916,
+    "max": 0.7555767891188836,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "agreement of the starts only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.7387000064549398,
+    "p90": 0.7435427881372947,
+    "max": 0.7462715887390114,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "final rule": {
+    "cases": 5,
+    "answers": 5,
+    "median": 0.7543040907479037,
+    "p90": 0.7695632455368884,
+    "max": 0.7698132808122038,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   }
+  },
+  "icl_office_2": {
+   "keyframes": 25,
+   "pairs": 47,
+   "baseline_m": 0.31316475437219937,
+   "rotation_deg": 18.056183009599277,
+   "one pass, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 2.867961323936008,
+    "p90": 12.952076801692552,
+    "max": 14.484705967498602,
+    "above5": 2,
+    "coverage": 1.0,
+    "risk": 0.4
+   },
+   "two starts, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 2.612376418935236,
+    "p90": 4.297659570699521,
+    "max": 5.187815960796771,
+    "above5": 1,
+    "coverage": 1.0,
+    "risk": 0.2
+   },
+   "baseline of 20 cm only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 2.544873009266535,
+    "p90": 4.364011852987148,
+    "max": 5.187815960796771,
+    "above5": 1,
+    "coverage": 1.0,
+    "risk": 0.2
+   },
+   "agreement of the starts only": {
+    "cases": 5,
+    "answers": 3,
+    "median": 1.2174741820120238,
+    "p90": 1.4395545607360982,
+    "max": 1.4950746554171168,
+    "above5": 0,
+    "coverage": 0.6,
+    "risk": 0.0
+   },
+   "final rule": {
+    "cases": 5,
+    "answers": 3,
+    "median": 1.2174741820120238,
+    "p90": 1.4395545607360982,
+    "max": 1.4950746554171168,
+    "above5": 0,
+    "coverage": 0.6,
+    "risk": 0.0
+   }
+  },
+  "icl_office_3": {
+   "keyframes": 25,
+   "pairs": 47,
+   "baseline_m": 0.30786774131272693,
+   "rotation_deg": 24.1017177563676,
+   "one pass, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.2679066094841374,
+    "p90": 1.58895046932914,
+    "max": 1.6332218919551722,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "two starts, always answer": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.3852055467052704,
+    "p90": 1.3904261366667447,
+    "max": 1.3924734371790648,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "baseline of 20 cm only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.371624977999153,
+    "p90": 1.3739852536294328,
+    "max": 1.3751981488283715,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "agreement of the starts only": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.280988262650673,
+    "p90": 1.282576868607046,
+    "max": 1.2828966333246705,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   },
+   "final rule": {
+    "cases": 5,
+    "answers": 5,
+    "median": 1.0427222105418466,
+    "p90": 1.0431761462670108,
+    "max": 1.043411727136001,
+    "above5": 0,
+    "coverage": 1.0,
+    "risk": 0.0
+   }
+  }
+ },
+ "rows": [
+  {
+   "sequence": "icl_living_0",
+   "s": 0.8,
+   "used": 12,
+   "pairs": 45,
+   "accepted": false,
+   "one_pass": 12.666712817807802,
+   "two_starts": 2.5769836466145613,
+   "revised": null
+  },
+  {
+   "sequence": "icl_living_0",
+   "s": 0.9,
+   "used": 17,
+   "pairs": 45,
+   "accepted": true,
+   "one_pass": 2.0668272056628467,
+   "two_starts": 0.09312442303579527,
+   "revised": -0.7093216043801531
+  },
+  {
+   "sequence": "icl_living_0",
+   "s": 1.0,
+   "used": 15,
+   "pairs": 45,
+   "accepted": true,
+   "one_pass": 0.08515149322170235,
+   "two_starts": -0.5125746722215663,
+   "revised": -0.717388529452867
+  },
+  {
+   "sequence": "icl_living_0",
+   "s": 1.113,
+   "used": 14,
+   "pairs": 45,
+   "accepted": false,
+   "one_pass": -1.3384938743844832,
+   "two_starts": -1.0270192332443528,
+   "revised": null
+  },
+  {
+   "sequence": "icl_living_0",
+   "s": 1.25,
+   "used": 11,
+   "pairs": 45,
+   "accepted": false,
+   "one_pass": -3.079211777552149,
+   "two_starts": -1.5248718425588947,
+   "revised": null
+  },
+  {
+   "sequence": "icl_living_1",
+   "s": 0.8,
+   "used": 7,
+   "pairs": 25,
+   "accepted": false,
+   "one_pass": 1.7704774591964512,
+   "two_starts": -0.04636703002969256,
+   "revised": null
+  },
+  {
+   "sequence": "icl_living_1",
+   "s": 0.9,
+   "used": 7,
+   "pairs": 25,
+   "accepted": false,
+   "one_pass": 0.4377481596829158,
+   "two_starts": -0.19837695011160061,
+   "revised": null
+  },
+  {
+   "sequence": "icl_living_1",
+   "s": 1.0,
+   "used": 6,
+   "pairs": 25,
+   "accepted": false,
+   "one_pass": -0.24379809399995844,
+   "two_starts": -0.22956112642735782,
+   "revised": null
+  },
+  {
+   "sequence": "icl_living_1",
+   "s": 1.113,
+   "used": 6,
+   "pairs": 25,
+   "accepted": false,
+   "one_pass": -0.30838516231583846,
+   "two_starts": -0.24902128773873766,
+   "revised": null
+  },
+  {
+   "sequence": "icl_living_1",
+   "s": 1.25,
+   "used": 6,
+   "pairs": 25,
+   "accepted": false,
+   "one_pass": -0.4676696993383467,
+   "two_starts": -0.05198202300935595,
+   "revised": null
+  },
+  {
+   "sequence": "icl_living_2",
+   "s": 0.8,
+   "used": 19,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": 13.126582020921251,
+   "two_starts": 2.7050184229335805,
+   "revised": 0.5796202453091315
+  },
+  {
+   "sequence": "icl_living_2",
+   "s": 0.9,
+   "used": 25,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": 0.5337026191230443,
+   "two_starts": -0.9216740825568337,
+   "revised": 0.18183823574557945
+  },
+  {
+   "sequence": "icl_living_2",
+   "s": 1.0,
+   "used": 25,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -0.45658931382194234,
+   "two_starts": -1.2587235790261997,
+   "revised": -0.46148493194959617
+  },
+  {
+   "sequence": "icl_living_2",
+   "s": 1.113,
+   "used": 27,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -2.031767487989289,
+   "two_starts": -1.355025942480892,
+   "revised": -0.6087863965093865
+  },
+  {
+   "sequence": "icl_living_2",
+   "s": 1.25,
+   "used": 23,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -5.992929902441535,
+   "two_starts": -2.3099912939434475,
+   "revised": -0.461578291659559
+  },
+  {
+   "sequence": "icl_living_3",
+   "s": 0.8,
+   "used": 35,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": 2.0307811698101252,
+   "two_starts": -0.07447271054895621,
+   "revised": -0.08815949152393143
+  },
+  {
+   "sequence": "icl_living_3",
+   "s": 0.9,
+   "used": 32,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -0.1537887125115156,
+   "two_starts": -0.4625674235192334,
+   "revised": -0.4625674235192334
+  },
+  {
+   "sequence": "icl_living_3",
+   "s": 1.0,
+   "used": 32,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -0.0663381654640971,
+   "two_starts": -0.6366370524392595,
+   "revised": -0.46545590971565076
+  },
+  {
+   "sequence": "icl_living_3",
+   "s": 1.113,
+   "used": 32,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -1.5389156602366283,
+   "two_starts": -0.7131613606706,
+   "revised": -0.4649018758989487
+  },
+  {
+   "sequence": "icl_living_3",
+   "s": 1.25,
+   "used": 32,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -1.5587142283277289,
+   "two_starts": -0.711684922603717,
+   "revised": -0.46413864763319435
+  },
+  {
+   "sequence": "icl_office_0",
+   "s": 0.8,
+   "used": 13,
+   "pairs": 45,
+   "accepted": false,
+   "one_pass": 6.9356295288862,
+   "two_starts": 0.8664878595068704,
+   "revised": null
+  },
+  {
+   "sequence": "icl_office_0",
+   "s": 0.9,
+   "used": 16,
+   "pairs": 45,
+   "accepted": true,
+   "one_pass": 2.731618811521641,
+   "two_starts": 0.9701576650092081,
+   "revised": -0.6505337516208964
+  },
+  {
+   "sequence": "icl_office_0",
+   "s": 1.0,
+   "used": 12,
+   "pairs": 45,
+   "accepted": false,
+   "one_pass": 0.5721521567348509,
+   "two_starts": 0.5574379292482501,
+   "revised": null
+  },
+  {
+   "sequence": "icl_office_0",
+   "s": 1.113,
+   "used": 12,
+   "pairs": 45,
+   "accepted": false,
+   "one_pass": -1.0020841620315246,
+   "two_starts": -0.1601432546571413,
+   "revised": null
+  },
+  {
+   "sequence": "icl_office_0",
+   "s": 1.25,
+   "used": 13,
+   "pairs": 45,
+   "accepted": false,
+   "one_pass": -1.0729856704188578,
+   "two_starts": 0.05662097233756214,
+   "revised": null
+  },
+  {
+   "sequence": "icl_office_1",
+   "s": 0.8,
+   "used": 36,
+   "pairs": 45,
+   "accepted": true,
+   "one_pass": 0.10897049300029327,
+   "two_starts": -0.6969623503236821,
+   "revised": -0.7691881926239152
+  },
+  {
+   "sequence": "icl_office_1",
+   "s": 0.9,
+   "used": 36,
+   "pairs": 45,
+   "accepted": true,
+   "one_pass": -0.43193345324897825,
+   "two_starts": -0.6651522409033106,
+   "revised": -0.7698132808122038
+  },
+  {
+   "sequence": "icl_office_1",
+   "s": 1.0,
+   "used": 35,
+   "pairs": 45,
+   "accepted": true,
+   "one_pass": -0.6289324745558877,
+   "two_starts": -0.7240730805219586,
+   "revised": -0.7543040907479037
+  },
+  {
+   "sequence": "icl_office_1",
+   "s": 1.113,
+   "used": 34,
+   "pairs": 45,
+   "accepted": true,
+   "one_pass": -0.8425543809790326,
+   "two_starts": -0.7228463922952622,
+   "revised": -0.7361297623205587
+  },
+  {
+   "sequence": "icl_office_1",
+   "s": 1.25,
+   "used": 34,
+   "pairs": 45,
+   "accepted": true,
+   "one_pass": -0.8792681053273577,
+   "two_starts": -0.7262753010152445,
+   "revised": -0.7430539195254604
+  },
+  {
+   "sequence": "icl_office_2",
+   "s": 0.8,
+   "used": 13,
+   "pairs": 47,
+   "accepted": false,
+   "one_pass": 14.484705967498602,
+   "two_starts": 2.612376418935236,
+   "revised": null
+  },
+  {
+   "sequence": "icl_office_2",
+   "s": 0.9,
+   "used": 21,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": 0.2613219088757779,
+   "two_starts": -1.5566976904117458,
+   "revised": -1.104807764803939
+  },
+  {
+   "sequence": "icl_office_2",
+   "s": 1.0,
+   "used": 18,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -0.8269223249116275,
+   "two_starts": -1.4970047492539384,
+   "revised": -1.2174741820120238
+  },
+  {
+   "sequence": "icl_office_2",
+   "s": 1.113,
+   "used": 19,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -2.867961323936008,
+   "two_starts": -2.9624249855536466,
+   "revised": -1.4950746554171168
+  },
+  {
+   "sequence": "icl_office_2",
+   "s": 1.25,
+   "used": 13,
+   "pairs": 47,
+   "accepted": false,
+   "one_pass": -10.653133052983478,
+   "two_starts": -5.187815960796771,
+   "revised": null
+  },
+  {
+   "sequence": "icl_office_3",
+   "s": 0.8,
+   "used": 35,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -0.31857436516963267,
+   "two_starts": -1.3873551858982647,
+   "revised": -0.8063933329226947
+  },
+  {
+   "sequence": "icl_office_3",
+   "s": 0.9,
+   "used": 36,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -1.0401997134904972,
+   "two_starts": -1.3924734371790648,
+   "revised": -1.043411727136001
+  },
+  {
+   "sequence": "icl_office_3",
+   "s": 1.0,
+   "used": 36,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -1.2679066094841374,
+   "two_starts": -1.3852055467052704,
+   "revised": -1.0427222105418466
+  },
+  {
+   "sequence": "icl_office_3",
+   "s": 1.113,
+   "used": 36,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -1.522543335390092,
+   "two_starts": -1.373728003072261,
+   "revised": -1.0419593429728868
+  },
+  {
+   "sequence": "icl_office_3",
+   "s": 1.25,
+   "used": 36,
+   "pairs": 47,
+   "accepted": true,
+   "one_pass": -1.6332218919551722,
+   "two_starts": -1.3743812911100939,
+   "revised": -1.0428227749635255
+  }
+ ],
+ "refused_when_baseline_is_added": {
+  "cases": 12,
+  "largest_error": 1.3154016966502091
+ },
+ "pair_translation_error_cm": {
+  "real recordings": {
+   "recordings": 20,
+   "pairs": 755,
+   "median": 2.0348266427286097,
+   "p90": 6.0443348695772
+  },
+  "new rooms": {
+   "recordings": 8,
+   "pairs": 343,
+   "median": 0.715498607962493,
+   "p90": 3.3693108804590772
+  }
+ }
+}

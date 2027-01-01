@@ -153,11 +153,11 @@ walls: x_min strong, x_max strong, y_min strong, y_max strong
 **Room model and acceptance gate.** Floor and ceiling come from the histogram of heights, the walls from vertical planes along two common directions. The gate accepts a room only if both pairs of opposite walls were found, the floor is visible, at least three walls have strong evidence and no wall is unsupported.
 
 ![What the gate sees: the four walls of the Room recording with the seen columns and rows, three strong and one weak](figures/paper/gate_evidence.png)
-<sub>The four walls of Room, seen from inside. The strips mark the columns and rows of 15 cm that count as seen.</sub>
+<sub>The four walls of Room, seen from inside. The strips mark the columns and rows of 15 cm that count as seen. Grey: surfaces that only the reference map has.</sub>
 
 ## Results
 
-All numbers come from public TUM RGB-D recordings. "Recorded" results belong to the original runs of the project with MASt3R-SLAM. "Controlled" tests use motion-capture poses with a known scale factor.
+All numbers come from public recordings: the TUM RGB-D benchmark and, for the [test in two other rooms](#two-other-rooms), ICL-NUIM. "Recorded" results belong to the original runs of the project with MASt3R-SLAM. "Controlled" tests use motion-capture poses with a known scale factor.
 
 ### Scale
 
@@ -204,13 +204,31 @@ The test adds a small random pose error to the start motions, drawn once for eac
 
 The gate is careful: it also refuses many maps, among them two whose room would have been right. All 12 answers of the strict gate come from one recording. One weak wall was allowed only after the Room recording had failed the strict gate.
 
-![The released mesh of Room, the reference map, and the distance between them](figures/paper/room_mesh.png)
-<sub>Room, recorded: mesh and room model, reference map from nine recordings, distance between them. The median distance is 2.4 cm; 77% of the mesh lies within 5 cm and 95% within 10 cm.</sub>
+![The released mesh of Room with the surfaces that it lacks, the reference map, and the distance between them](figures/paper/room_mesh.png)
+<sub>Room, recorded. (a) The released mesh in colour, and in grey the surfaces that it lacks. (b) Reference map from nine recordings. (c) Distance of the mesh to this map: median 2.4 cm, 77% within 5 cm. (d) The other way round, only 38% of the map lies within 5 cm of the mesh. The mesh is exact where it exists, but it is not complete. (e) Height of the floor: one piece is 11 cm too low.</sub>
 
 The recorded room model measures 5.60 × 4.35 × 2.90 m. Its overlap with the reference room is 0.946, and its short side is 0.20 m too short. The one opening that the system accepted is real, but nothing shows that it is a window.
 
 ![Reference room, recorded room model and the answer without a gate; the wall with the accepted opening](figures/paper/room_audit.png)
 <sub>(a) Vertical surfaces of the reference map from above, with the reference room (green), the recorded room model (blue) and the answer without a gate (orange). (b) The wall with the accepted opening: dark blue means that no surface was found behind the wall plane.</sub>
+
+### Two other rooms
+
+The tests above show one office. So both rules were tested again in two rooms that were not used before, the living room and the office of [ICL-NUIM](https://www.doc.ic.ac.uk/~ahanda/VaFRIC/iclnuim.html). The images are synthetic, with simulated sensor noise, and each room has four recordings. The [plan](technical-report/out/e6_plan.txt) was written before the first image was opened, and no rule was changed afterwards.
+
+| Policy, controlled, 132 maps | Answers | Wrong answers |
+|---|---:|---:|
+| Always answer with the outermost planes | 131 | 78 (60%) |
+| Large vertical planes, no wall test | 67 | 0 |
+| **Gate**, one weak wall allowed | 50 | 0 |
+| **Gate, `--strict`**, four strong walls | 42 | 0 |
+
+![Maps of the two rooms with an accepted room model, and all answers of the four policies from above](figures/paper/newrooms.png)
+<sub>Top: maps of both rooms without ceiling and front wall, with an accepted room model (green). White: not seen. Bottom: all answers of the four policies. Green: right. Red: wrong.</sub>
+
+The scale rule answers in 26 of 40 cases, with a largest error of 1.5%. One pass without the rule is wrong by up to 14.5%.
+
+This test has limits. The 50 answers come from four of the eight recordings. Both rooms are plain boxes, and the synthetic images are easier to measure: the error of a single depth motion has a median of 0.7 cm, compared with 2.0 cm in the real recordings. It was also close in five maps of the office, where a tall surface inside the room had already taken the place of a wall.
 
 ## Repeat the paper
 
@@ -231,16 +249,17 @@ cd technical-report
 python e0_stored_records.py                       # how much of the error is scale
 python e1d_analyse.py                             # the scale rule on 20 recordings
 python e3_score.py && python e3_policies.py       # the four policies on the 57 maps
+python e6_evaluate.py && python e6_scale_parts.py # both rules in the two other rooms
 ```
 
-The others read the TUM recordings from the folder in the environment variable `TUM_DATA`. The [table of the scripts](technical-report/README.md) names the figure or table that each one belongs to.
+The others read the TUM recordings, or for the scripts `e6_*` the recordings of ICL-NUIM, from the folder in the environment variable `TUM_DATA`. The [table of the scripts](technical-report/README.md) names the figure or table that each one belongs to.
 
 The original scripts in `src/` expect the folder `/workspace/interior-slam`. Set `INTERIOR_SLAM_ROOT` to use another one. [docs/experiment_protocol.md](docs/experiment_protocol.md) gives the order.
 
 ## Limits
 
 - The learned backend was run on two recordings, the scale step on Desk and the room model on Room. The whole chain was tested as one system only on the synthetic demo.
-- All tests of the gate show one office. The thresholds were set by hand and not tested in a second building.
+- The gate was tested in one real office and in two synthetic rooms. A test in a second real building is missing. The thresholds were set by hand.
 - The room model is one box with right angles. Other shapes are outside the model.
 - The gate tests what was seen, not the scale. A complete room with a wrong scale would pass, so both steps are needed.
 - The reference map comes from the same type of depth sensor. No laser scan exists for these recordings.
@@ -248,7 +267,7 @@ The original scripts in `src/` expect the folder `/workspace/interior-slam`. Set
 
 ## Licence, data and citation
 
-The code has the [MIT licence](LICENSE): you may use and change it if you keep the copyright notice. The pictures and tests use the [TUM RGB-D benchmark](https://cvg.cit.tum.de/data/datasets/rgbd-dataset) (Sturm et al., IROS 2012, CC BY 4.0). MASt3R-SLAM is by Murai et al., CVPR 2025. Neither the recordings nor the learned models are part of this repository. The figures with TUM data stay under CC BY 4.0, see [THIRD_PARTY.md](THIRD_PARTY.md).
+The code has the [MIT licence](LICENSE): you may use and change it if you keep the copyright notice. The pictures and tests use the [TUM RGB-D benchmark](https://cvg.cit.tum.de/data/datasets/rgbd-dataset) (Sturm et al., IROS 2012, CC BY 4.0) and [ICL-NUIM](https://www.doc.ic.ac.uk/~ahanda/VaFRIC/iclnuim.html) (Handa et al., ICRA 2014, CC BY 3.0). MASt3R-SLAM is by Murai et al., CVPR 2025. Neither the recordings nor the learned models are part of this repository. The figures with data of these benchmarks stay under their licences, see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 If this work helps you, please cite:
 

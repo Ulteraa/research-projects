@@ -7,7 +7,7 @@ from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation
 
 DATA = os.environ.get("TUM_DATA", "data/tum")
-DEFAULT_K = (525.0, 525.0, 319.5, 239.5)                       # used by all depth steps of the project
+DEFAULT_K = tuple(float(v) for v in os.environ.get("CAMERA_K", "525.0,525.0,319.5,239.5").split(","))          # 525 is used by all depth steps of the project; CAMERA_K is set only for the rooms of ICL-NUIM (E6)
 CALIB_K = {"1": (517.3, 516.5, 318.6, 255.3), "3": (535.4, 539.2, 320.1, 247.6)}   # per-camera values of the data set
 
 

@@ -1,0 +1,95 @@
+[
+ {
+  "seq": "icl_living_0",
+  "kind": "selection",
+  "rule": [
+   "every",
+   20,
+   5
+  ],
+  "keyframes": 76,
+  "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+  "reasons": [
+   "No reliable opposing persistent Y-wall pair."
+  ],
+  "strong": [],
+  "weak": [],
+  "unsupported": [],
+  "envelope": null,
+  "scores": {},
+  "box": null,
+  "forced": [
+   [
+    -1.084643991805659,
+    0.049282607266758496
+   ],
+   [
+    3.813966544045747,
+    0.16596515971416495
+   ],
+   [
+    3.788963139949874,
+    1.2156674173966044
+   ],
+   [
+    -1.1096473959015316,
+    1.098984864949198
+   ]
+  ],
+  "x": [
+   {
+    "coordinate_m": -1.0831628705101988,
+    "support_points": 19326,
+    "vertical_span_m": 1.98,
+    "tangent_span_m": 3.0014221205181535,
+    "occupied_cells": 351,
+    "residual_rmse_m": 0.018494518221905287,
+    "persistent": true
+   },
+   {
+    "coordinate_m": 3.8168371294898056,
+    "support_points": 25654,
+    "vertical_span_m": 1.98,
+    "tangent_span_m": 4.201024236800347,
+    "occupied_cells": 445,
+    "residual_rmse_m": 0.013647644783593333,
+    "persistent": true
+   }
+  ],
+  "y": [
+   {
+    "coordinate_m": 0.07509700584730572,
+    "support_points": 2307,
+    "vertical_span_m": 0.3799999999999999,
+    "tangent_span_m": 2.140498367409764,
+    "occupied_cells": 76,
+    "residual_rmse_m": 0.020667166066135115,
+    "persistent": false
+   },
+   {
+    "coordinate_m": 1.125097005847302,
+    "support_points": 27707,
+    "vertical_span_m": 2.0,
+    "tangent_span_m": 4.520965094492252,
+    "occupied_cells": 484,
+    "residual_rmse_m": 0.02030024982941325,
+    "persistent": true
+   }
+  ],
+  "manhattan": {
+   "angle_rad": 0.02381501687618732,
+   "angle_deg": 1.364499956038363,
+   "concentration": 0.7595414780929703
+  },
+  "floor": {
+   "z_m": -1.3769254232234978,
+   "support_points": 12605,
+   "support_area_m2": 5.180000000000001
+  },
+  "ceiling": {
+   "z_m": 1.11,
+   "support_points": 44283,
+   "support_area_m2": 14.41
+  }
+ }
+]

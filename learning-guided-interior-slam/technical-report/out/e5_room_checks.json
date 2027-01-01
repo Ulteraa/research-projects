@@ -1,0 +1,33 @@
+{
+ "one_point_per_2cm_voxel": {
+  "completeness": {
+   "n": 344495,
+   "median_cm": 7.79653787612915,
+   "within_2cm": 0.1647135662346333,
+   "within_5cm": 0.3720576496030421,
+   "within_10cm": 0.5718399396217652,
+   "beyond_20cm": 0.27204168420441516
+  },
+  "points": 344495
+ },
+ "after_rigid_icp": {
+  "completeness": {
+   "n": 150000,
+   "median_cm": 7.445158809423447,
+   "within_2cm": 0.1835,
+   "within_5cm": 0.38333333333333336,
+   "within_10cm": 0.58662,
+   "beyond_20cm": 0.26353333333333334
+  },
+  "accuracy": {
+   "n": 30000,
+   "median_cm": 2.0739834755659103,
+   "within_2cm": 0.4868,
+   "within_5cm": 0.8018,
+   "within_10cm": 0.9474,
+   "beyond_20cm": 0.010233333333333334
+  },
+  "translation_cm": 3.0778956718666204,
+  "rotation_deg": 0.6951650513970313
+ }
+}

@@ -1,0 +1,6182 @@
+{
+ "recordings": {
+  "icl_living_0": {
+   "maps": 16,
+   "boxes": 0,
+   "right_boxes": 0,
+   "final": 0,
+   "strict": 0,
+   "lowest_iou": null,
+   "fewest_images": null,
+   "size_error_cm": [],
+   "largest_wall_error_cm": null,
+   "standard_selection": {
+    "images": 24,
+    "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+    "reasons": [
+     "No reliable opposing persistent Y-wall pair."
+    ]
+   },
+   "refused_with_box": [],
+   "refused_without_box": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "floor_share_of_boxes": null
+  },
+  "icl_living_1": {
+   "maps": 14,
+   "boxes": 12,
+   "right_boxes": 12,
+   "final": 12,
+   "strict": 6,
+   "lowest_iou": 0.9834325461388048,
+   "fewest_images": 8,
+   "size_error_cm": [
+    3.731079441596119,
+    3.6392936276086196,
+    3.73107944159603,
+    3.6392936276086196,
+    3.73107944159603,
+    3.6392936276086196,
+    3.731079441596208,
+    3.6392936276087084,
+    3.73107944159603,
+    3.6392936276086196,
+    -1.2689205584038632,
+    3.6392936276086196,
+    -1.268920558403952,
+    -1.3607063723912738,
+    3.73107944159603,
+    3.6392936276086196,
+    3.731079441596208,
+    3.6392936276086196,
+    3.73107944159603,
+    3.639293627608531,
+    3.731079441596119,
+    3.6392936276086196,
+    3.73107944159603,
+    3.6392936276087084
+   ],
+   "largest_wall_error_cm": 3.869518269893879,
+   "standard_selection": {
+    "images": 14,
+    "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+    "reasons": []
+   },
+   "refused_with_box": [],
+   "refused_without_box": [
+    "Insufficient vertical surface evidence.",
+    "No reliable opposing persistent X-wall pair."
+   ],
+   "floor_share_of_boxes": [
+    0.3083900226757391,
+    0.3894949494949523
+   ]
+  },
+  "icl_living_2": {
+   "maps": 17,
+   "boxes": 14,
+   "right_boxes": 14,
+   "final": 14,
+   "strict": 14,
+   "lowest_iou": 0.9793010970719878,
+   "fewest_images": 16,
+   "size_error_cm": [
+    3.731079741663912,
+    3.643655706334492,
+    3.731079741663823,
+    3.643655706334492,
+    3.731079741663823,
+    3.643655706334492,
+    3.731079741663823,
+    3.643655706334492,
+    3.731079741663823,
+    3.643655706334492,
+    3.7310797416637342,
+    3.643655706334492,
+    3.7310797416637342,
+    3.643655706334492,
+    3.731079741663823,
+    3.643655706334492,
+    3.731079741663823,
+    3.643655706334492,
+    3.731079741663823,
+    3.643655706334492,
+    3.7310797416637342,
+    3.643655706334492,
+    3.731079741663823,
+    3.6436557063344033,
+    3.731079741663823,
+    3.643655706334492,
+    3.7310797416637342,
+    3.643655706334492
+   ],
+   "largest_wall_error_cm": 4.316415048695088,
+   "standard_selection": {
+    "images": 27,
+    "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+    "reasons": []
+   },
+   "refused_with_box": [],
+   "refused_without_box": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "floor_share_of_boxes": [
+    0.5135353535353548,
+    0.5882828282828299
+   ]
+  },
+  "icl_living_3": {
+   "maps": 19,
+   "boxes": 15,
+   "right_boxes": 15,
+   "final": 0,
+   "strict": 0,
+   "lowest_iou": null,
+   "fewest_images": null,
+   "size_error_cm": [],
+   "largest_wall_error_cm": null,
+   "standard_selection": {
+    "images": 36,
+    "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+    "reasons": [
+     "Floor evidence covers too little of the candidate envelope."
+    ]
+   },
+   "refused_with_box": [
+    "Floor evidence covers too little of the candidate envelope.",
+    "Unsupported perimeter walls: x_max."
+   ],
+   "refused_without_box": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "floor_share_of_boxes": [
+    0.06802721088435391,
+    0.07750979179550632
+   ]
+  },
+  "icl_office_0": {
+   "maps": 16,
+   "boxes": 0,
+   "right_boxes": 0,
+   "final": 0,
+   "strict": 0,
+   "lowest_iou": null,
+   "fewest_images": null,
+   "size_error_cm": [],
+   "largest_wall_error_cm": null,
+   "standard_selection": {
+    "images": 24,
+    "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+    "reasons": [
+     "No reliable opposing persistent Y-wall pair."
+    ]
+   },
+   "refused_with_box": [],
+   "refused_without_box": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "floor_share_of_boxes": null
+  },
+  "icl_office_1": {
+   "maps": 16,
+   "boxes": 13,
+   "right_boxes": 13,
+   "final": 11,
+   "strict": 11,
+   "lowest_iou": 0.9882252902988788,
+   "fewest_images": 13,
+   "size_error_cm": [
+    2.329889446415656,
+    -1.5749522086689005,
+    2.329889446415656,
+    -1.5749522086689005,
+    2.329889446415656,
+    -1.5749522086689005,
+    2.329889446415656,
+    -1.5749522086689893,
+    2.329889446415656,
+    -1.5749522086689893,
+    -2.6701105535842373,
+    -1.5749522086689005,
+    -2.670110553584326,
+    -1.5749522086689893,
+    -2.670110553584415,
+    -1.5749522086689893,
+    2.329889446415745,
+    -1.5749522086689893,
+    2.329889446415656,
+    -1.5749522086690781,
+    -2.670110553584415,
+    -1.574952208669167
+   ],
+   "largest_wall_error_cm": 3.5635907849057347,
+   "standard_selection": {
+    "images": 24,
+    "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+    "reasons": []
+   },
+   "refused_with_box": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "refused_without_box": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "floor_share_of_boxes": [
+    0.1453061224489806,
+    0.1745344602487472
+   ]
+  },
+  "icl_office_2": {
+   "maps": 17,
+   "boxes": 13,
+   "right_boxes": 13,
+   "final": 13,
+   "strict": 11,
+   "lowest_iou": 0.9759470013388635,
+   "fewest_images": 16,
+   "size_error_cm": [
+    2.3291447953060818,
+    -1.5656293664770615,
+    2.3291447953060818,
+    -1.5656293664771503,
+    2.3291447953060818,
+    3.434370633522743,
+    7.329144795306064,
+    3.434370633522832,
+    7.329144795306064,
+    3.4343706335229207,
+    2.3291447953061706,
+    -1.5656293664771503,
+    2.3291447953060818,
+    -1.5656293664771503,
+    -2.6708552046938117,
+    -1.5656293664771503,
+    2.3291447953060818,
+    -1.5656293664771503,
+    2.3291447953060818,
+    -1.5656293664770615,
+    2.3291447953061706,
+    3.4343706335229207,
+    2.3291447953060818,
+    -1.5656293664772392,
+    2.3291447953060818,
+    -1.5656293664771503
+   ],
+   "largest_wall_error_cm": 4.665393338819124,
+   "standard_selection": {
+    "images": 29,
+    "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+    "reasons": []
+   },
+   "refused_with_box": [],
+   "refused_without_box": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "floor_share_of_boxes": [
+    0.5104761904761942,
+    0.6104583247440435
+   ]
+  },
+  "icl_office_3": {
+   "maps": 17,
+   "boxes": 0,
+   "right_boxes": 0,
+   "final": 0,
+   "strict": 0,
+   "lowest_iou": null,
+   "fewest_images": null,
+   "size_error_cm": [],
+   "largest_wall_error_cm": null,
+   "standard_selection": {
+    "images": 27,
+    "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+    "reasons": [
+     "No reliable opposing persistent X-wall pair.",
+     "No reliable opposing persistent Y-wall pair."
+    ]
+   },
+   "refused_with_box": [],
+   "refused_without_box": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "floor_share_of_boxes": null
+  }
+ },
+ "rooms": {
+  "living": {
+   "size_m": [
+    4.912692303491593,
+    4.963623612347398
+   ],
+   "height_m": 2.480000000000002,
+   "maps": 66,
+   "policies": {
+    "always answer": {
+     "maps": 66,
+     "answered": 65,
+     "wrong": 63,
+     "coverage": 0.9848484848484849,
+     "risk": 0.9692307692307692,
+     "median": 0.8337231844685041,
+     "lowest": 0.20572898263019287
+    },
+    "persistent planes": {
+     "maps": 66,
+     "answered": 41,
+     "wrong": 0,
+     "coverage": 0.6212121212121212,
+     "risk": 0.0,
+     "median": 0.9838409520640722,
+     "lowest": 0.9793010970719878
+    },
+    "final rule": {
+     "maps": 66,
+     "answered": 26,
+     "wrong": 0,
+     "coverage": 0.3939393939393939,
+     "risk": 0.0,
+     "median": 0.9807817125153386,
+     "lowest": 0.9793010970719878
+    },
+    "strict rule": {
+     "maps": 66,
+     "answered": 20,
+     "wrong": 0,
+     "coverage": 0.30303030303030304,
+     "risk": 0.0,
+     "median": 0.9804759432847135,
+     "lowest": 0.9793010970719878
+    },
+    "four strong walls": {
+     "maps": 66,
+     "answered": 32,
+     "wrong": 0,
+     "coverage": 0.48484848484848486,
+     "risk": 0.0,
+     "median": 0.9835989409222449,
+     "lowest": 0.9793010970719878
+    }
+   },
+   "boxes": 41,
+   "wrong": 0,
+   "too_small": 0,
+   "too_large": 0,
+   "random_order": 0.0,
+   "order": {
+    "weakest wall": {
+     "coverage": [
+      0.015151515151515152,
+      0.030303030303030304,
+      0.045454545454545456,
+      0.06060606060606061,
+      0.07575757575757576,
+      0.09090909090909091,
+      0.10606060606060606,
+      0.12121212121212122,
+      0.13636363636363635,
+      0.15151515151515152,
+      0.16666666666666666,
+      0.18181818181818182,
+      0.19696969696969696,
+      0.21212121212121213,
+      0.22727272727272727,
+      0.24242424242424243,
+      0.25757575757575757,
+      0.2727272727272727,
+      0.2878787878787879,
+      0.30303030303030304,
+      0.3181818181818182,
+      0.3333333333333333,
+      0.3484848484848485,
+      0.36363636363636365,
+      0.3787878787878788,
+      0.3939393939393939,
+      0.4090909090909091,
+      0.42424242424242425,
+      0.4393939393939394,
+      0.45454545454545453,
+      0.4696969696969697,
+      0.48484848484848486,
+      0.5,
+      0.5151515151515151,
+      0.5303030303030303,
+      0.5454545454545454,
+      0.5606060606060606,
+      0.5757575757575758,
+      0.5909090909090909,
+      0.6060606060606061,
+      0.6212121212121212
+     ],
+     "risk": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean_risk": 0.0,
+     "right_before_first_wrong": 41
+    },
+    "number of images": {
+     "coverage": [
+      0.015151515151515152,
+      0.030303030303030304,
+      0.045454545454545456,
+      0.06060606060606061,
+      0.07575757575757576,
+      0.09090909090909091,
+      0.10606060606060606,
+      0.12121212121212122,
+      0.13636363636363635,
+      0.15151515151515152,
+      0.16666666666666666,
+      0.18181818181818182,
+      0.19696969696969696,
+      0.21212121212121213,
+      0.22727272727272727,
+      0.24242424242424243,
+      0.25757575757575757,
+      0.2727272727272727,
+      0.2878787878787879,
+      0.30303030303030304,
+      0.3181818181818182,
+      0.3333333333333333,
+      0.3484848484848485,
+      0.36363636363636365,
+      0.3787878787878788,
+      0.3939393939393939,
+      0.4090909090909091,
+      0.42424242424242425,
+      0.4393939393939394,
+      0.45454545454545453,
+      0.4696969696969697,
+      0.48484848484848486,
+      0.5,
+      0.5151515151515151,
+      0.5303030303030303,
+      0.5454545454545454,
+      0.5606060606060606,
+      0.5757575757575758,
+      0.5909090909090909,
+      0.6060606060606061,
+      0.6212121212121212
+     ],
+     "risk": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean_risk": 0.0,
+     "right_before_first_wrong": 41
+    },
+    "share of the floor": {
+     "coverage": [
+      0.015151515151515152,
+      0.030303030303030304,
+      0.045454545454545456,
+      0.06060606060606061,
+      0.07575757575757576,
+      0.09090909090909091,
+      0.10606060606060606,
+      0.12121212121212122,
+      0.13636363636363635,
+      0.15151515151515152,
+      0.16666666666666666,
+      0.18181818181818182,
+      0.19696969696969696,
+      0.21212121212121213,
+      0.22727272727272727,
+      0.24242424242424243,
+      0.25757575757575757,
+      0.2727272727272727,
+      0.2878787878787879,
+      0.30303030303030304,
+      0.3181818181818182,
+      0.3333333333333333,
+      0.3484848484848485,
+      0.36363636363636365,
+      0.3787878787878788,
+      0.3939393939393939,
+      0.4090909090909091,
+      0.42424242424242425,
+      0.4393939393939394,
+      0.45454545454545453,
+      0.4696969696969697,
+      0.48484848484848486,
+      0.5,
+      0.5151515151515151,
+      0.5303030303030303,
+      0.5454545454545454,
+      0.5606060606060606,
+      0.5757575757575758,
+      0.5909090909090909,
+      0.6060606060606061,
+      0.6212121212121212
+     ],
+     "risk": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean_risk": 0.0,
+     "right_before_first_wrong": 41
+    }
+   },
+   "limits": [
+    {
+     "limit": 0.15,
+     "answers": 41,
+     "wrong": 0
+    },
+    {
+     "limit": 0.2,
+     "answers": 41,
+     "wrong": 0
+    },
+    {
+     "limit": 0.25,
+     "answers": 41,
+     "wrong": 0
+    },
+    {
+     "limit": 0.3,
+     "answers": 41,
+     "wrong": 0
+    },
+    {
+     "limit": 0.35,
+     "answers": 40,
+     "wrong": 0
+    },
+    {
+     "limit": 0.4,
+     "answers": 40,
+     "wrong": 0
+    },
+    {
+     "limit": 0.45,
+     "answers": 40,
+     "wrong": 0
+    },
+    {
+     "limit": 0.5,
+     "answers": 40,
+     "wrong": 0
+    },
+    {
+     "limit": 0.55,
+     "answers": 40,
+     "wrong": 0
+    },
+    {
+     "limit": 0.6,
+     "answers": 40,
+     "wrong": 0
+    },
+    {
+     "limit": 0.65,
+     "answers": 39,
+     "wrong": 0
+    },
+    {
+     "limit": 0.7,
+     "answers": 38,
+     "wrong": 0
+    },
+    {
+     "limit": 0.75,
+     "answers": 14,
+     "wrong": 0
+    },
+    {
+     "limit": 0.8,
+     "answers": 0,
+     "wrong": 0
+    },
+    {
+     "limit": 0.85,
+     "answers": 0,
+     "wrong": 0
+    },
+    {
+     "limit": 0.9,
+     "answers": 0,
+     "wrong": 0
+    }
+   ],
+   "sign": {
+    "wrong_with_sign": 0,
+    "wrong": 0,
+    "right_with_sign": 0,
+    "right": 41,
+    "wall_too_far_inside": 0,
+    "inside_with_sign": 0,
+    "wall_too_far_outside": 0,
+    "outside_with_sign": 0,
+    "right_after_moving": 41,
+    "repaired": 0,
+    "broken": 0,
+    "final_wrong_with_sign": 0,
+    "final_right_with_sign": 0,
+    "moved_walls": 0
+   },
+   "strong_but_not_final": 12,
+   "refusals": {
+    "Floor evidence": 15,
+    "Unsupported perimeter": 1,
+    "X-wall pair": 10,
+    "Y-wall pair": 22,
+    "ceiling": 0,
+    "vertical surface": 1
+   }
+  },
+  "office": {
+   "size_m": [
+    4.976713717970189,
+    7.365754853478181
+   ],
+   "height_m": 2.380000000000002,
+   "maps": 66,
+   "policies": {
+    "always answer": {
+     "maps": 66,
+     "answered": 66,
+     "wrong": 15,
+     "coverage": 1.0,
+     "risk": 0.22727272727272727,
+     "median": 0.9886080540125886,
+     "lowest": 0.08526282386995053
+    },
+    "persistent planes": {
+     "maps": 66,
+     "answered": 26,
+     "wrong": 0,
+     "coverage": 0.3939393939393939,
+     "risk": 0.0,
+     "median": 0.9886546713155807,
+     "lowest": 0.9759470013388635
+    },
+    "final rule": {
+     "maps": 66,
+     "answered": 24,
+     "wrong": 0,
+     "coverage": 0.36363636363636365,
+     "risk": 0.0,
+     "median": 0.9886080540125886,
+     "lowest": 0.9759470013388635
+    },
+    "strict rule": {
+     "maps": 66,
+     "answered": 22,
+     "wrong": 0,
+     "coverage": 0.3333333333333333,
+     "risk": 0.0,
+     "median": 0.9886546713155807,
+     "lowest": 0.9759470013388635
+    },
+    "four strong walls": {
+     "maps": 66,
+     "answered": 24,
+     "wrong": 0,
+     "coverage": 0.36363636363636365,
+     "risk": 0.0,
+     "median": 0.9886700749768338,
+     "lowest": 0.9759470013388635
+    }
+   },
+   "boxes": 26,
+   "wrong": 0,
+   "too_small": 0,
+   "too_large": 0,
+   "random_order": 0.0,
+   "order": {
+    "weakest wall": {
+     "coverage": [
+      0.015151515151515152,
+      0.030303030303030304,
+      0.045454545454545456,
+      0.06060606060606061,
+      0.07575757575757576,
+      0.09090909090909091,
+      0.10606060606060606,
+      0.12121212121212122,
+      0.13636363636363635,
+      0.15151515151515152,
+      0.16666666666666666,
+      0.18181818181818182,
+      0.19696969696969696,
+      0.21212121212121213,
+      0.22727272727272727,
+      0.24242424242424243,
+      0.25757575757575757,
+      0.2727272727272727,
+      0.2878787878787879,
+      0.30303030303030304,
+      0.3181818181818182,
+      0.3333333333333333,
+      0.3484848484848485,
+      0.36363636363636365,
+      0.3787878787878788,
+      0.3939393939393939
+     ],
+     "risk": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean_risk": 0.0,
+     "right_before_first_wrong": 26
+    },
+    "number of images": {
+     "coverage": [
+      0.015151515151515152,
+      0.030303030303030304,
+      0.045454545454545456,
+      0.06060606060606061,
+      0.07575757575757576,
+      0.09090909090909091,
+      0.10606060606060606,
+      0.12121212121212122,
+      0.13636363636363635,
+      0.15151515151515152,
+      0.16666666666666666,
+      0.18181818181818182,
+      0.19696969696969696,
+      0.21212121212121213,
+      0.22727272727272727,
+      0.24242424242424243,
+      0.25757575757575757,
+      0.2727272727272727,
+      0.2878787878787879,
+      0.30303030303030304,
+      0.3181818181818182,
+      0.3333333333333333,
+      0.3484848484848485,
+      0.36363636363636365,
+      0.3787878787878788,
+      0.3939393939393939
+     ],
+     "risk": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean_risk": 0.0,
+     "right_before_first_wrong": 26
+    },
+    "share of the floor": {
+     "coverage": [
+      0.015151515151515152,
+      0.030303030303030304,
+      0.045454545454545456,
+      0.06060606060606061,
+      0.07575757575757576,
+      0.09090909090909091,
+      0.10606060606060606,
+      0.12121212121212122,
+      0.13636363636363635,
+      0.15151515151515152,
+      0.16666666666666666,
+      0.18181818181818182,
+      0.19696969696969696,
+      0.21212121212121213,
+      0.22727272727272727,
+      0.24242424242424243,
+      0.25757575757575757,
+      0.2727272727272727,
+      0.2878787878787879,
+      0.30303030303030304,
+      0.3181818181818182,
+      0.3333333333333333,
+      0.3484848484848485,
+      0.36363636363636365,
+      0.3787878787878788,
+      0.3939393939393939
+     ],
+     "risk": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mean_risk": 0.0,
+     "right_before_first_wrong": 26
+    }
+   },
+   "limits": [
+    {
+     "limit": 0.15,
+     "answers": 26,
+     "wrong": 0
+    },
+    {
+     "limit": 0.2,
+     "answers": 26,
+     "wrong": 0
+    },
+    {
+     "limit": 0.25,
+     "answers": 24,
+     "wrong": 0
+    },
+    {
+     "limit": 0.3,
+     "answers": 24,
+     "wrong": 0
+    },
+    {
+     "limit": 0.35,
+     "answers": 24,
+     "wrong": 0
+    },
+    {
+     "limit": 0.4,
+     "answers": 24,
+     "wrong": 0
+    },
+    {
+     "limit": 0.45,
+     "answers": 23,
+     "wrong": 0
+    },
+    {
+     "limit": 0.5,
+     "answers": 23,
+     "wrong": 0
+    },
+    {
+     "limit": 0.55,
+     "answers": 20,
+     "wrong": 0
+    },
+    {
+     "limit": 0.6,
+     "answers": 18,
+     "wrong": 0
+    },
+    {
+     "limit": 0.65,
+     "answers": 14,
+     "wrong": 0
+    },
+    {
+     "limit": 0.7,
+     "answers": 13,
+     "wrong": 0
+    },
+    {
+     "limit": 0.75,
+     "answers": 10,
+     "wrong": 0
+    },
+    {
+     "limit": 0.8,
+     "answers": 3,
+     "wrong": 0
+    },
+    {
+     "limit": 0.85,
+     "answers": 3,
+     "wrong": 0
+    },
+    {
+     "limit": 0.9,
+     "answers": 1,
+     "wrong": 0
+    }
+   ],
+   "sign": {
+    "wrong_with_sign": 0,
+    "wrong": 0,
+    "right_with_sign": 0,
+    "right": 26,
+    "wall_too_far_inside": 0,
+    "inside_with_sign": 0,
+    "wall_too_far_outside": 0,
+    "outside_with_sign": 0,
+    "right_after_moving": 26,
+    "repaired": 0,
+    "broken": 0,
+    "final_wrong_with_sign": 0,
+    "final_right_with_sign": 0,
+    "moved_walls": 0
+   },
+   "strong_but_not_final": 2,
+   "refusals": {
+    "Floor evidence": 2,
+    "Unsupported perimeter": 0,
+    "X-wall pair": 21,
+    "Y-wall pair": 37,
+    "ceiling": 0,
+    "vertical surface": 0
+   }
+  }
+ },
+ "both": {
+  "maps": 132,
+  "policies": {
+   "always answer": {
+    "maps": 132,
+    "answered": 131,
+    "wrong": 78,
+    "coverage": 0.9924242424242424,
+    "risk": 0.5954198473282443,
+    "median": 0.8383789004924087,
+    "lowest": 0.08526282386995053
+   },
+   "persistent planes": {
+    "maps": 132,
+    "answered": 67,
+    "wrong": 0,
+    "coverage": 0.5075757575757576,
+    "risk": 0.0,
+    "median": 0.9882252902988788,
+    "lowest": 0.9759470013388635
+   },
+   "final rule": {
+    "maps": 132,
+    "answered": 50,
+    "wrong": 0,
+    "coverage": 0.3787878787878788,
+    "risk": 0.0,
+    "median": 0.9838614921342279,
+    "lowest": 0.9759470013388635
+   },
+   "strict rule": {
+    "maps": 132,
+    "answered": 42,
+    "wrong": 0,
+    "coverage": 0.3181818181818182,
+    "risk": 0.0,
+    "median": 0.983652047174124,
+    "lowest": 0.9759470013388635
+   },
+   "four strong walls": {
+    "maps": 132,
+    "answered": 56,
+    "wrong": 0,
+    "coverage": 0.42424242424242425,
+    "risk": 0.0,
+    "median": 0.9882262176499463,
+    "lowest": 0.9759470013388635
+   }
+  },
+  "boxes": 67,
+  "wrong": 0,
+  "too_small": 0,
+  "too_large": 0,
+  "random_order": 0.0,
+  "order": {
+   "weakest wall": {
+    "coverage": [
+     0.007575757575757576,
+     0.015151515151515152,
+     0.022727272727272728,
+     0.030303030303030304,
+     0.03787878787878788,
+     0.045454545454545456,
+     0.05303030303030303,
+     0.06060606060606061,
+     0.06818181818181818,
+     0.07575757575757576,
+     0.08333333333333333,
+     0.09090909090909091,
+     0.09848484848484848,
+     0.10606060606060606,
+     0.11363636363636363,
+     0.12121212121212122,
+     0.12878787878787878,
+     0.13636363636363635,
+     0.14393939393939395,
+     0.15151515151515152,
+     0.1590909090909091,
+     0.16666666666666666,
+     0.17424242424242425,
+     0.18181818181818182,
+     0.1893939393939394,
+     0.19696969696969696,
+     0.20454545454545456,
+     0.21212121212121213,
+     0.2196969696969697,
+     0.22727272727272727,
+     0.23484848484848486,
+     0.24242424242424243,
+     0.25,
+     0.25757575757575757,
+     0.26515151515151514,
+     0.2727272727272727,
+     0.2803030303030303,
+     0.2878787878787879,
+     0.29545454545454547,
+     0.30303030303030304,
+     0.3106060606060606,
+     0.3181818181818182,
+     0.32575757575757575,
+     0.3333333333333333,
+     0.3409090909090909,
+     0.3484848484848485,
+     0.3560606060606061,
+     0.36363636363636365,
+     0.3712121212121212,
+     0.3787878787878788,
+     0.38636363636363635,
+     0.3939393939393939,
+     0.4015151515151515,
+     0.4090909090909091,
+     0.4166666666666667,
+     0.42424242424242425,
+     0.4318181818181818,
+     0.4393939393939394,
+     0.44696969696969696,
+     0.45454545454545453,
+     0.4621212121212121,
+     0.4696969696969697,
+     0.4772727272727273,
+     0.48484848484848486,
+     0.49242424242424243,
+     0.5,
+     0.5075757575757576
+    ],
+    "risk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean_risk": 0.0,
+    "right_before_first_wrong": 67
+   },
+   "number of images": {
+    "coverage": [
+     0.007575757575757576,
+     0.015151515151515152,
+     0.022727272727272728,
+     0.030303030303030304,
+     0.03787878787878788,
+     0.045454545454545456,
+     0.05303030303030303,
+     0.06060606060606061,
+     0.06818181818181818,
+     0.07575757575757576,
+     0.08333333333333333,
+     0.09090909090909091,
+     0.09848484848484848,
+     0.10606060606060606,
+     0.11363636363636363,
+     0.12121212121212122,
+     0.12878787878787878,
+     0.13636363636363635,
+     0.14393939393939395,
+     0.15151515151515152,
+     0.1590909090909091,
+     0.16666666666666666,
+     0.17424242424242425,
+     0.18181818181818182,
+     0.1893939393939394,
+     0.19696969696969696,
+     0.20454545454545456,
+     0.21212121212121213,
+     0.2196969696969697,
+     0.22727272727272727,
+     0.23484848484848486,
+     0.24242424242424243,
+     0.25,
+     0.25757575757575757,
+     0.26515151515151514,
+     0.2727272727272727,
+     0.2803030303030303,
+     0.2878787878787879,
+     0.29545454545454547,
+     0.30303030303030304,
+     0.3106060606060606,
+     0.3181818181818182,
+     0.32575757575757575,
+     0.3333333333333333,
+     0.3409090909090909,
+     0.3484848484848485,
+     0.3560606060606061,
+     0.36363636363636365,
+     0.3712121212121212,
+     0.3787878787878788,
+     0.38636363636363635,
+     0.3939393939393939,
+     0.4015151515151515,
+     0.4090909090909091,
+     0.4166666666666667,
+     0.42424242424242425,
+     0.4318181818181818,
+     0.4393939393939394,
+     0.44696969696969696,
+     0.45454545454545453,
+     0.4621212121212121,
+     0.4696969696969697,
+     0.4772727272727273,
+     0.48484848484848486,
+     0.49242424242424243,
+     0.5,
+     0.5075757575757576
+    ],
+    "risk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean_risk": 0.0,
+    "right_before_first_wrong": 67
+   },
+   "share of the floor": {
+    "coverage": [
+     0.007575757575757576,
+     0.015151515151515152,
+     0.022727272727272728,
+     0.030303030303030304,
+     0.03787878787878788,
+     0.045454545454545456,
+     0.05303030303030303,
+     0.06060606060606061,
+     0.06818181818181818,
+     0.07575757575757576,
+     0.08333333333333333,
+     0.09090909090909091,
+     0.09848484848484848,
+     0.10606060606060606,
+     0.11363636363636363,
+     0.12121212121212122,
+     0.12878787878787878,
+     0.13636363636363635,
+     0.14393939393939395,
+     0.15151515151515152,
+     0.1590909090909091,
+     0.16666666666666666,
+     0.17424242424242425,
+     0.18181818181818182,
+     0.1893939393939394,
+     0.19696969696969696,
+     0.20454545454545456,
+     0.21212121212121213,
+     0.2196969696969697,
+     0.22727272727272727,
+     0.23484848484848486,
+     0.24242424242424243,
+     0.25,
+     0.25757575757575757,
+     0.26515151515151514,
+     0.2727272727272727,
+     0.2803030303030303,
+     0.2878787878787879,
+     0.29545454545454547,
+     0.30303030303030304,
+     0.3106060606060606,
+     0.3181818181818182,
+     0.32575757575757575,
+     0.3333333333333333,
+     0.3409090909090909,
+     0.3484848484848485,
+     0.3560606060606061,
+     0.36363636363636365,
+     0.3712121212121212,
+     0.3787878787878788,
+     0.38636363636363635,
+     0.3939393939393939,
+     0.4015151515151515,
+     0.4090909090909091,
+     0.4166666666666667,
+     0.42424242424242425,
+     0.4318181818181818,
+     0.4393939393939394,
+     0.44696969696969696,
+     0.45454545454545453,
+     0.4621212121212121,
+     0.4696969696969697,
+     0.4772727272727273,
+     0.48484848484848486,
+     0.49242424242424243,
+     0.5,
+     0.5075757575757576
+    ],
+    "risk": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean_risk": 0.0,
+    "right_before_first_wrong": 67
+   }
+  },
+  "limits": [
+   {
+    "limit": 0.15,
+    "answers": 67,
+    "wrong": 0
+   },
+   {
+    "limit": 0.2,
+    "answers": 67,
+    "wrong": 0
+   },
+   {
+    "limit": 0.25,
+    "answers": 65,
+    "wrong": 0
+   },
+   {
+    "limit": 0.3,
+    "answers": 65,
+    "wrong": 0
+   },
+   {
+    "limit": 0.35,
+    "answers": 64,
+    "wrong": 0
+   },
+   {
+    "limit": 0.4,
+    "answers": 64,
+    "wrong": 0
+   },
+   {
+    "limit": 0.45,
+    "answers": 63,
+    "wrong": 0
+   },
+   {
+    "limit": 0.5,
+    "answers": 63,
+    "wrong": 0
+   },
+   {
+    "limit": 0.55,
+    "answers": 60,
+    "wrong": 0
+   },
+   {
+    "limit": 0.6,
+    "answers": 58,
+    "wrong": 0
+   },
+   {
+    "limit": 0.65,
+    "answers": 53,
+    "wrong": 0
+   },
+   {
+    "limit": 0.7,
+    "answers": 51,
+    "wrong": 0
+   },
+   {
+    "limit": 0.75,
+    "answers": 24,
+    "wrong": 0
+   },
+   {
+    "limit": 0.8,
+    "answers": 3,
+    "wrong": 0
+   },
+   {
+    "limit": 0.85,
+    "answers": 3,
+    "wrong": 0
+   },
+   {
+    "limit": 0.9,
+    "answers": 1,
+    "wrong": 0
+   }
+  ],
+  "sign": {
+   "wrong_with_sign": 0,
+   "wrong": 0,
+   "right_with_sign": 0,
+   "right": 67,
+   "wall_too_far_inside": 0,
+   "inside_with_sign": 0,
+   "wall_too_far_outside": 0,
+   "outside_with_sign": 0,
+   "right_after_moving": 67,
+   "repaired": 0,
+   "broken": 0,
+   "final_wrong_with_sign": 0,
+   "final_right_with_sign": 0,
+   "moved_walls": 0
+  },
+  "strong_but_not_final": 14,
+  "refusals": {
+   "Floor evidence": 17,
+   "Unsupported perimeter": 1,
+   "X-wall pair": 31,
+   "Y-wall pair": 59,
+   "ceiling": 0,
+   "vertical surface": 1
+  }
+ },
+ "rows": [
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.2,
+    15
+   ],
+   "keyframes": 47,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.20933530307987028,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.25,
+    20
+   ],
+   "keyframes": 34,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21088363023402412,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    15
+   ],
+   "keyframes": 50,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21060666892575194,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    40,
+    20
+   ],
+   "keyframes": 38,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21030405080773756,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.35,
+    30
+   ],
+   "keyframes": 23,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2149200269790224,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.4,
+    35
+   ],
+   "keyframes": 18,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21318614718228146,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.5,
+    40
+   ],
+   "keyframes": 12,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.20572898263019287,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    15,
+    0
+   ],
+   "keyframes": 101,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21054238723469376,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    20,
+    5
+   ],
+   "keyframes": 76,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2068758503968941,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    25,
+    10
+   ],
+   "keyframes": 60,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21054743596515726,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    0
+   ],
+   "keyframes": 51,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21047805868318148,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 5,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2143056915733515,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 10,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.20780094689820366,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 15,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.20714737688191495,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 20,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21311070598946466,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_0",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 24,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2109867187220034,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.2,
+    15
+   ],
+   "keyframes": 25,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.8339157425662915,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9838409520640722,
+   "area_ratio": 1.0149824182385898,
+   "iou_repaired": 0.9838409520640722,
+   "strongest": 0.2023070097604259,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.2023070097604259,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9109311734745456,
+     "chosen_to_reference_wall_m": -0.01093117347454875,
+     "support": 3648,
+     "chosen_support": 18032,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.6001285531882583
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0006337017973510051,
+    "x_max": 0.03676088411962386,
+    "y_min": 0.01093117347454875,
+    "y_max": 0.025546338715958933
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.3381818181818206,
+   "size_error_m": [
+    0.03731079441596119,
+    0.036392936276086196
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.25,
+    20
+   ],
+   "keyframes": 19,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.8340946573666214,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9838820322043836,
+   "area_ratio": 1.0149824182385896,
+   "iou_repaired": 0.9838820322043836,
+   "strongest": 0.18922536389493055,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.18922536389493055,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9102666447478036,
+     "chosen_to_reference_wall_m": -0.010266644747806808,
+     "support": 3393,
+     "chosen_support": 17931,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.6004555419289759
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0035041269517868123,
+    "x_max": 0.03392539914211312,
+    "y_min": 0.010266644747806808,
+    "y_max": 0.026246153754728663
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.33494949494949733,
+   "size_error_m": [
+    0.0373107944159603,
+    0.036392936276086196
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    15
+   ],
+   "keyframes": 32,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.8339731334520493,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9836630351386392,
+   "area_ratio": 1.0149824182385896,
+   "iou_repaired": 0.9836630351386392,
+   "strongest": 0.22167487684729065,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.22167487684729065,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9088360359522429,
+     "chosen_to_reference_wall_m": -0.008836035952246135,
+     "support": 3960,
+     "chosen_support": 17864,
+     "height_seen_m": 0.677239451221585,
+     "length_seen_m": 1.6201881731380052
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.002068834267372921,
+    "x_max": 0.0353491562282926,
+    "y_min": 0.008836035952246135,
+    "y_max": 0.027665112376229983
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.38222222222222496,
+   "size_error_m": [
+    0.0373107944159603,
+    0.036392936276086196
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    40,
+    20
+   ],
+   "keyframes": 24,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8340212235239779,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9837531314535087,
+   "area_ratio": 1.0149824182385898,
+   "iou_repaired": 0.9837531314535087,
+   "strongest": 0.2129848229342327,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.2129848229342327,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9090359778109018,
+     "chosen_to_reference_wall_m": -0.009035977810905038,
+     "support": 3789,
+     "chosen_support": 17790,
+     "height_seen_m": 0.6797093824540551,
+     "length_seen_m": 1.6202390207213266
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.002331841787281075,
+    "x_max": 0.035083996364666525,
+    "y_min": 0.009035977810905038,
+    "y_max": 0.02746299682520803
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.3668686868686895,
+   "size_error_m": [
+    0.03731079441596208,
+    0.036392936276087084
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.35,
+    30
+   ],
+   "keyframes": 13,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.8340475714813568,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9840892035310811,
+   "area_ratio": 1.0149824182385894,
+   "iou_repaired": 0.9840892035310811,
+   "strongest": 0.1896788990825688,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.1896788990825688,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9140461109262166,
+     "chosen_to_reference_wall_m": -0.014046110926219768,
+     "support": 3308,
+     "chosen_support": 17440,
+     "height_seen_m": 0.6757527152296966,
+     "length_seen_m": 1.6106840415513901
+    }
+   },
+   "wall_error_m": {
+    "x_min": 7.503237413253316e-05,
+    "x_max": 0.03729047020150489,
+    "y_min": 0.014046110926219768,
+    "y_max": 0.022402032625866458
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.32444444444444676,
+   "size_error_m": [
+    0.0373107944159603,
+    0.036392936276086196
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.4,
+    35
+   ],
+   "keyframes": 10,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.8379353870541087,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9882299028810119,
+   "area_ratio": 1.004730070579614,
+   "iou_repaired": 0.9882299028810119,
+   "strongest": 0.17949019838700184,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.17949019838700184,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9152061949334023,
+     "chosen_to_reference_wall_m": -0.01520619493340547,
+     "support": 3049,
+     "chosen_support": 16987,
+     "height_seen_m": 0.66,
+     "length_seen_m": 1.5804474495285241
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0028365222014516966,
+    "x_max": -0.015454204984352238,
+    "y_min": 0.015206194933406358,
+    "y_max": 0.021258927795675286
+   },
+   "weakest_wall": 0.6176470588235294,
+   "floor_share": 0.32653061224490026,
+   "size_error_m": [
+    -0.012689205584038632,
+    0.036392936276086196
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.5,
+    40
+   ],
+   "keyframes": 8,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.8391758997454342,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9896248698632618,
+   "area_ratio": 0.9946827698738177,
+   "iou_repaired": 0.9896248698632618,
+   "strongest": 0.21096693177061532,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.21096693177061532,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9246608960456477,
+     "chosen_to_reference_wall_m": 0.02533910395434802,
+     "support": 3024,
+     "chosen_support": 14334,
+     "height_seen_m": 0.66,
+     "length_seen_m": 1.5998987015263166
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.011147991401443402,
+    "x_max": -0.0015251129145319453,
+    "y_min": -0.02533910395434802,
+    "y_max": 0.011748345254647102
+   },
+   "weakest_wall": 0.7575757575757576,
+   "floor_share": 0.3083900226757391,
+   "size_error_m": [
+    -0.01268920558403952,
+    -0.013607063723912738
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    15,
+    0
+   ],
+   "keyframes": 65,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8337627792876655,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9834325461388048,
+   "area_ratio": 1.0149824182385894,
+   "iou_repaired": 0.9834325461388048,
+   "strongest": 0.23926487747957992,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.23926487747957992,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9081009601627485,
+     "chosen_to_reference_wall_m": -0.008100960162751747,
+     "support": 4101,
+     "chosen_support": 17140,
+     "height_seen_m": 0.688921861139294,
+     "length_seen_m": 1.6307369818210946
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.000169433787842177,
+    "x_max": 0.03756851539877015,
+    "y_min": 0.008100960162751747,
+    "y_max": 0.028381092091776333
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.3894949494949523,
+   "size_error_m": [
+    0.0373107944159603,
+    0.036392936276086196
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    20,
+    5
+   ],
+   "keyframes": 48,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8337093469559046,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9835527882343608,
+   "area_ratio": 1.0149824182385896,
+   "iou_repaired": 0.9835527882343608,
+   "strongest": 0.23230291886922547,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.23230291886922547,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9092868943312196,
+     "chosen_to_reference_wall_m": -0.009286894331222761,
+     "support": 4043,
+     "chosen_support": 17404,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.6228297018282274
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.0013154976031177767,
+    "x_max": 0.03869518269893879,
+    "y_min": 0.009286894331222761,
+    "y_max": 0.027175570438389057
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.38020202020202293,
+   "size_error_m": [
+    0.03731079441596208,
+    0.036392936276086196
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    25,
+    10
+   ],
+   "keyframes": 39,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8338247576885564,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.983645093610129,
+   "area_ratio": 1.0149824182385896,
+   "iou_repaired": 0.983645093610129,
+   "strongest": 0.22796956620486034,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.22796956620486034,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9090883810686172,
+     "chosen_to_reference_wall_m": -0.009088381068620421,
+     "support": 4015,
+     "chosen_support": 17612,
+     "height_seen_m": 0.6798903405900648,
+     "length_seen_m": 1.621591615988664
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.00022517381726006036,
+    "x_max": 0.03761379643938412,
+    "y_min": 0.009088381068620421,
+    "y_max": 0.02738310906683547
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.38707070707070984,
+   "size_error_m": [
+    0.0373107944159603,
+    0.03639293627608531
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    0
+   ],
+   "keyframes": 33,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8338721675690134,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9836590007381191,
+   "area_ratio": 1.0149824182385898,
+   "iou_repaired": 0.9836590007381191,
+   "strongest": 0.22027356830694136,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.22027356830694136,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9089307639228155,
+     "chosen_to_reference_wall_m": -0.008930763922818663,
+     "support": 3881,
+     "chosen_support": 17619,
+     "height_seen_m": 0.6797389241022255,
+     "length_seen_m": 1.620128189917879
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0003888409748462607,
+    "x_max": 0.037006755578472994,
+    "y_min": 0.008930763922818663,
+    "y_max": 0.027547768873362077
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.384242424242427,
+   "size_error_m": [
+    0.03731079441596119,
+    0.036392936276086196
+   ]
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 5,
+   "decision": "ABSTAIN_ERROR",
+   "reasons": [
+    "Insufficient vertical surface evidence."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": null,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 10,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.8340065067409542,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_1",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 14,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8341923358245106,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9839976236773583,
+   "area_ratio": 1.0149824182385896,
+   "iou_repaired": 0.9839976236773583,
+   "strongest": 0.20149870191173,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.20149870191173,
+     "further_outside_m": 0.8999999999999968,
+     "to_reference_wall_m": -0.9109282419862401,
+     "chosen_to_reference_wall_m": -0.010928241986243314,
+     "support": 3415,
+     "chosen_support": 16948,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.5804240044603024
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.00493254548945643,
+    "x_max": 0.03251085131773657,
+    "y_min": 0.010928241986243314,
+    "y_max": 0.025598565309397525
+   },
+   "weakest_wall": 0.7272727272727273,
+   "floor_share": 0.3543434343434369,
+   "size_error_m": [
+    0.0373107944159603,
+    0.036392936276087084
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.2,
+    15
+   ],
+   "keyframes": 43,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.833279337311132,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9804030438392046,
+   "area_ratio": 1.0149913387380982,
+   "iou_repaired": 0.9804030438392046,
+   "strongest": 0.24522112169579208,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.24522112169579208,
+     "further_outside_m": 0.8999999999999972,
+     "to_reference_wall_m": -0.8964633166104523,
+     "chosen_to_reference_wall_m": 0.0035366833895449368,
+     "support": 3887,
+     "chosen_support": 15851,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.6808677419085873
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.0006262273607189339,
+    "x_max": 0.038097670047362975,
+    "y_min": -0.0035366833895444927,
+    "y_max": 0.04013532732162561
+   },
+   "weakest_wall": 0.6764705882352942,
+   "floor_share": 0.5773737373737389,
+   "size_error_m": [
+    0.03731079741663912,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.25,
+    20
+   ],
+   "keyframes": 34,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.833364926500416,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9804185340461581,
+   "area_ratio": 1.014991338738098,
+   "iou_repaired": 0.9804185340461581,
+   "strongest": 0.24074195882391633,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.24074195882391633,
+     "further_outside_m": 0.8999999999999964,
+     "to_reference_wall_m": -0.8963853350337798,
+     "chosen_to_reference_wall_m": 0.003614664966216541,
+     "support": 3660,
+     "chosen_support": 15203,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.6609623714990787
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.00031753028898684477,
+    "x_max": 0.03716701596302663,
+    "y_min": -0.003614664966216541,
+    "y_max": 0.04022653928080833
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5761616161616177,
+   "size_error_m": [
+    0.03731079741663823,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    15
+   ],
+   "keyframes": 29,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8337231844685041,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9800502380390019,
+   "area_ratio": 1.014991338738098,
+   "iou_repaired": 0.9800502380390019,
+   "strongest": 0.24245817876391124,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.24245817876391124,
+     "further_outside_m": 0.8999999999999964,
+     "to_reference_wall_m": -0.895634595448012,
+     "chosen_to_reference_wall_m": 0.004365404551984309,
+     "support": 3464,
+     "chosen_support": 14287,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.647398373079739
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.006941082750739902,
+    "x_max": 0.03067765932566413,
+    "y_min": -0.004365404551984309,
+    "y_max": 0.04111278786963002
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5696969696969713,
+   "size_error_m": [
+    0.03731079741663823,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    40,
+    20
+   ],
+   "keyframes": 22,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8337733310698987,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9800830126024229,
+   "area_ratio": 1.014991338738098,
+   "iou_repaired": 0.9800830126024229,
+   "strongest": 0.23789520229935884,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.23789520229935884,
+     "further_outside_m": 0.8999999999999972,
+     "to_reference_wall_m": -0.8955215956288765,
+     "chosen_to_reference_wall_m": 0.004478404371120792,
+     "support": 3228,
+     "chosen_support": 13569,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.659804267508288
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0074102927319268375,
+    "x_max": 0.030209690638574482,
+    "y_min": -0.004478404371121236,
+    "y_max": 0.0412270412182858
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5595959595959611,
+   "size_error_m": [
+    0.03731079741663823,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.35,
+    30
+   ],
+   "keyframes": 24,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8336325949738402,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.980533352523269,
+   "area_ratio": 1.0149913387380982,
+   "iou_repaired": 0.980533352523269,
+   "strongest": 0.2464833987861478,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.2464833987861478,
+     "further_outside_m": 0.8999999999999972,
+     "to_reference_wall_m": -0.8971692310760311,
+     "chosen_to_reference_wall_m": 0.002830768923966165,
+     "support": 3452,
+     "chosen_support": 14005,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.7195889267850397
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0045608828026755255,
+    "x_max": 0.03300109370028981,
+    "y_min": -0.002830768923966609,
+    "y_max": 0.0395208286013955
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5579797979797995,
+   "size_error_m": [
+    0.03731079741663823,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.4,
+    35
+   ],
+   "keyframes": 21,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8337842474397565,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9793010970719878,
+   "area_ratio": 1.0149913387380982,
+   "iou_repaired": 0.9793010970719878,
+   "strongest": 0.2423134328358209,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.2423134328358209,
+     "further_outside_m": 0.8999999999999972,
+     "to_reference_wall_m": -0.8936789674403944,
+     "chosen_to_reference_wall_m": 0.006321032559602813,
+     "support": 3247,
+     "chosen_support": 13400,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.6598279668992761
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.010542949867451856,
+    "x_max": 0.027170589282004887,
+    "y_min": -0.006321032559602369,
+    "y_max": 0.04316415048695088
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5466666666666681,
+   "size_error_m": [
+    0.03731079741663734,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.5,
+    40
+   ],
+   "keyframes": 16,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8338931369452588,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9801087056033359,
+   "area_ratio": 1.0149913387380982,
+   "iou_repaired": 0.9801087056033359,
+   "strongest": 0.23770616982284667,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.23770616982284667,
+     "further_outside_m": 0.8999999999999964,
+     "to_reference_wall_m": -0.8959411261555843,
+     "chosen_to_reference_wall_m": 0.004058873844412059,
+     "support": 3113,
+     "chosen_support": 13096,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.720262901981691
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.010205015280002616,
+    "x_max": 0.02746890344487074,
+    "y_min": -0.004058873844412059,
+    "y_max": 0.04086197879280684
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5418181818181832,
+   "size_error_m": [
+    0.03731079741663734,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    15,
+    0
+   ],
+   "keyframes": 59,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8333379791927631,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9797682874518308,
+   "area_ratio": 1.014991338738098,
+   "iou_repaired": 0.9797682874518308,
+   "strongest": 0.2499084360883897,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.2499084360883897,
+     "further_outside_m": 0.8999999999999972,
+     "to_reference_wall_m": -0.8942921482483706,
+     "chosen_to_reference_wall_m": 0.005707851751626691,
+     "support": 4094,
+     "chosen_support": 16382,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.6987724521247227
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0007840114485533345,
+    "x_max": 0.03672207727234644,
+    "y_min": -0.005707851751627135,
+    "y_max": 0.04234147772337282
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5882828282828299,
+   "size_error_m": [
+    0.03731079741663823,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    20,
+    5
+   ],
+   "keyframes": 44,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8333924646518054,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9799466460783285,
+   "area_ratio": 1.0149913387380982,
+   "iou_repaired": 0.9799466460783285,
+   "strongest": 0.25895011411803065,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.25895011411803065,
+     "further_outside_m": 0.8999999999999964,
+     "to_reference_wall_m": -0.8946907182713737,
+     "chosen_to_reference_wall_m": 0.005309281728622661,
+     "support": 3971,
+     "chosen_support": 15335,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.7125010472894957
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.001084948758452997,
+    "x_max": 0.036418959674990425,
+    "y_min": -0.005309281728622661,
+    "y_max": 0.04194070620512669
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5882828282828299,
+   "size_error_m": [
+    0.03731079741663823,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    25,
+    10
+   ],
+   "keyframes": 35,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8334662485467066,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.980401641114079,
+   "area_ratio": 1.0149913387380982,
+   "iou_repaired": 0.980401641114079,
+   "strongest": 0.25653010723123454,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.25653010723123454,
+     "further_outside_m": 0.8999999999999964,
+     "to_reference_wall_m": -0.8962732846137609,
+     "chosen_to_reference_wall_m": 0.0037267153862354796,
+     "support": 3732,
+     "chosen_support": 14548,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.7202373682602534
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0016663415350763877,
+    "x_max": 0.035840084205359,
+    "y_min": -0.0037267153862359237,
+    "y_max": 0.040360681656409936
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5846464646464663,
+   "size_error_m": [
+    0.03731079741663823,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    0
+   ],
+   "keyframes": 30,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8335806855938315,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.980309097508536,
+   "area_ratio": 1.014991338738098,
+   "iou_repaired": 0.980309097508536,
+   "strongest": 0.2510745718769189,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.2510745718769189,
+     "further_outside_m": 0.8999999999999964,
+     "to_reference_wall_m": -0.8960366194026599,
+     "chosen_to_reference_wall_m": 0.003963380597336474,
+     "support": 3680,
+     "chosen_support": 14657,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.6604182058794876
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0035800913634307374,
+    "x_max": 0.03396231214259604,
+    "y_min": -0.0039633805973369185,
+    "y_max": 0.040633675624236254
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5721212121212136,
+   "size_error_m": [
+    0.03731079741663734,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 5,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21104852884096342,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 10,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.21032452581107025,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 15,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9836979742650115,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 20,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8337171823319739,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9809775879208016,
+   "area_ratio": 1.0149913387380982,
+   "iou_repaired": 0.9809775879208016,
+   "strongest": 0.24720938499822254,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.24720938499822254,
+     "further_outside_m": 0.8999999999999964,
+     "to_reference_wall_m": -0.8972225765651238,
+     "chosen_to_reference_wall_m": 0.002777423434872528,
+     "support": 3477,
+     "chosen_support": 14065,
+     "height_seen_m": 0.6751807318703692,
+     "length_seen_m": 1.6003414266946694
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0032320268639465244,
+    "x_max": 0.0342665643548532,
+    "y_min": -0.002777423434872972,
+    "y_max": 0.039403479008678355
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5135353535353548,
+   "size_error_m": [
+    0.03731079741663823,
+    0.03643655706334403
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 25,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8334955679655393,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9805694304673942,
+   "area_ratio": 1.0149913387380982,
+   "iou_repaired": 0.9805694304673942,
+   "strongest": 0.2580942913944902,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.2580942913944902,
+     "further_outside_m": 0.8999999999999972,
+     "to_reference_wall_m": -0.8969147585277675,
+     "chosen_to_reference_wall_m": 0.0030852414722297716,
+     "support": 3635,
+     "chosen_support": 14084,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.660330679778621
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0019558189336170706,
+    "x_max": 0.03555337489404797,
+    "y_min": -0.0030852414722297716,
+    "y_max": 0.039722002767438314
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5450505050505066,
+   "size_error_m": [
+    0.03731079741663823,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_2",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 27,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8334857652755049,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9805858371098758,
+   "area_ratio": 1.014991338738098,
+   "iou_repaired": 0.9805858371098758,
+   "strongest": 0.25818362564794434,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.25818362564794434,
+     "further_outside_m": 0.8999999999999964,
+     "to_reference_wall_m": -0.8969752309428443,
+     "chosen_to_reference_wall_m": 0.003024769057152099,
+     "support": 3636,
+     "chosen_support": 14083,
+     "height_seen_m": 0.68,
+     "length_seen_m": 1.6603293658418132
+    }
+   },
+   "wall_error_m": {
+    "x_min": 0.0017994435209849335,
+    "x_max": 0.0357068870060302,
+    "y_min": -0.003024769057152543,
+    "y_max": 0.03965863918754886
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.56848484848485,
+   "size_error_m": [
+    0.03731079741663734,
+    0.03643655706334492
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.2,
+    15
+   ],
+   "keyframes": 55,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8384570349631165,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9900845335172249,
+   "area_ratio": 0.9946931144381661,
+   "iou_repaired": 0.9900845335172249,
+   "strongest": 0.16706971602293927,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.16706971602293927,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9281505560743888,
+     "chosen_to_reference_wall_m": 0.02184944392560695,
+     "support": 2418,
+     "chosen_support": 14473,
+     "height_seen_m": 0.2981693214530982,
+     "length_seen_m": 2.120441238697447
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.01139424602588024,
+    "x_max": -0.0012273319678173245,
+    "y_min": -0.02184944392560695,
+    "y_max": 0.008367516602491798
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.0746237889095034,
+   "size_error_m": [
+    -0.012691739594530738,
+    -0.013552883177161412
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.25,
+    20
+   ],
+   "keyframes": 44,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.838472913036993,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9901736560337299,
+   "area_ratio": 0.9946931144381661,
+   "iou_repaired": 0.9901736560337299,
+   "strongest": 0.1556794425087108,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.1556794425087108,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9283175411199682,
+     "chosen_to_reference_wall_m": 0.02168245888002751,
+     "support": 2234,
+     "chosen_support": 14350,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.120365195954198
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.012595215726280973,
+    "x_max": -4.173466494883371e-05,
+    "y_min": -0.02168245888002751,
+    "y_max": 0.00818499211653656
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.0746237889095034,
+   "size_error_m": [
+    -0.012691739594531626,
+    -0.013552883177161412
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    15
+   ],
+   "keyframes": 41,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8384802972881812,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9899416384786015,
+   "area_ratio": 0.9946931144381661,
+   "iou_repaired": 0.9899416384786015,
+   "strongest": 0.16905628076182325,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.16905628076182325,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9277020676639491,
+     "chosen_to_reference_wall_m": 0.0222979323360466,
+     "support": 2370,
+     "chosen_support": 14019,
+     "height_seen_m": 0.3,
+     "length_seen_m": 2.1327976709439422
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.013385828753267104,
+    "x_max": 0.0007395479028886598,
+    "y_min": -0.0222979323360466,
+    "y_max": 0.008791033171385076
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.07627293341579075,
+   "size_error_m": [
+    -0.012691739594530738,
+    -0.0135528831771623
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    40,
+    20
+   ],
+   "keyframes": 31,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8384630475001316,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9904547970314416,
+   "area_ratio": 0.9946931144381659,
+   "iou_repaired": 0.9904547970314416,
+   "strongest": 0.15939306358381503,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.15939306358381503,
+     "further_outside_m": 0.9499999999999975,
+     "to_reference_wall_m": -0.9290590775448315,
+     "chosen_to_reference_wall_m": 0.02094092245516599,
+     "support": 2206,
+     "chosen_support": 13840,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.100403127051128
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.011750275513104702,
+    "x_max": -0.0008791373829017957,
+    "y_min": -0.02094092245516599,
+    "y_max": 0.007451075214265246
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.07627293341579079,
+   "size_error_m": [
+    -0.012691739594530738,
+    -0.0135528831771623
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.35,
+    30
+   ],
+   "keyframes": 31,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8384869416528236,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9906397376083435,
+   "area_ratio": 0.9946931144381659,
+   "iou_repaired": 0.9906397376083435,
+   "strongest": 0.154070615698862,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.154070615698862,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9294451134158086,
+     "chosen_to_reference_wall_m": 0.020554886584187138,
+     "support": 2112,
+     "chosen_support": 13708,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.112204736076566
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.01164367489680207,
+    "x_max": -0.00098822092197981,
+    "y_min": -0.020554886584187138,
+    "y_max": 0.007062529428003783
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.07627293341579075,
+   "size_error_m": [
+    -0.012691739594531626,
+    -0.0135528831771623
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.4,
+    35
+   ],
+   "keyframes": 27,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.8385329861855577,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9903350395427323,
+   "area_ratio": 0.9946931144381658,
+   "iou_repaired": 0.9903350395427323,
+   "strongest": 0.1500142734798744,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.1500142734798744,
+     "further_outside_m": 0.9499999999999975,
+     "to_reference_wall_m": -0.9285296626290869,
+     "chosen_to_reference_wall_m": 0.02147033737091064,
+     "support": 2102,
+     "chosen_support": 14012,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.100514832621066
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.012222836736301756,
+    "x_max": -0.0004151184087319848,
+    "y_min": -0.02147033737091064,
+    "y_max": 0.007971854899050612
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.06967635539064133,
+   "size_error_m": [
+    -0.012691739594531626,
+    -0.0135528831771623
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.5,
+    40
+   ],
+   "keyframes": 22,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.8385130793140352,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9904748148379181,
+   "area_ratio": 0.9946931144381658,
+   "iou_repaired": 0.9904748148379181,
+   "strongest": 0.13243432847454986,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.13243432847454986,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9289480345254111,
+     "chosen_to_reference_wall_m": 0.021051965474584655,
+     "support": 1699,
+     "chosen_support": 12829,
+     "height_seen_m": 0.24000000000000005,
+     "length_seen_m": 2.1405369378523282
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.011862689957819805,
+    "x_max": -0.0007711952316444837,
+    "y_min": -0.021051965474584655,
+    "y_max": 0.007557597301357966
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.06967635539064129,
+   "size_error_m": [
+    -0.012691739594532514,
+    -0.013552883177161412
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    15,
+    0
+   ],
+   "keyframes": 83,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8382129586473089,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9887983617946918,
+   "area_ratio": 0.9946931144381659,
+   "iou_repaired": 0.9887983617946918,
+   "strongest": 0.1729838151888228,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.1729838151888228,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9256776515878888,
+     "chosen_to_reference_wall_m": 0.024322348412106898,
+     "support": 2501,
+     "chosen_support": 14458,
+     "height_seen_m": 0.29175014302449714,
+     "length_seen_m": 2.1404944457669965
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.015652406869162583,
+    "x_max": 0.0029918896266991624,
+    "y_min": -0.024322348412106898,
+    "y_max": 0.010801056112736962
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.07750979179550628,
+   "size_error_m": [
+    -0.012691739594531626,
+    -0.0135528831771623
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    20,
+    5
+   ],
+   "keyframes": 62,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8383122382383354,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9892630253956396,
+   "area_ratio": 0.9946931144381658,
+   "iou_repaired": 0.9892630253956396,
+   "strongest": 0.16848351041810405,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.16848351041810405,
+     "further_outside_m": 0.9499999999999975,
+     "to_reference_wall_m": -0.9265285095140907,
+     "chosen_to_reference_wall_m": 0.0234714904859068,
+     "support": 2442,
+     "chosen_support": 14494,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.1404491369357563
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.014972050421602434,
+    "x_max": 0.0023155167432191703,
+    "y_min": -0.0234714904859068,
+    "y_max": 0.009954225793382787
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.07750979179550632,
+   "size_error_m": [
+    -0.012691739594531626,
+    -0.013552883177163189
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    25,
+    10
+   ],
+   "keyframes": 50,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8383789004924087,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9895436166301456,
+   "area_ratio": 0.9946931144381658,
+   "iou_repaired": 0.9895436166301456,
+   "strongest": 0.1630786548473336,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.1630786548473336,
+     "further_outside_m": 0.9499999999999975,
+     "to_reference_wall_m": -0.9270274150555666,
+     "chosen_to_reference_wall_m": 0.022972584944430885,
+     "support": 2318,
+     "chosen_support": 14214,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.160293260042991
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.014062914159322926,
+    "x_max": 0.0014164824242821616,
+    "y_min": -0.022972584944430885,
+    "y_max": 0.009465533242279833
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.07586064728921896,
+   "size_error_m": [
+    -0.012691739594530738,
+    -0.0135528831771623
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    0
+   ],
+   "keyframes": 42,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8383728470311396,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9894199159775116,
+   "area_ratio": 0.9946931144381659,
+   "iou_repaired": 0.9894199159775116,
+   "strongest": 0.1509368008948546,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.1509368008948546,
+     "further_outside_m": 0.9499999999999975,
+     "to_reference_wall_m": -0.9267269856831231,
+     "chosen_to_reference_wall_m": 0.023273014316874452,
+     "support": 2159,
+     "chosen_support": 14304,
+     "height_seen_m": 0.25999999999999995,
+     "length_seen_m": 2.1206253574245086
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.014740367221236728,
+    "x_max": 0.002082266360231788,
+    "y_min": -0.023273014316874452,
+    "y_max": 0.009754165134694959
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.07091321377035684,
+   "size_error_m": [
+    -0.012691739594530738,
+    -0.013552883177163189
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 5,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2165243874410782,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 10,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2166860256411363,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 15,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2167291177216729,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 20,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.973978818811253,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 25,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope.",
+    "Unsupported perimeter walls: x_max."
+   ],
+   "final": false,
+   "strong": 3,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8385147520484597,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9901256983584716,
+   "area_ratio": 0.9946931144381661,
+   "iou_repaired": 0.9901256983584716,
+   "strongest": 0.3000885216878135,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.3000885216878135,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9280317791932085,
+     "chosen_to_reference_wall_m": 0.021968220806787286,
+     "support": 2034,
+     "chosen_support": 6778,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.0401901055286156
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.014937746127249518,
+    "x_max": 0.002263681117831595,
+    "y_min": -0.021968220806787286,
+    "y_max": 0.008433229272369891
+   },
+   "weakest_wall": 0.3333333333333333,
+   "floor_share": 0.06802721088435391,
+   "size_error_m": [
+    -0.012691739594531626,
+    -0.0135528831771623
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 30,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8384865814423822,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9904346939820111,
+   "area_ratio": 0.9946931144381659,
+   "iou_repaired": 0.9904346939820111,
+   "strongest": 0.15362791687353713,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.15362791687353713,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9289286454922454,
+     "chosen_to_reference_wall_m": 0.02107135450775033,
+     "support": 2166,
+     "chosen_support": 14099,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.107949003762301
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.012337794983920958,
+    "x_max": -0.0002994861411442784,
+    "y_min": -0.02107135450775033,
+    "y_max": 0.007573553405082922
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.06802721088435391,
+   "size_error_m": [
+    -0.012691739594531626,
+    -0.0135528831771623
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 35,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8384701541465505,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9905012781439868,
+   "area_ratio": 0.9946931144381658,
+   "iou_repaired": 0.9905012781439868,
+   "strongest": 0.15361702127659574,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.15361702127659574,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9291526407011439,
+     "chosen_to_reference_wall_m": 0.020847359298851842,
+     "support": 2166,
+     "chosen_support": 14100,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.1079492292809596
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.011829875109870436,
+    "x_max": -0.0008013214565241178,
+    "y_min": -0.02084735929885273,
+    "y_max": 0.007355708999471355
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.07008864151721313,
+   "size_error_m": [
+    -0.012691739594531626,
+    -0.0135528831771623
+   ]
+  },
+  {
+   "seq": "icl_living_3",
+   "room": "living",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 36,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.8384628319465492,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9905141311268507,
+   "area_ratio": 0.9946931144381661,
+   "iou_repaired": 0.9905141311268507,
+   "strongest": 0.15362791687353713,
+   "moved": [],
+   "planes": {
+    "y_min": {
+     "ratio": 0.15362791687353713,
+     "further_outside_m": 0.9499999999999957,
+     "to_reference_wall_m": -0.9292083442108812,
+     "chosen_to_reference_wall_m": 0.02079165578911457,
+     "support": 2166,
+     "chosen_support": 14099,
+     "height_seen_m": 0.27999999999999997,
+     "length_seen_m": 2.1079492635395334
+    }
+   },
+   "wall_error_m": {
+    "x_min": -0.011706872029147775,
+    "x_max": -0.0009227801295730309,
+    "y_min": -0.02079165578911457,
+    "y_max": 0.007301566685541827
+   },
+   "weakest_wall": 0.7647058823529411,
+   "floor_share": 0.07008864151721313,
+   "size_error_m": [
+    -0.012691739594531626,
+    -0.013552883177161412
+   ]
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.2,
+    15
+   ],
+   "keyframes": 47,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2539331825886726,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.25,
+    20
+   ],
+   "keyframes": 34,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9860462189453353,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    15
+   ],
+   "keyframes": 50,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9886695980325892,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    40,
+    20
+   ],
+   "keyframes": 38,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9862089152926022,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.35,
+    30
+   ],
+   "keyframes": 23,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2543538184786736,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.4,
+    35
+   ],
+   "keyframes": 18,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.25423792276369866,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.5,
+    40
+   ],
+   "keyframes": 12,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.25368473430184985,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    15,
+    0
+   ],
+   "keyframes": 101,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9889946854148473,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    20,
+    5
+   ],
+   "keyframes": 76,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9896055430634997,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    25,
+    10
+   ],
+   "keyframes": 60,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9891559200875523,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    0
+   ],
+   "keyframes": 51,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9859828935208683,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 5,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.35423000239300995,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 10,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.3719352959676341,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 15,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.25433220383598965,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 20,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2561248047156419,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_0",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 24,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2545921111478267,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.2,
+    15
+   ],
+   "keyframes": 36,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9882252902988788,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9882252902988788,
+   "area_ratio": 1.0025333734764623,
+   "iou_repaired": 0.9882252902988788,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.012330018543525778,
+    "x_max": 0.03563590784905735,
+    "y_min": -0.014089221120110018,
+    "y_max": -0.0016499147965007843
+   },
+   "weakest_wall": 0.6122448979591837,
+   "floor_share": 0.16707482993197398,
+   "size_error_m": [
+    0.02329889446415656,
+    -0.015749522086689005
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.25,
+    20
+   ],
+   "keyframes": 28,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9886432283527002,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9886432283527002,
+   "area_ratio": 1.0025333734764625,
+   "iou_repaired": 0.9886432283527002,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.011512060799893753,
+    "x_max": 0.03481697421992669,
+    "y_min": -0.012524906941207448,
+    "y_max": -0.0032156757525489965
+   },
+   "weakest_wall": 0.6122448979591837,
+   "floor_share": 0.1594557823129263,
+   "size_error_m": [
+    0.02329889446415656,
+    -0.015749522086689005
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    15
+   ],
+   "keyframes": 32,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9886661142784612,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9886661142784612,
+   "area_ratio": 1.0025333734764623,
+   "iou_repaired": 0.9886661142784612,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.01142497778250462,
+    "x_max": 0.03472952466981116,
+    "y_min": -0.013025671886568446,
+    "y_max": -0.0027154542523706304
+   },
+   "weakest_wall": 0.7551020408163265,
+   "floor_share": 0.16789115646258623,
+   "size_error_m": [
+    0.02329889446415656,
+    -0.015749522086689005
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    40,
+    20
+   ],
+   "keyframes": 24,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9888621140819612,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9888621140819612,
+   "area_ratio": 1.0025333734764623,
+   "iou_repaired": 0.9888621140819612,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.01098007502005549,
+    "x_max": 0.03428090756443947,
+    "y_min": -0.012093794186990081,
+    "y_max": -0.003652841815320329
+   },
+   "weakest_wall": 0.7551020408163265,
+   "floor_share": 0.1453061224489806,
+   "size_error_m": [
+    0.023298894464155673,
+    -0.015749522086689893
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.35,
+    30
+   ],
+   "keyframes": 20,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "Floor evidence covers too little of the candidate envelope."
+   ],
+   "final": false,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9891898092925381,
+   "four_strong": true,
+   "strict": false,
+   "iou": 0.9891898092925381,
+   "area_ratio": 1.0025333734764625,
+   "iou_repaired": 0.9891898092925381,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.010141359352663137,
+    "x_max": 0.03344781122205864,
+    "y_min": -0.011888581150867772,
+    "y_max": -0.003849720825832126
+   },
+   "weakest_wall": 0.5918367346938775,
+   "floor_share": 0.14693877551020512,
+   "size_error_m": [
+    0.02329889446415656,
+    -0.015749522086689005
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.4,
+    35
+   ],
+   "keyframes": 16,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9892395616225057,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9892395616225057,
+   "area_ratio": 1.0025333734764623,
+   "iou_repaired": 0.9892395616225057,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.010030183600147957,
+    "x_max": 0.033329240777331126,
+    "y_min": -0.010941614869850014,
+    "y_max": -0.004807661264924157
+   },
+   "weakest_wall": 0.5306122448979592,
+   "floor_share": 0.15619047619047735,
+   "size_error_m": [
+    0.02329889446415656,
+    -0.015749522086689893
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.5,
+    40
+   ],
+   "keyframes": 13,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9903100853219959,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9903100853219959,
+   "area_ratio": 1.0025333734764623,
+   "iou_repaired": 0.9903100853219959,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.007206666240918924,
+    "x_max": 0.030521626168446225,
+    "y_min": -0.009227426846393882,
+    "y_max": -0.006498266882388526
+   },
+   "weakest_wall": 0.6122448979591837,
+   "floor_share": 0.15156462585034122,
+   "size_error_m": [
+    0.02329889446415656,
+    -0.015749522086689893
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    15,
+    0
+   ],
+   "keyframes": 65,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9923256307328041,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9923256307328041,
+   "area_ratio": 0.9925080397416979,
+   "iou_repaired": 0.9923256307328041,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.01397123135629652,
+    "x_max": -0.012722121732168912,
+    "y_min": -0.01482410325799588,
+    "y_max": -0.0009139096014201264
+   },
+   "weakest_wall": 0.7551020408163265,
+   "floor_share": 0.1745344602487472,
+   "size_error_m": [
+    -0.026701105535842373,
+    -0.015749522086689005
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    20,
+    5
+   ],
+   "keyframes": 48,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9924698848242474,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9924698848242474,
+   "area_ratio": 0.9925080397416979,
+   "iou_repaired": 0.9924698848242474,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.01365909682815758,
+    "x_max": -0.013037954453126943,
+    "y_min": -0.013929390048089019,
+    "y_max": -0.0018141060583611868
+   },
+   "weakest_wall": 0.7551020408163265,
+   "floor_share": 0.16491445062873752,
+   "size_error_m": [
+    -0.02670110553584326,
+    -0.015749522086689893
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    25,
+    10
+   ],
+   "keyframes": 39,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9924624815659082,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9924624815659082,
+   "area_ratio": 0.9925080397416979,
+   "iou_repaired": 0.9924624815659082,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.01204048117663925,
+    "x_max": -0.01465439877399266,
+    "y_min": -0.013460993210785865,
+    "y_max": -0.0022792831337836716
+   },
+   "weakest_wall": 0.7551020408163265,
+   "floor_share": 0.16491445062873752,
+   "size_error_m": [
+    -0.02670110553584415,
+    -0.015749522086689893
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    0
+   ],
+   "keyframes": 33,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9886740356752063,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9886740356752063,
+   "area_ratio": 1.0025333734764623,
+   "iou_repaired": 0.9886740356752063,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.011353555232027635,
+    "x_max": 0.034659111022128375,
+    "y_min": -0.013219555018265439,
+    "y_max": -0.002520075323960924
+   },
+   "weakest_wall": 0.7346938775510204,
+   "floor_share": 0.16625850340136175,
+   "size_error_m": [
+    0.02329889446415745,
+    -0.015749522086689893
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 5,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.08526282386995053,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 10,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9847465475307887,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 15,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9925080397416977,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 20,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9891298092538803,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9891298092538803,
+   "area_ratio": 1.002533373476462,
+   "iou_repaired": 0.9891298092538803,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.010301843042279657,
+    "x_max": 0.03360746181627494,
+    "y_min": -0.01161371902342978,
+    "y_max": -0.004125817945729526
+   },
+   "weakest_wall": 0.4489795918367347,
+   "floor_share": 0.1589115646258515,
+   "size_error_m": [
+    0.02329889446415656,
+    -0.01574952208669078
+   ]
+  },
+  {
+   "seq": "icl_office_1",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 24,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9925080397416977,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9925080397416977,
+   "area_ratio": 0.9925080397416977,
+   "iou_repaired": 0.9925080397416977,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.011799947641272901,
+    "x_max": -0.014900230308424689,
+    "y_min": -0.012064560184924744,
+    "y_max": -0.003683576822291368
+   },
+   "weakest_wall": 0.6938775510204082,
+   "floor_share": 0.16051673194530455,
+   "size_error_m": [
+    -0.02670110553584415,
+    -0.01574952208669167
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.2,
+    15
+   ],
+   "keyframes": 46,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9882271450010137,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9882271450010137,
+   "area_ratio": 1.0025445626619827,
+   "iou_repaired": 0.9882271450010137,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": 0.0011080303466464159,
+    "x_max": 0.022332205116256665,
+    "y_min": -0.022022879254295802,
+    "y_max": 0.00658637058915712
+   },
+   "weakest_wall": 0.8529411764705882,
+   "floor_share": 0.5997278911564669,
+   "size_error_m": [
+    0.023291447953060818,
+    -0.015656293664770615
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.25,
+    20
+   ],
+   "keyframes": 36,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.987532410161231,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.987532410161231,
+   "area_ratio": 1.0025445626619824,
+   "iou_repaired": 0.987532410161231,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.005807642878761676,
+    "x_max": 0.029168359693695578,
+    "y_min": -0.02449462199590613,
+    "y_max": 0.008940558559190404
+   },
+   "weakest_wall": 0.6176470588235294,
+   "floor_share": 0.5899319727891199,
+   "size_error_m": [
+    0.023291447953060818,
+    -0.015656293664771503
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    15
+   ],
+   "keyframes": 29,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9828661178496718,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9828661178496718,
+   "area_ratio": 1.0093645937004991,
+   "iou_repaired": 0.9828661178496718,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": 0.013694425346351125,
+    "x_max": 0.009903492403153358,
+    "y_min": -0.011857252975573829,
+    "y_max": 0.04665393338819124
+   },
+   "weakest_wall": 0.7352941176470589,
+   "floor_share": 0.580810810810815,
+   "size_error_m": [
+    0.023291447953060818,
+    0.03434370633522743
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    40,
+    20
+   ],
+   "keyframes": 22,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9762763738705362,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9762763738705362,
+   "area_ratio": 1.0194582396375045,
+   "iou_repaired": 0.9762763738705362,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": 0.03428054118592172,
+    "x_max": 0.03972727622876171,
+    "y_min": 0.002513609142869022,
+    "y_max": 0.032889411064084495
+   },
+   "weakest_wall": 0.7058823529411765,
+   "floor_share": 0.5753278030505794,
+   "size_error_m": [
+    0.07329144795306064,
+    0.03434370633522832
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.35,
+    30
+   ],
+   "keyframes": 25,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9759470013388635,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9759470013388635,
+   "area_ratio": 1.0194582396375045,
+   "iou_repaired": 0.9759470013388635,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": 0.034764887749962003,
+    "x_max": 0.039284289815947115,
+    "y_min": 0.0024727950727250203,
+    "y_max": 0.03299141270741934
+   },
+   "weakest_wall": 0.5588235294117647,
+   "floor_share": 0.574792614396579,
+   "size_error_m": [
+    0.07329144795306064,
+    0.03434370633522921
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.4,
+    35
+   ],
+   "keyframes": 22,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9885728796724769,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9885728796724769,
+   "area_ratio": 1.0025445626619827,
+   "iou_repaired": 0.9885728796724769,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": 0.0005415585656596278,
+    "x_max": 0.0228997048194719,
+    "y_min": -0.019321420735463057,
+    "y_max": 0.0038872839564572104
+   },
+   "weakest_wall": 0.5294117647058824,
+   "floor_share": 0.5725170068027252,
+   "size_error_m": [
+    0.023291447953061706,
+    -0.015656293664771503
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.5,
+    40
+   ],
+   "keyframes": 16,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.9868635626396888,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9868635626396888,
+   "area_ratio": 1.0025445626619824,
+   "iou_repaired": 0.9868635626396888,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -4.133815427787013e-05,
+    "x_max": 0.023619016582151264,
+    "y_min": -0.011730658036361419,
+    "y_max": -0.0035014181559498425
+   },
+   "weakest_wall": 0.20588235294117646,
+   "floor_share": 0.5572789115646298,
+   "size_error_m": [
+    0.023291447953060818,
+    -0.015656293664771503
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    15,
+    0
+   ],
+   "keyframes": 59,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9879020449861847,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9879020449861847,
+   "area_ratio": 0.9925191170353628,
+   "iou_repaired": 0.9879020449861847,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.015667232651945362,
+    "x_max": -0.011023916005071799,
+    "y_min": -0.032849896827158886,
+    "y_max": 0.01721921563580553
+   },
+   "weakest_wall": 0.9696969696969697,
+   "floor_share": 0.6104583247440435,
+   "size_error_m": [
+    -0.026708552046938117,
+    -0.015656293664771503
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    20,
+    5
+   ],
+   "keyframes": 44,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9879405591827978,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9879405591827978,
+   "area_ratio": 1.0025445626619827,
+   "iou_repaired": 0.9879405591827978,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": -0.0020029328746429265,
+    "x_max": 0.02541351572387507,
+    "y_min": -0.023104710467442224,
+    "y_max": 0.007624359825148197
+   },
+   "weakest_wall": 0.8529411764705882,
+   "floor_share": 0.6076190476190519,
+   "size_error_m": [
+    0.023291447953060818,
+    -0.015656293664771503
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    25,
+    10
+   ],
+   "keyframes": 35,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9887529892596814,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9887529892596814,
+   "area_ratio": 1.0025445626619827,
+   "iou_repaired": 0.9887529892596814,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": 0.004591489267330218,
+    "x_max": 0.018882060986235016,
+    "y_min": -0.017473439038980132,
+    "y_max": 0.0020861919894086256
+   },
+   "weakest_wall": 0.7941176470588235,
+   "floor_share": 0.5921088435374193,
+   "size_error_m": [
+    0.023291447953060818,
+    -0.015656293664770615
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    0
+   ],
+   "keyframes": 30,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9813664545439404,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9813664545439404,
+   "area_ratio": 1.0093645937004996,
+   "iou_repaired": 0.9813664545439404,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": 0.022138436862657596,
+    "x_max": 0.0016178056612246028,
+    "y_min": -0.006111114231790005,
+    "y_max": 0.04114197832336508
+   },
+   "weakest_wall": 0.7941176470588235,
+   "floor_share": 0.5872972972973016,
+   "size_error_m": [
+    0.023291447953061706,
+    0.03434370633522921
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 5,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.3333699876901082,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 10,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.4591725502712623,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 15,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.46028067441819537,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 20,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9639814893129692,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 25,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 3,
+   "weak": 1,
+   "has_box": true,
+   "iou_forced": 0.9861808762650899,
+   "four_strong": false,
+   "strict": false,
+   "iou": 0.9861808762650899,
+   "area_ratio": 1.0025445626619822,
+   "iou_repaired": 0.9861808762650899,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": 0.0020284553353571155,
+    "x_max": 0.021605008164905515,
+    "y_min": -0.011613623804800355,
+    "y_max": -0.003535834224387635
+   },
+   "weakest_wall": 0.20588235294117646,
+   "floor_share": 0.5104761904761942,
+   "size_error_m": [
+    0.023291447953060818,
+    -0.01565629366477239
+   ]
+  },
+  {
+   "seq": "icl_office_2",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 29,
+   "decision": "FULL_3D_ROOM_ENVELOPE_SUPPORTED",
+   "reasons": [],
+   "final": true,
+   "strong": 4,
+   "weak": 0,
+   "has_box": true,
+   "iou_forced": 0.9891472920184131,
+   "four_strong": true,
+   "strict": true,
+   "iou": 0.9891472920184131,
+   "area_ratio": 1.0025445626619824,
+   "iou_repaired": 0.9891472920184131,
+   "strongest": 0.0,
+   "moved": [],
+   "planes": {},
+   "wall_error_m": {
+    "x_min": 0.002203273870514,
+    "x_max": 0.021221897157184255,
+    "y_min": -0.019067243693696945,
+    "y_max": 0.003608461342889502
+   },
+   "weakest_wall": 0.5294117647058824,
+   "floor_share": 0.5937414965986437,
+   "size_error_m": [
+    0.023291447953060818,
+    -0.015656293664771503
+   ]
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.2,
+    15
+   ],
+   "keyframes": 41,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9904305369373209,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.25,
+    20
+   ],
+   "keyframes": 32,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9907186516558975,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    15
+   ],
+   "keyframes": 41,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9911250269147308,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    40,
+    20
+   ],
+   "keyframes": 31,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9909829058256444,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.35,
+    30
+   ],
+   "keyframes": 22,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9911965139604481,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.4,
+    35
+   ],
+   "keyframes": 19,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9923097331766016,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "motion",
+    0.5,
+    40
+   ],
+   "keyframes": 16,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9924680453940605,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    15,
+    0
+   ],
+   "keyframes": 83,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.992514636330108,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    20,
+    5
+   ],
+   "keyframes": 62,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9925146363301076,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    25,
+    10
+   ],
+   "keyframes": 50,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9925146363301076,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "selection",
+   "rule": [
+    "every",
+    30,
+    0
+   ],
+   "keyframes": 42,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.992514636330108,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 5,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.1722923410992837,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 10,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.2506281737948247,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 15,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9838459043220645,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 20,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9914329746590034,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 25,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9914257041636634,
+   "four_strong": false,
+   "strict": false
+  },
+  {
+   "seq": "icl_office_3",
+   "room": "office",
+   "kind": "growing",
+   "rule": [
+    "motion",
+    0.3,
+    25
+   ],
+   "keyframes": 27,
+   "decision": "ABSTAIN_INSUFFICIENT_ROOM_COVERAGE",
+   "reasons": [
+    "No reliable opposing persistent X-wall pair.",
+    "No reliable opposing persistent Y-wall pair."
+   ],
+   "final": false,
+   "strong": 0,
+   "weak": 0,
+   "has_box": false,
+   "iou_forced": 0.9913568685179139,
+   "four_strong": false,
+   "strict": false
+  }
+ ]
+}
